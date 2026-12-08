@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:28:12Z",
+ "generated_at": "2026-12-08T08:28:41Z",
  "clips": [
-  {
-   "id": "20261208082057BB7F1ECAB49DBEDD8433",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yepppp",
-   "rank": "team",
-   "ts": 1796718057.974,
-   "url": "voice/20261208082057BB7F1ECAB49DBEDD8433.mp3"
-  },
-  {
-   "id": "202612080821021A5A3C9828519BDCFE97",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Hahaha",
-   "rank": "team",
-   "ts": 1796718062.695,
-   "url": "voice/202612080821021A5A3C9828519BDCFE97.mp3"
-  },
-  {
-   "id": "20261208162110895C0C171E63EB094A98",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "yay",
-   "rank": "team",
-   "ts": 1796718071.472,
-   "url": "voice/20261208162110895C0C171E63EB094A98.mp3"
-  },
-  {
-   "id": "20261208082120210A9C7C7DCACFDCD673",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yeehaw",
-   "rank": "team",
-   "ts": 1796718080.937,
-   "url": "voice/20261208082120210A9C7C7DCACFDCD673.mp3"
-  },
   {
    "id": "20261208082213F9E14F05FE04F1E0669B",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +235,42 @@
    "rank": "plain",
    "ts": 1796718465.389,
    "url": "voice/20261208082744701F7FDDC57B4BDBD77C.mp3"
+  },
+  {
+   "id": "202612080827498AC6BBBCF8873BDC6207",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "No",
+   "rank": "plain",
+   "ts": 1796718470.451,
+   "url": "voice/202612080827498AC6BBBCF8873BDC6207.mp3"
+  },
+  {
+   "id": "2026120808275635B42D50009B82DD0632",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Oh dayummmm",
+   "rank": "team",
+   "ts": 1796718476.649,
+   "url": "voice/2026120808275635B42D50009B82DD0632.mp3"
+  },
+  {
+   "id": "20261208082802973123660E5482E02F25",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "I am though woohoo 🥳",
+   "rank": "plain",
+   "ts": 1796718483.316,
+   "url": "voice/20261208082802973123660E5482E02F25.mp3"
+  },
+  {
+   "id": "20261208082820D7B1403262C3DACB7683",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "Helllll nooo",
+   "rank": "plain",
+   "ts": 1796718501.11,
+   "url": "voice/20261208082820D7B1403262C3DACB7683.mp3"
   }
  ]
 }
