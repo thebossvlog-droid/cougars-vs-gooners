@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:07:53Z",
+ "generated_at": "2026-12-08T08:08:45Z",
  "clips": [
-  {
-   "id": "202612080747512B418DC19B91AC2D82CC",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "I have a date tomorrow",
-   "rank": "plain",
-   "ts": 1796716072.168,
-   "url": "voice/202612080747512B418DC19B91AC2D82CC.mp3"
-  },
-  {
-   "id": "20261208074804B06449CFB03A082CAF2E",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 ",
-   "rank": "team",
-   "ts": 1796716084.835,
-   "url": "voice/20261208074804B06449CFB03A082CAF2E.mp3"
-  },
-  {
-   "id": "20261208154813553E852962CA60B51B94",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "hello baby 💋🧡",
-   "rank": "team",
-   "ts": 1796716094.398,
-   "url": "voice/20261208154813553E852962CA60B51B94.mp3"
-  },
   {
    "id": "202612080802042DEFBEAB47DEC5C861DB",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796717254.994,
    "url": "voice/20261208080734710112F993DF3A2D4C43.mp3"
+  },
+  {
+   "id": "20261208160754C60C3882255FFEB77A63",
+   "name": "Bing Del Castillo",
+   "handle": "bingdelcastillo",
+   "text": "Watching from Saudi Arabia 🇸🇦",
+   "rank": "plain",
+   "ts": 1796717274.548,
+   "url": "voice/20261208160754C60C3882255FFEB77A63.mp3"
+  },
+  {
+   "id": "20261208080758E53E700D32F2372DB8F5",
+   "name": "a3a",
+   "handle": "x___a3a___x",
+   "text": "I love you Jacob!",
+   "rank": "plain",
+   "ts": 1796717278.44,
+   "url": "voice/20261208080758E53E700D32F2372DB8F5.mp3"
+  },
+  {
+   "id": "20261208080809FC938ED1F2E6802CD6C8",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "paintress has such gooners!!",
+   "rank": "team",
+   "ts": 1796717289.756,
+   "url": "voice/20261208080809FC938ED1F2E6802CD6C8.mp3"
   }
  ]
 }
