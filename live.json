@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:28:24.193507+00:00",
- "count": 11,
+ "generated_at": "2026-12-08T07:30:02.688619+00:00",
+ "count": 20,
  "comments": [
   {
    "id": "2026120815242711E54F1B97C8AAA6AAA6",
@@ -91,6 +91,78 @@
    "text": "follow",
    "ts": 1796714870.898,
    "rank": "plain"
+  },
+  {
+   "id": "202612080728392BC39E5CBF748CC79CA5",
+   "handle": "dajanarossmann933",
+   "name": "Dajana(Team-Heal🐺)",
+   "text": "good morning 👋🏻",
+   "ts": 1796714920.094,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080728444343C2BDB5B6182C1FC2",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Theresa hello!! 🧡",
+   "ts": 1796714924.636,
+   "rank": "team"
+  },
+  {
+   "id": "202612080729044CEF346EFAD5CADCE41E",
+   "handle": "nicamarie07",
+   "name": "nica💕",
+   "text": "Heyyyy Jacob",
+   "ts": 1796714944.34,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120815290437C4D2AEFF99DFB99F3C",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "I signed up and already got an email 👍",
+   "ts": 1796714944.843,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080729085948B4289965C32DB8B8",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@daisy welcome to our team 🥳",
+   "ts": 1796714949.409,
+   "rank": "team"
+  },
+  {
+   "id": "2026120807292208F65D1AA65A3732482E",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I got the email, haven't read it yet",
+   "ts": 1796714962.64,
+   "rank": "team"
+  },
+  {
+   "id": "20261208152922E6219BF20AF213BA423A",
+   "handle": "daisyherman07",
+   "name": "daisy",
+   "text": "ok",
+   "ts": 1796714962.769,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208072937BC93F430802BEF2D1E62",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "came right here",
+   "ts": 1796714977.705,
+   "rank": "team"
+  },
+  {
+   "id": "2026120807295412A084F6159670315BE8",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "yes, I heard my phone buzz",
+   "ts": 1796714995.25,
+   "rank": "team"
   }
  ]
 }
