@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:25:41.897775+00:00",
- "count": 254,
+ "generated_at": "2026-12-08T08:26:19.255725+00:00",
+ "count": 257,
  "comments": [
-  {
-   "id": "202612081616427D10E82925A1B1B96D8E",
-   "handle": "reid1234567",
-   "name": "Susanna Reid",
-   "text": "hi everyone 🥰",
-   "ts": 1796717803.291,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208081654C9CC13E5A7B2422C75D1",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "and I refreshed browser and it still shows comments from before",
-   "ts": 1796717815.263,
-   "rank": "team"
-  },
-  {
-   "id": "20261208081659060A711FE4D9D0DCAA00",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "You’re hot Jacob!!",
-   "ts": 1796717819.758,
-   "rank": "team"
-  },
   {
    "id": "202612080817106C3D498BA0B13ADD568C",
    "handle": "justmejulesxo",
@@ -323,6 +299,30 @@
    "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 awe 🤭😬hi baby",
    "ts": 1796718338.245,
    "rank": "team"
+  },
+  {
+   "id": "202612081625474B0F75B873F88B054BC1",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "Cheers Jacobo😮‍💨🥦🩵",
+   "ts": 1796718348.062,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080826052FB3AAD225B2CACC6C37",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Roll on trolls 🧌",
+   "ts": 1796718365.564,
+   "rank": "team"
+  },
+  {
+   "id": "202612081626077DBA2E527F9EC4139F42",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "lol it was funny",
+   "ts": 1796718367.967,
+   "rank": "plain"
   }
  ]
 }
