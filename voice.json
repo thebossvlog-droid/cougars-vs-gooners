@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:24:47Z",
+ "generated_at": "2026-12-08T09:25:42Z",
  "clips": [
-  {
-   "id": "20261208091505A69B3261DAC60CDEFC26",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "Love potion #666 💋💋",
-   "rank": "plain",
-   "ts": 1796721306.02,
-   "url": "voice/20261208091505A69B3261DAC60CDEFC26.mp3"
-  },
   {
    "id": "202612080915216F7063A6DEB5292D72C2",
    "name": "🐝L8_n_later🐝🌟🐣",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796721872.94,
    "url": "voice/20261208092432043E03CBA8CF74E04F36.mp3"
+  },
+  {
+   "id": "202612080924559164CD544C5A22DDD3E1",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Paintresss pretty hair ☺️☺️",
+   "rank": "plain",
+   "ts": 1796721895.428,
+   "url": "voice/202612080924559164CD544C5A22DDD3E1.mp3"
   }
  ]
 }
