@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:27:25.773827+00:00",
- "count": 547,
+ "generated_at": "2026-12-08T09:28:55.301637+00:00",
+ "count": 549,
  "comments": [
-  {
-   "id": "20261208091426760A073643F5C1E17388",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "Come hibernate with me 🥰🥰",
-   "ts": 1796721266.469,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080914402BD8AECCDF61182DECD2",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "Just shave the neck. You look so 🔥",
-   "ts": 1796721280.856,
-   "rank": "team"
-  },
   {
    "id": "202612080914562E8A0187FB5B212E04D4",
    "handle": "l8_n_later",
@@ -322,6 +306,22 @@
    "name": "sherlyn jan cena☆",
    "text": "shout out idol",
    "ts": 1796722026.052,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092741466E3E8467D11EDE5505",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "🥰🥰😘😘😘😘😘",
+   "ts": 1796722062.101,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120809283786BB0FCB8BAA84DFA229",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "I’m 18 😇😇",
+   "ts": 1796722117.496,
    "rank": "plain"
   }
  ]
