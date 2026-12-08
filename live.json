@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:41:05.449957+00:00",
- "count": 576,
+ "generated_at": "2026-12-08T09:42:48.787900+00:00",
+ "count": 578,
  "comments": [
-  {
-   "id": "20261208092308601A9CB497A63F34A3D7",
-   "handle": "l8_n_later",
-   "name": "🐝L8_n_later🐝🌟🐣",
-   "text": "Follow the bos' junk! 😂🤩",
-   "ts": 1796721788.971,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208092334E4BBB762653A8FDDEEAB",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "Flex for us yaaasss",
-   "ts": 1796721814.509,
-   "rank": "plain"
-  },
   {
    "id": "20261208092341E3CBE36213CEBFE13649",
    "handle": "ms_vixxen_sixx6",
@@ -322,6 +306,22 @@
    "name": "Vixxen_Sixx",
    "text": "🥰🥰🥰🥰",
    "ts": 1796722859.663,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208094115E3B73BAEF04D38DF9ACF",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "🥰😂🥰😇🥰😇",
+   "ts": 1796722875.81,
+   "rank": "team"
+  },
+  {
+   "id": "2026120817424110F2A394A96B42A5FD05",
+   "handle": "___mrs.sam",
+   "name": "Nancy",
+   "text": "hi",
+   "ts": 1796722961.703,
    "rank": "plain"
   }
  ]
