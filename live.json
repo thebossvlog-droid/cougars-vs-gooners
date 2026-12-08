@@ -1,65 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:08:51.193545+00:00",
- "count": 480,
+ "generated_at": "2026-12-08T09:10:07.522205+00:00",
+ "count": 487,
  "comments": [
-  {
-   "id": "20261208085849BCE12493234367DE0C85",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "I been working crazy hours trying to meet holiday deadline 😮‍💨",
-   "ts": 1796720329.966,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808594169A6A2CAC5FF062E2E86",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "I did!! LOL",
-   "ts": 1796720382.886,
-   "rank": "team"
-  },
-  {
-   "id": "20261208090043F8C149443E9149E05501",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "🥰🥰🥰",
-   "ts": 1796720444.331,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208090056D106ED6F92B1BE2D8F2A",
-   "handle": "clyde.bear.dorothy26",
-   "name": "🐬DirtTrackRacingGirlForever🐬",
-   "text": "Ur welcome",
-   "ts": 1796720456.755,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208090132DDBF50380E4C94DD593C",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "I like the new voice she’s just a lil slow ☺️🤔",
-   "ts": 1796720492.431,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208170155A4BC8076DA762EC84CB5",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "lol",
-   "ts": 1796720515.948,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208090217830B319DB14735DF6280",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "That makes sense",
-   "ts": 1796720537.448,
-   "rank": "plain"
-  },
   {
    "id": "20261208170238CBA061A2CA5DABC502ED",
    "handle": "annamarie.8873gmail.com",
@@ -322,6 +266,62 @@
    "name": "Gram Gram",
    "text": "very nice",
    "ts": 1796720917.532,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090859744F88BC9602A1E02878",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "nice to cuddle with",
+   "ts": 1796720940.324,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080909102ADBD08CA3F45980634F",
+   "handle": "michelle.stan4",
+   "name": "Michelle Stan",
+   "text": "hi",
+   "ts": 1796720951.31,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090915586DA07288620F2DB853",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "Continuing to get swole and staying hot",
+   "ts": 1796720956.338,
+   "rank": "team"
+  },
+  {
+   "id": "20261208090931B94F88F43A3950E0AC7D",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Hmmm lemme taste and make sure ur eating clean🤤🤤🤤 👅👅👅",
+   "ts": 1796720971.342,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090947114CB3205E7FF134631E",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "No Tinder?",
+   "ts": 1796720988.547,
+   "rank": "team"
+  },
+  {
+   "id": "20261208090953B30CB0B4769DFCDFA9E3",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "it snowed here and it melted already",
+   "ts": 1796720993.843,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080909572ADBD08CA3F45980763A",
+   "handle": "michelle.stan4",
+   "name": "Michelle Stan",
+   "text": "whats wrong",
+   "ts": 1796720998.336,
    "rank": "plain"
   }
  ]
