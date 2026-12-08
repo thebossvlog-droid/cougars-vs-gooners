@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:18:54.581228+00:00",
- "count": 229,
+ "generated_at": "2026-12-08T08:19:29.808274+00:00",
+ "count": 231,
  "comments": [
-  {
-   "id": "20261208161117DD01CFF6A4D7AE0C28BB",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "that's my tell too",
-   "ts": 1796717478.149,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808112400ED199E1E185D2E1286",
-   "handle": "effinkr",
-   "name": "Kr",
-   "text": "ive been on a break from tiktox",
-   "ts": 1796717485.139,
-   "rank": "plain"
-  },
   {
    "id": "2026120808114217035684A88D4A29A6B5",
    "handle": "totalmess7",
@@ -322,6 +306,22 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "Can I follow you to the bathroom ?!🤣🤣🤣",
    "ts": 1796717931.755,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081900B0AFE485EF8EB0E004F0",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Hey TM!!!",
+   "ts": 1796717941.064,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081913CCECABC380C5CDE03861",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Yesssssss",
+   "ts": 1796717953.655,
    "rank": "team"
   }
  ]
