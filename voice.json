@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:32:02Z",
+ "generated_at": "2026-12-08T08:32:24Z",
  "clips": [
-  {
-   "id": "20261208162618368B8B0B3758F7103F75",
-   "name": "Theresa",
-   "handle": "theresabkaline",
-   "text": "I didn't see the g at the beginning",
-   "rank": "plain",
-   "ts": 1796718379.173,
-   "url": "voice/20261208162618368B8B0B3758F7103F75.mp3"
-  },
-  {
-   "id": "2026120808263671EF61E1A8BC15E5D63E",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "Chuggs moved in with me her in Vegas",
-   "rank": "plain",
-   "ts": 1796718396.861,
-   "url": "voice/2026120808263671EF61E1A8BC15E5D63E.mp3"
-  },
   {
    "id": "20261208162652620B32A05E02B0068C8A",
    "name": "Theresa",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796718713.771,
    "url": "voice/202612081631537D3C91F52364C5A7D4A8.mp3"
+  },
+  {
+   "id": "2026120808315881E43849F22E1BE0B33B",
+   "name": "Autumn 🍂 boss b!tch",
+   "handle": "autumnrjordan",
+   "text": "I checked out the website too, it looks good ❤️",
+   "rank": "plain",
+   "ts": 1796718718.978,
+   "url": "voice/2026120808315881E43849F22E1BE0B33B.mp3"
+  },
+  {
+   "id": "202612080832004E0B4DB37E3D1FDFC9C5",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "You know it",
+   "rank": "plain",
+   "ts": 1796718721.169,
+   "url": "voice/202612080832004E0B4DB37E3D1FDFC9C5.mp3"
   }
  ]
 }
