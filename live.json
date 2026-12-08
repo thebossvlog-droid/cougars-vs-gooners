@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:17:17.124720+00:00",
- "count": 519,
+ "generated_at": "2026-12-08T09:18:28.610605+00:00",
+ "count": 521,
  "comments": [
-  {
-   "id": "20261208090837CD78BAF672A297DE33BC",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "very nice",
-   "ts": 1796720917.532,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208090859744F88BC9602A1E02878",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "nice to cuddle with",
-   "ts": 1796720940.324,
-   "rank": "plain"
-  },
   {
    "id": "202612080909102ADBD08CA3F45980634F",
    "handle": "michelle.stan4",
@@ -322,6 +306,22 @@
    "name": "annielasley_ohbs68",
    "text": "Hello 👋",
    "ts": 1796721435.144,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091732B415D772DB6A6DDF18D4",
+   "handle": "plumbear420",
+   "name": "Plum",
+   "text": "I made him fall in love #skullacougar",
+   "ts": 1796721452.88,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091816A74254CD83211ADCD4F3",
+   "handle": "sherry.king593",
+   "name": "🦋Blue",
+   "text": "good morning",
+   "ts": 1796721497.111,
    "rank": "plain"
   }
  ]
