@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:53:51Z",
+ "generated_at": "2026-12-08T08:54:45Z",
  "clips": [
-  {
-   "id": "20261208084322C50AB024681CDFDE36C4",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Insanity",
-   "rank": "team",
-   "ts": 1796719402.64,
-   "url": "voice/20261208084322C50AB024681CDFDE36C4.mp3"
-  },
-  {
-   "id": "2026120808433628F1B6F1CBD93EE0F4D8",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "@Ms BossQueen young Hi beautiful",
-   "rank": "plain",
-   "ts": 1796719416.82,
-   "url": "voice/2026120808433628F1B6F1CBD93EE0F4D8.mp3"
-  },
-  {
-   "id": "20261208164343EFCF8F8AD911241112EB",
-   "name": "Mudoz Exclusive",
-   "handle": "phvendor1",
-   "text": "It my birthday 🎂 today",
-   "rank": "plain",
-   "ts": 1796719424.206,
-   "url": "voice/20261208164343EFCF8F8AD911241112EB.mp3"
-  },
-  {
-   "id": "20261208084346037CB4511761E9DDD210",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Down to 200 people.. our team",
-   "rank": "team",
-   "ts": 1796719426.764,
-   "url": "voice/20261208084346037CB4511761E9DDD210.mp3"
-  },
-  {
-   "id": "20261208084437095C7CE77370AEDE5877",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "That’s what I saw too TM.. was goin off of what Jacob said lol 😝",
-   "rank": "team",
-   "ts": 1796719477.665,
-   "url": "voice/20261208084437095C7CE77370AEDE5877.mp3"
-  },
   {
    "id": "20261208084445095C7CE77370AEDE58F9",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +226,51 @@
    "rank": "team",
    "ts": 1796720007.518,
    "url": "voice/2026120808532624DCEE0E2239772DAAFD.mp3"
+  },
+  {
+   "id": "20261208085349A4D2D882B32CE52DA22D",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "Your email told me you were live!",
+   "rank": "team",
+   "ts": 1796720029.864,
+   "url": "voice/20261208085349A4D2D882B32CE52DA22D.mp3"
+  },
+  {
+   "id": "202612080853564B93E372F2B7572B0FFC",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "Hey Messy!!",
+   "rank": "team",
+   "ts": 1796720037.283,
+   "url": "voice/202612080853564B93E372F2B7572B0FFC.mp3"
+  },
+  {
+   "id": "2026120816540747680680A4457D0E68ED",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "new device is neat",
+   "rank": "plain",
+   "ts": 1796720047.494,
+   "url": "voice/2026120816540747680680A4457D0E68ED.mp3"
+  },
+  {
+   "id": "202612080854129FD2797C4B25A3E022F0",
+   "name": "🦋✨️🦋 HollyAnne 🦋✨️🦋",
+   "handle": "hollyanne69",
+   "text": "hello",
+   "rank": "plain",
+   "ts": 1796720052.38,
+   "url": "voice/202612080854129FD2797C4B25A3E022F0.mp3"
+  },
+  {
+   "id": "202612080854314EE4FB18F0FD59DD7CCC",
+   "name": "🦋✨️🦋 HollyAnne 🦋✨️🦋",
+   "handle": "hollyanne69",
+   "text": "how are you??",
+   "rank": "plain",
+   "ts": 1796720071.767,
+   "url": "voice/202612080854314EE4FB18F0FD59DD7CCC.mp3"
   }
  ]
 }
