@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:58:21Z",
+ "generated_at": "2026-12-08T08:59:15Z",
  "clips": [
-  {
-   "id": "202612080848025B104C22D444EADDD792",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "What you eatin tonight Jacob ?!",
-   "rank": "team",
-   "ts": 1796719683.31,
-   "url": "voice/202612080848025B104C22D444EADDD792.mp3"
-  },
   {
    "id": "202612080848325889CCF9B8B317DDD492",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +262,15 @@
    "rank": "team",
    "ts": 1796720285.459,
    "url": "voice/202612080858042FAE5D5BC6E31FC90486.mp3"
+  },
+  {
+   "id": "20261208085849BCE12493234367DE0C85",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "I been working crazy hours trying to meet holiday deadline 😮‍💨",
+   "rank": "plain",
+   "ts": 1796720329.966,
+   "url": "voice/20261208085849BCE12493234367DE0C85.mp3"
   }
  ]
 }
