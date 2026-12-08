@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:16:00.478274+00:00",
- "count": 212,
+ "generated_at": "2026-12-08T08:16:33.170674+00:00",
+ "count": 214,
  "comments": [
-  {
-   "id": "2026120808090578B506C5C2C9012E9642",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "Have an amazing night Jacob!!! 🫶🏼",
-   "ts": 1796717345.89,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080809135B3F7C6C6010EC2D88C1",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 ",
-   "ts": 1796717353.977,
-   "rank": "team"
-  },
   {
    "id": "202612081609290CF5A8E1285B800A538D",
    "handle": "herbalpriincess",
@@ -323,6 +307,22 @@
    "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 of course! I am so happy to have a friend like you Julie! Thank u🥹🩵",
    "ts": 1796717749.449,
    "rank": "plain"
+  },
+  {
+   "id": "2026120808160619D3C979C143C62D25DE",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I can't hear it on site",
+   "ts": 1796717766.749,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081630D9D924FE12A443E089E7",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 yesss meee toooo!!! You’re amazing 🤩 ❤️😁",
+   "ts": 1796717790.869,
+   "rank": "team"
   }
  ]
 }
