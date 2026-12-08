@@ -1,105 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:03:16.873533+00:00",
- "count": 123,
+ "generated_at": "2026-12-08T08:04:25.639354+00:00",
+ "count": 135,
  "comments": [
-  {
-   "id": "20261208074315030EF0D29CDE062E4F0A",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "cougarcrusade.com",
-   "ts": 1796715796.047,
-   "rank": "team"
-  },
-  {
-   "id": "202612081543180CC707E336DB110F3E5C",
-   "handle": "roxy.roller67",
-   "name": "Roxy Roller",
-   "text": "Cuz the buds aren’t in your ears",
-   "ts": 1796715798.434,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080743374CCE3924ABDA132D22FA",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "Agreed",
-   "ts": 1796715817.723,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208074342EB8DB8D2BBEAA32F2B4B",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "Night",
-   "ts": 1796715822.945,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208074442CD1B06C2268EA22CCC99",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@🐦‍🔥🌙FoxyMama🦊🧞‍♀️ helloooo",
-   "ts": 1796715883.382,
-   "rank": "team"
-  },
-  {
-   "id": "20261208074444CBCB37301B2EE129E70D",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "I love you 😉",
-   "ts": 1796715885.369,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120807445133AE1C1CB3A2152CF590",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Mama D hinagain",
-   "ts": 1796715891.763,
-   "rank": "team"
-  },
-  {
-   "id": "20261208074456704EEE01807EA92BF992",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Mariposa 🧡💛💜",
-   "ts": 1796715897.258,
-   "rank": "team"
-  },
-  {
-   "id": "202612081545022B89C0D207A9B5BEF599",
-   "handle": "febbyjito",
-   "name": "Febby Jito",
-   "text": "Hi",
-   "ts": 1796715903.011,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080745060B1DD142AA257B2CC34F",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Mariposa thank you",
-   "ts": 1796715907.367,
-   "rank": "team"
-  },
-  {
-   "id": "20261208074530F21249E6733432DD9D54",
-   "handle": "lokelley",
-   "name": "Lauren",
-   "text": "Hiii hello",
-   "ts": 1796715930.858,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080745532971646D4CDD08DE9654",
-   "handle": "lokelley",
-   "name": "Lauren",
-   "text": "I’m from Alabama 🫶🏼",
-   "ts": 1796715953.614,
-   "rank": "plain"
-  },
   {
    "id": "20261208074554D38007216C76792D17A3",
    "handle": "totalmess7",
@@ -323,6 +227,102 @@
    "text": "r",
    "ts": 1796716928.09,
    "rank": "team"
+  },
+  {
+   "id": "20261208160247BFE41D8A58A6DBE8544A",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "m",
+   "ts": 1796716968.06,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080802569A25BDEC82B776DD4FD4",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "What do I hear running in your house?",
+   "ts": 1796716977.003,
+   "rank": "team"
+  },
+  {
+   "id": "2026120816025735ED0A2A9045DC2A4CF9",
+   "handle": "serrypera",
+   "name": "sherry Pera Javar",
+   "text": "hello how are you,",
+   "ts": 1796716977.692,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808025951637FF0BE3EFF2C0C8F",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Kr 🧡",
+   "ts": 1796716979.907,
+   "rank": "team"
+  },
+  {
+   "id": "2026120816030360E92E9465D7DB061DAB",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "@totalmess7 🥚🐥 lmao",
+   "ts": 1796716983.597,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208080304C6E1EB031FDABBE3F5AF",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Clock ??🤔",
+   "ts": 1796716985.267,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808033086D3708740B5F9DF89C3",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Let’s gooooo",
+   "ts": 1796717010.541,
+   "rank": "team"
+  },
+  {
+   "id": "202612080803322D1FA7CD1DB54D290A18",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Theresa I was spelling gorgeous, lol",
+   "ts": 1796717013.111,
+   "rank": "team"
+  },
+  {
+   "id": "202612080803414B1762D780CE97DE3B11",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I yeahhhh",
+   "ts": 1796717021.991,
+   "rank": "team"
+  },
+  {
+   "id": "20261208080356C772C54D3028BE2EA053",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "ok brb",
+   "ts": 1796717037.516,
+   "rank": "team"
+  },
+  {
+   "id": "20261208160357259A76200C99C4BA7BA6",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "@totalmess7 🥚🐥 oh lol, i just saw the o r g 🤣",
+   "ts": 1796717037.606,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081604204FA77F1AC16F91589F51",
+   "handle": "serrypera",
+   "name": "sherry Pera Javar",
+   "text": "hello shout from Philippines",
+   "ts": 1796717060.861,
+   "rank": "plain"
   }
  ]
 }
