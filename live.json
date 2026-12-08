@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:16:04.398198+00:00",
- "count": 516,
+ "generated_at": "2026-12-08T09:17:17.124720+00:00",
+ "count": 519,
  "comments": [
-  {
-   "id": "2026120809080185A62607FFC9ECDE1519",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "4am its time for u to get up",
-   "ts": 1796720882.062,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208090817E018FBC9CE2166E312A4",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "Bosssss getting so big and lean afffff 🥵🥵🥵",
-   "ts": 1796720898.136,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208170834A99F3002507CB3C72C7C",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "ur arms r bigger I can swing on them now",
-   "ts": 1796720914.751,
-   "rank": "plain"
-  },
   {
    "id": "20261208090837CD78BAF672A297DE33BC",
    "handle": "dennise.halverson",
@@ -322,6 +298,30 @@
    "name": "Gram Gram",
    "text": "well im glad I came in to say hi",
    "ts": 1796721358.24,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091611633DA64AC219E7DF46F2",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "have a beautiful day you both",
+   "ts": 1796721371.617,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208171634F76E69F47F60EDBAC8C7",
+   "handle": "eva_mato1",
+   "name": "evaa001",
+   "text": "hello",
+   "ts": 1796721394.819,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091714EAA4014366F57BDCFE66",
+   "handle": "annielasley_ohbs68",
+   "name": "annielasley_ohbs68",
+   "text": "Hello 👋",
+   "ts": 1796721435.144,
    "rank": "plain"
   }
  ]
