@@ -1,70 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:38:10Z",
+ "generated_at": "2026-12-08T08:39:05Z",
  "clips": [
-  {
-   "id": "20261208163428FF26EAC2EF9B32BF19F0",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Almost",
-   "rank": "plain",
-   "ts": 1796718869.463,
-   "url": "voice/20261208163428FF26EAC2EF9B32BF19F0.mp3"
-  },
-  {
-   "id": "202612080834297E27D209EC37707A0152",
-   "name": "Dayna 🖤",
-   "handle": "daynalou90",
-   "text": "Your the boss 😂",
-   "rank": "plain",
-   "ts": 1796718870.387,
-   "url": "voice/202612080834297E27D209EC37707A0152.mp3"
-  },
-  {
-   "id": "20261208163431E2754B0655BC3403A517",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "Bos King",
-   "rank": "team",
-   "ts": 1796718872.065,
-   "url": "voice/20261208163431E2754B0655BC3403A517.mp3"
-  },
-  {
-   "id": "20261208163433016DDE9A6F898ABC4333",
-   "name": "The Jennie Report",
-   "handle": "thejenniereport",
-   "text": "the sign in is a bit hard. Anyone else have issue or just me",
-   "rank": "plain",
-   "ts": 1796718873.912,
-   "url": "voice/20261208163433016DDE9A6F898ABC4333.mp3"
-  },
-  {
-   "id": "202612081634411F80AC469B8960CAEF7E",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "U just Phuc iy it up",
-   "rank": "plain",
-   "ts": 1796718882.343,
-   "url": "voice/202612081634411F80AC469B8960CAEF7E.mp3"
-  },
-  {
-   "id": "2026120808344588DE0B32B7D3C9DBEA87",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "No going down lol",
-   "rank": "plain",
-   "ts": 1796718885.438,
-   "url": "voice/2026120808344588DE0B32B7D3C9DBEA87.mp3"
-  },
-  {
-   "id": "2026120816345716BB43304A9E5AAE21E8",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Loook",
-   "rank": "plain",
-   "ts": 1796718897.771,
-   "url": "voice/2026120816345716BB43304A9E5AAE21E8.mp3"
-  },
   {
    "id": "202612081635009BF01D8FAC29FE0E7B84",
    "name": "The Jennie Report",
@@ -271,6 +208,69 @@
    "rank": "plain",
    "ts": 1796719064.866,
    "url": "voice/202612081637444F004A42BBA020B56BB6.mp3"
+  },
+  {
+   "id": "2026120816375030F41070E88A61026EA2",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Jules is Soo funny!",
+   "rank": "plain",
+   "ts": 1796719070.965,
+   "url": "voice/2026120816375030F41070E88A61026EA2.mp3"
+  },
+  {
+   "id": "20261208083753FCFEC0BF7644DFE091EB",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Lily 🇨🇦 🇲🇰 hehehehe hey Lily!!",
+   "rank": "team",
+   "ts": 1796719073.943,
+   "url": "voice/20261208083753FCFEC0BF7644DFE091EB.mp3"
+  },
+  {
+   "id": "202612081638016D7D4BDD125AD8BC430D",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "hey Vixxen🫶🏽",
+   "rank": "team",
+   "ts": 1796719082.136,
+   "url": "voice/202612081638016D7D4BDD125AD8BC430D.mp3"
+  },
+  {
+   "id": "202612081638097D909AB95BB53D1107A2",
+   "name": "The Jennie Report",
+   "handle": "thejenniereport",
+   "text": "Do you have like literally trying to help you right now? I think I’m just gonna have a good one.",
+   "rank": "plain",
+   "ts": 1796719090.387,
+   "url": "voice/202612081638097D909AB95BB53D1107A2.mp3"
+  },
+  {
+   "id": "20261208163830AC3E420A47BB6D110D68",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hey. So if Jacob and had a match of whatever, who would win?",
+   "rank": "plain",
+   "ts": 1796719111.572,
+   "url": "voice/20261208163830AC3E420A47BB6D110D68.mp3"
+  },
+  {
+   "id": "20261208083831C0CBE9CA7BF244DD2ECC",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Lily 🇨🇦 🇲🇰 I’m happy you see me!! 💋💋",
+   "rank": "team",
+   "ts": 1796719111.788,
+   "url": "voice/20261208083831C0CBE9CA7BF244DD2ECC.mp3"
+  },
+  {
+   "id": "20261208083832BF0677C5B0E436E04A44",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "No email booo :(",
+   "rank": "plain",
+   "ts": 1796719112.481,
+   "url": "voice/20261208083832BF0677C5B0E436E04A44.mp3"
   }
  ]
 }
