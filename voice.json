@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:19:36Z",
+ "generated_at": "2026-12-08T08:20:05Z",
  "clips": [
-  {
-   "id": "2026120808130004C914DDB1349EDE8217",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 he tells me this daily!! Gotta keep looking forward… positivity always",
-   "rank": "team",
-   "ts": 1796717580.832,
-   "url": "voice/2026120808130004C914DDB1349EDE8217.mp3"
-  },
   {
    "id": "20261208081321244E8402547DAADE2190",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +262,15 @@
    "rank": "team",
    "ts": 1796717953.655,
    "url": "voice/20261208081913CCECABC380C5CDE03861.mp3"
+  },
+  {
+   "id": "2026120816192813EAA8F1964B730DE05F",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "dont forget your heart me",
+   "rank": "team",
+   "ts": 1796717968.426,
+   "url": "voice/2026120816192813EAA8F1964B730DE05F.mp3"
   }
  ]
 }
