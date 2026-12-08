@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:16:10Z",
+ "generated_at": "2026-12-08T08:16:40Z",
  "clips": [
-  {
-   "id": "2026120808090578B506C5C2C9012E9642",
-   "name": "a3a",
-   "handle": "x___a3a___x",
-   "text": "Have an amazing night Jacob!!! 🫶🏼",
-   "rank": "plain",
-   "ts": 1796717345.89,
-   "url": "voice/2026120808090578B506C5C2C9012E9642.mp3"
-  },
-  {
-   "id": "202612080809135B3F7C6C6010EC2D88C1",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 ",
-   "rank": "team",
-   "ts": 1796717353.977,
-   "url": "voice/202612080809135B3F7C6C6010EC2D88C1.mp3"
-  },
   {
    "id": "2026120808094391757419CB4D372C6F5C",
    "name": "a3a",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796717749.449,
    "url": "voice/202612081615486586AAC1465CDDB4564A.mp3"
+  },
+  {
+   "id": "2026120808160619D3C979C143C62D25DE",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "I can't hear it on site",
+   "rank": "team",
+   "ts": 1796717766.749,
+   "url": "voice/2026120808160619D3C979C143C62D25DE.mp3"
+  },
+  {
+   "id": "20261208081630D9D924FE12A443E089E7",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 yesss meee toooo!!! You’re amazing 🤩 ❤️😁",
+   "rank": "team",
+   "ts": 1796717790.869,
+   "url": "voice/20261208081630D9D924FE12A443E089E7.mp3"
   }
  ]
 }
