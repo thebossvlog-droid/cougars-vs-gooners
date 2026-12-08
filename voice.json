@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:38:15Z",
+ "generated_at": "2026-12-08T09:39:11Z",
  "clips": [
-  {
-   "id": "20261208092334E4BBB762653A8FDDEEAB",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "Flex for us yaaasss",
-   "rank": "plain",
-   "ts": 1796721814.509,
-   "url": "voice/20261208092334E4BBB762653A8FDDEEAB.mp3"
-  },
   {
    "id": "20261208092346F590AFB8C4B3CD42AC9B",
    "name": "Babsy Mona",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796722660.588,
    "url": "voice/20261208173740A3EADDB491F769EC227D.mp3"
+  },
+  {
+   "id": "202612080938253C299E90A91437DEB43D",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Cute 😇😇",
+   "rank": "plain",
+   "ts": 1796722705.58,
+   "url": "voice/202612080938253C299E90A91437DEB43D.mp3"
   }
  ]
 }
