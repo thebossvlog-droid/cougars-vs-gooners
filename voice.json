@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:01:59Z",
+ "generated_at": "2026-12-08T09:02:55Z",
  "clips": [
-  {
-   "id": "20261208084905AE1347AA8D5774DF8655",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "You can eat my avocado 🥑 Jacob.",
-   "rank": "team",
-   "ts": 1796719745.834,
-   "url": "voice/20261208084905AE1347AA8D5774DF8655.mp3"
-  },
-  {
-   "id": "20261208085019CF9D7271B4D4ACDD19CC",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "My avocados have been awful toooo",
-   "rank": "team",
-   "ts": 1796719820.307,
-   "url": "voice/20261208085019CF9D7271B4D4ACDD19CC.mp3"
-  },
-  {
-   "id": "20261208085033DCB3F0B1DF378CDDC459",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yeess Ive made that before!!",
-   "rank": "team",
-   "ts": 1796719833.642,
-   "url": "voice/20261208085033DCB3F0B1DF378CDDC459.mp3"
-  },
   {
    "id": "2026120808504213B62DDE3A8AAADC1A22",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796720492.431,
    "url": "voice/20261208090132DDBF50380E4C94DD593C.mp3"
+  },
+  {
+   "id": "20261208170155A4BC8076DA762EC84CB5",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "lol",
+   "rank": "plain",
+   "ts": 1796720515.948,
+   "url": "voice/20261208170155A4BC8076DA762EC84CB5.mp3"
+  },
+  {
+   "id": "20261208090217830B319DB14735DF6280",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "That makes sense",
+   "rank": "plain",
+   "ts": 1796720537.448,
+   "url": "voice/20261208090217830B319DB14735DF6280.mp3"
+  },
+  {
+   "id": "20261208170238CBA061A2CA5DABC502ED",
+   "name": "annamarie.8873gmail.com",
+   "handle": "annamarie.8873gmail.com",
+   "text": "Hi",
+   "rank": "plain",
+   "ts": 1796720559.21,
+   "url": "voice/20261208170238CBA061A2CA5DABC502ED.mp3"
   }
  ]
 }
