@@ -1,89 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:46:45.450981+00:00",
- "count": 101,
+ "generated_at": "2026-12-08T07:48:20.284420+00:00",
+ "count": 111,
  "comments": [
-  {
-   "id": "20261208153830B4061A4F6B9AFDA52035",
-   "handle": "theresabkaline",
-   "name": "Theresa",
-   "text": "it won't translate",
-   "ts": 1796715510.849,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073834F4CB2D33B586E42C9BDD",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "🤣🤣🤣",
-   "ts": 1796715514.825,
-   "rank": "team"
-  },
-  {
-   "id": "202612080738511B2DF5D5927C272DC413",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Theresa I couldn't translate either. brb",
-   "ts": 1796715531.663,
-   "rank": "team"
-  },
-  {
-   "id": "202612080738539F6A52577D88112CB4D9",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "hello again",
-   "ts": 1796715534.377,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080739067AB5D82C3D1EFE2C1C4A",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "I just learned about lats. I’m 2026 Ms Indiana Figure",
-   "ts": 1796715547.093,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080739299D232E8EC17AB92D8C4D",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "That’s awesome!",
-   "ts": 1796715570.298,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073952D8B961EDC1F02A2DDCA1",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "That’s crazy",
-   "ts": 1796715592.74,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080740017AB5D82C3D1EFE2C2192",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "I’m 50. So I have to be careful",
-   "ts": 1796715601.648,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208074005D1D6D3DB4701C42E4E14",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "how are you feeling today?",
-   "ts": 1796715605.971,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120807402054CD2881B1274E2CBC3D",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "I'm lit up",
-   "ts": 1796715621.065,
-   "rank": "plain"
-  },
   {
    "id": "202612080740583A1DD60CE013BA2CD9C7",
    "handle": "karibuilt",
@@ -323,6 +243,86 @@
    "text": "@totalmess7 🥚🐥 woohoo!",
    "ts": 1796716002.069,
    "rank": "plain"
+  },
+  {
+   "id": "202612080746433799EC4F3ACDF2DD0A62",
+   "handle": "lokelley",
+   "name": "Lauren",
+   "text": "😍",
+   "ts": 1796716003.805,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080746551E8CF91717E4722FAB40",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "love lift me up where we belong 🎵🎵🎵",
+   "ts": 1796716016.389,
+   "rank": "team"
+  },
+  {
+   "id": "202612080747091E8CF91717E4722FABF8",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Lauren welcome to our team 🥳🥳🥳",
+   "ts": 1796716030.058,
+   "rank": "team"
+  },
+  {
+   "id": "2026120807471215C1C3F5ADF8C9DE0812",
+   "handle": "andrea.powell841",
+   "name": "Andrea",
+   "text": "hey you",
+   "ts": 1796716033.441,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074716E83894FEB1B39B2E8BA6",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "young rich men",
+   "ts": 1796716036.446,
+   "rank": "team"
+  },
+  {
+   "id": "20261208074723B2B4063FFE4500DC2100",
+   "handle": "lokelley",
+   "name": "Lauren",
+   "text": "Oh how lovely thank you!",
+   "ts": 1796716043.663,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080747291149D4DFE9AC8328DEE5",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I'm looking for a man in finance 🎵🎵🎵",
+   "ts": 1796716050.07,
+   "rank": "team"
+  },
+  {
+   "id": "202612080747512B418DC19B91AC2D82CC",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "I have a date tomorrow",
+   "ts": 1796716072.168,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074804B06449CFB03A082CAF2E",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 ",
+   "ts": 1796716084.835,
+   "rank": "team"
+  },
+  {
+   "id": "20261208154813553E852962CA60B51B94",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "hello baby 💋🧡",
+   "ts": 1796716094.398,
+   "rank": "team"
   }
  ]
 }
