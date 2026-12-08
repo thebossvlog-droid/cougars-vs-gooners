@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:36:02Z",
+ "generated_at": "2026-12-08T08:36:35Z",
  "clips": [
-  {
-   "id": "20261208083221B1218E9459E37ADEEF1D",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "I’ll always love you guys",
-   "rank": "plain",
-   "ts": 1796718741.805,
-   "url": "voice/20261208083221B1218E9459E37ADEEF1D.mp3"
-  },
-  {
-   "id": "202612081632443AA8FE64C8392010C6FB",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Jacob. Don’t mind me",
-   "rank": "plain",
-   "ts": 1796718765.318,
-   "url": "voice/202612081632443AA8FE64C8392010C6FB.mp3"
-  },
-  {
-   "id": "202612081632487E94EC1499AE92E8480F",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Lol",
-   "rank": "plain",
-   "ts": 1796718768.964,
-   "url": "voice/202612081632487E94EC1499AE92E8480F.mp3"
-  },
-  {
-   "id": "2026120816330021DA6A1BF13CC4D3598C",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Exactly",
-   "rank": "plain",
-   "ts": 1796718781.334,
-   "url": "voice/2026120816330021DA6A1BF13CC4D3598C.mp3"
-  },
   {
    "id": "202612081633043AFEE6D48F5442A51890",
    "name": "Lily 🇨🇦 🇲🇰",
@@ -271,6 +235,42 @@
    "rank": "team",
    "ts": 1796718931.134,
    "url": "voice/20261208083530016103E1AED38BDDF108.mp3"
+  },
+  {
+   "id": "202612080835432B6D5948D02AA5DE77BC",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "He was expecting a blond Barbie doll. Young looking fake boobs etc.The norn here",
+   "rank": "plain",
+   "ts": 1796718943.548,
+   "url": "voice/202612080835432B6D5948D02AA5DE77BC.mp3"
+  },
+  {
+   "id": "2026120816354996F7B90D05639DB51032",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "U need to shave",
+   "rank": "plain",
+   "ts": 1796718950.515,
+   "url": "voice/2026120816354996F7B90D05639DB51032.mp3"
+  },
+  {
+   "id": "20261208083601315055AB5C5602E43898",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "Yes",
+   "rank": "plain",
+   "ts": 1796718962.329,
+   "url": "voice/20261208083601315055AB5C5602E43898.mp3"
+  },
+  {
+   "id": "202612081636117B224A54AFDEDACE37B0",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "Mine signed me out. So I had to search to login. But I found it.",
+   "rank": "plain",
+   "ts": 1796718971.952,
+   "url": "voice/202612081636117B224A54AFDEDACE37B0.mp3"
   }
  ]
 }
