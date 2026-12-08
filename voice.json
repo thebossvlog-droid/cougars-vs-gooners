@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:37:38Z",
+ "generated_at": "2026-12-08T08:38:10Z",
  "clips": [
-  {
-   "id": "20261208163411D7CDCD47B307630E11F6",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "yes",
-   "rank": "team",
-   "ts": 1796718852.533,
-   "url": "voice/20261208163411D7CDCD47B307630E11F6.mp3"
-  },
   {
    "id": "20261208163428FF26EAC2EF9B32BF19F0",
    "name": "Lily 🇨🇦 🇲🇰",
@@ -100,33 +91,6 @@
    "rank": "team",
    "ts": 1796718905.373,
    "url": "voice/20261208083504F7F3E38BACB5E62D65F2.mp3"
-  },
-  {
-   "id": "202612081635096529C76A14F5F2CDCEED",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "Yeah the sign in makes you think you’re signing in but you subscribe",
-   "rank": "plain",
-   "ts": 1796718910.188,
-   "url": "voice/202612081635096529C76A14F5F2CDCEED.mp3"
-  },
-  {
-   "id": "2026120816351020ECFF27528318A94452",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Come",
-   "rank": "plain",
-   "ts": 1796718910.902,
-   "url": "voice/2026120816351020ECFF27528318A94452.mp3"
-  },
-  {
-   "id": "20261208163516DD8EA9A35C3A950B5105",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Lmao",
-   "rank": "plain",
-   "ts": 1796718916.896,
-   "url": "voice/20261208163516DD8EA9A35C3A950B5105.mp3"
   },
   {
    "id": "2026120816351996C40E83E648E4FEF6DC",
@@ -271,6 +235,42 @@
    "rank": "team",
    "ts": 1796719040.579,
    "url": "voice/202612080837200054988F2BCFCBDE8242.mp3"
+  },
+  {
+   "id": "20261208163733B34D91A6A1E769C3D154",
+   "name": "The Jennie Report",
+   "handle": "thejenniereport",
+   "text": "That would be cool. Instead of scrolling all the way down",
+   "rank": "plain",
+   "ts": 1796719054.216,
+   "url": "voice/20261208163733B34D91A6A1E769C3D154.mp3"
+  },
+  {
+   "id": "202612081637331E01EDD1685691BE6A6A",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hahahhahahahha",
+   "rank": "plain",
+   "ts": 1796719054.383,
+   "url": "voice/202612081637331E01EDD1685691BE6A6A.mp3"
+  },
+  {
+   "id": "202612081637429C435B7CEE5B0D0D62A4",
+   "name": "The Jennie Report",
+   "handle": "thejenniereport",
+   "text": "From locket?",
+   "rank": "plain",
+   "ts": 1796719063.339,
+   "url": "voice/202612081637429C435B7CEE5B0D0D62A4.mp3"
+  },
+  {
+   "id": "202612081637444F004A42BBA020B56BB6",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "I touched the locket and said it was on and the. I kept pressing it",
+   "rank": "plain",
+   "ts": 1796719064.866,
+   "url": "voice/202612081637444F004A42BBA020B56BB6.mp3"
   }
  ]
 }
