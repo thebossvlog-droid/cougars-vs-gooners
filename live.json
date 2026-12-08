@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:15:06.156907+00:00",
- "count": 208,
+ "generated_at": "2026-12-08T08:16:00.478274+00:00",
+ "count": 212,
  "comments": [
-  {
-   "id": "20261208080845FD8A3D60ADF3462D1E44",
-   "handle": "effinkr",
-   "name": "Kr",
-   "text": "I am",
-   "ts": 1796717325.788,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808084764EDABE9708EA82C9F9E",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 I'm try to call tomorrow after day job",
-   "ts": 1796717327.681,
-   "rank": "team"
-  },
-  {
-   "id": "20261208080847E03B5165AFC992DF4E13",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@a3a hey pretty! We’ve missed youuuu!!!",
-   "ts": 1796717327.876,
-   "rank": "team"
-  },
-  {
-   "id": "202612080809055B3F7C6C6010EC2D8833",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Erin⚡️Elizabeth hey girl hey",
-   "ts": 1796717345.864,
-   "rank": "team"
-  },
   {
    "id": "2026120808090578B506C5C2C9012E9642",
    "handle": "x___a3a___x",
@@ -323,6 +291,38 @@
    "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 Gawd I hope soooo!! Thank you for always being here with me.. we need each other❤️",
    "ts": 1796717695.869,
    "rank": "team"
+  },
+  {
+   "id": "20261208081509CF3862F7B59C452CB367",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "BOSS BOT totalmess is one word",
+   "ts": 1796717709.821,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081517EC470C386A9CB4DEBEA8",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@totalmess7 🥚🐥 ❤️❤️❤️❤️❤️❤️❤️❤️",
+   "ts": 1796717717.619,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081543FDECCFE438856CDDC249",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Boss bot make Julie sound sassy and classy",
+   "ts": 1796717743.614,
+   "rank": "team"
+  },
+  {
+   "id": "202612081615486586AAC1465CDDB4564A",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 of course! I am so happy to have a friend like you Julie! Thank u🥹🩵",
+   "ts": 1796717749.449,
+   "rank": "plain"
   }
  ]
 }
