@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:10:39Z",
+ "generated_at": "2026-12-08T08:11:35Z",
  "clips": [
-  {
-   "id": "202612081604204FA77F1AC16F91589F51",
-   "name": "sherry Pera Javar",
-   "handle": "serrypera",
-   "text": "hello shout from Philippines",
-   "rank": "plain",
-   "ts": 1796717060.861,
-   "url": "voice/202612081604204FA77F1AC16F91589F51.mp3"
-  },
-  {
-   "id": "20261208080434B3CD80FDAB31DD2D52DC",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Theresa I thought you were spelling asmr lol",
-   "rank": "team",
-   "ts": 1796717075.05,
-   "url": "voice/20261208080434B3CD80FDAB31DD2D52DC.mp3"
-  },
-  {
-   "id": "20261208080442DD24887CBA59582CE278",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "I'm probably gonna be the typical baby girl and fall asleep here tonight.",
-   "rank": "plain",
-   "ts": 1796717082.524,
-   "url": "voice/20261208080442DD24887CBA59582CE278.mp3"
-  },
-  {
-   "id": "2026120808044660F6D6C971954B2CECFA",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@✌🏻Jess_luv💙🌻🥀 welcome back",
-   "rank": "team",
-   "ts": 1796717087.173,
-   "url": "voice/2026120808044660F6D6C971954B2CECFA.mp3"
-  },
   {
    "id": "202612080805099063E2F53BA6FCDEC6A2",
    "name": "Penske 🐬",
@@ -271,6 +235,42 @@
    "rank": "plain",
    "ts": 1796717415.804,
    "url": "voice/2026120808101553C6D8B66745E52CA150.mp3"
+  },
+  {
+   "id": "20261208081023A9EE52DB998D083008EB",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@a3a ⚰️",
+   "rank": "team",
+   "ts": 1796717424.44,
+   "url": "voice/20261208081023A9EE52DB998D083008EB.mp3"
+  },
+  {
+   "id": "202612080810360487F9FAEA012D2E941D",
+   "name": "Kr",
+   "handle": "effinkr",
+   "text": "my eyes are heavy but I'm here",
+   "rank": "plain",
+   "ts": 1796717437.565,
+   "url": "voice/202612080810360487F9FAEA012D2E941D.mp3"
+  },
+  {
+   "id": "20261208161117DD01CFF6A4D7AE0C28BB",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "that's my tell too",
+   "rank": "team",
+   "ts": 1796717478.149,
+   "url": "voice/20261208161117DD01CFF6A4D7AE0C28BB.mp3"
+  },
+  {
+   "id": "2026120808112400ED199E1E185D2E1286",
+   "name": "Kr",
+   "handle": "effinkr",
+   "text": "ive been on a break from tiktox",
+   "rank": "plain",
+   "ts": 1796717485.139,
+   "url": "voice/2026120808112400ED199E1E185D2E1286.mp3"
   }
  ]
 }
