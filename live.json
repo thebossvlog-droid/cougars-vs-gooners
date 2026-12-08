@@ -1,89 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:36:20.629899+00:00",
- "count": 329,
+ "generated_at": "2026-12-08T08:37:31.475321+00:00",
+ "count": 339,
  "comments": [
-  {
-   "id": "202612080832004E0B4DB37E3D1FDFC9C5",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "You know it",
-   "ts": 1796718721.169,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208163215D05B1225649637A18632",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Isnt that ridiculous?????",
-   "ts": 1796718736.564,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208083221B1218E9459E37ADEEF1D",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "I’ll always love you guys",
-   "ts": 1796718741.805,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208163222DE870DA7D4B6FD0BB262",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey beautiful!!",
-   "ts": 1796718742.918,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080832448731E9561B17D0E032CA",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 Hi beautiful",
-   "ts": 1796718764.495,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081632443AA8FE64C8392010C6FB",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Jacob. Don’t mind me",
-   "ts": 1796718765.318,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081632487E94EC1499AE92E8480F",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Lol",
-   "ts": 1796718768.964,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120816330021DA6A1BF13CC4D3598C",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Exactly",
-   "ts": 1796718781.334,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081633043AFEE6D48F5442A51890",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Boss",
-   "ts": 1796718784.528,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208083306D7B1403262C3DACB8969",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "She went out on a Tender date last night",
-   "ts": 1796718787.309,
-   "rank": "plain"
-  },
   {
    "id": "20261208083327CA0FBA058952DFDFA8DF",
    "handle": "kimhughes555",
@@ -323,6 +243,86 @@
    "text": "Mine signed me out. So I had to search to login. But I found it.",
    "ts": 1796718971.952,
    "rank": "plain"
+  },
+  {
+   "id": "20261208163619B2219F958C5430B80178",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "Where’s the live chat on the website",
+   "ts": 1796718980.125,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080836215F539583C29DFADEA5B2",
+   "handle": "kimhughes555",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "text": "😂😂😂",
+   "ts": 1796718982.034,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208163622F205FDD037621E097CAE",
+   "handle": "lil2525",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "text": "U giys talked about it already? Like 5 days ago? Haha",
+   "ts": 1796718983.408,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080836398FFB18601C28C3E09F19",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I like both",
+   "ts": 1796719000.391,
+   "rank": "team"
+  },
+  {
+   "id": "202612081636445F8F93DFFD33690E4AC3",
+   "handle": "lil2525",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "text": "Sha ing",
+   "ts": 1796719004.734,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808365024018C890D38E2DF5DD4",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Bottom and on top",
+   "ts": 1796719011.357,
+   "rank": "team"
+  },
+  {
+   "id": "20261208163652A159C58F1F4C6AE50D71",
+   "handle": "lil2525",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "text": "Shaving",
+   "ts": 1796719013.544,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208163711D9DA355E958F5BBB9AE5",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "I can be a bottom at the top. U can be a BOTTTOOOOMMMMMM at ze top",
+   "ts": 1796719031.793,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081637155473BB924682F90F8BF7",
+   "handle": "thejenniereport",
+   "name": "The Jennie Report",
+   "text": "What about if the live voice was inside the locket.",
+   "ts": 1796719036.087,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080837200054988F2BCFCBDE8242",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I’ll touch it Jacob",
+   "ts": 1796719040.579,
+   "rank": "team"
   }
  ]
 }
