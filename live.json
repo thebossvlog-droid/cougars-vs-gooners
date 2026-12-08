@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:25:05.501353+00:00",
- "count": 253,
+ "generated_at": "2026-12-08T08:25:41.897775+00:00",
+ "count": 254,
  "comments": [
-  {
-   "id": "20261208081630D9D924FE12A443E089E7",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 yesss meee toooo!!! You’re amazing 🤩 ❤️😁",
-   "ts": 1796717790.869,
-   "rank": "team"
-  },
   {
    "id": "202612081616427D10E82925A1B1B96D8E",
    "handle": "reid1234567",
@@ -323,6 +315,14 @@
    "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hi beautiful",
    "ts": 1796718299.237,
    "rank": "plain"
+  },
+  {
+   "id": "2026120808253755205BBF5C8836E249E2",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 awe 🤭😬hi baby",
+   "ts": 1796718338.245,
+   "rank": "team"
   }
  ]
 }
