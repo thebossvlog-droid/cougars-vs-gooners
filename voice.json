@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:19:07Z",
+ "generated_at": "2026-12-08T08:19:36Z",
  "clips": [
-  {
-   "id": "202612080812207A60A82EF42BCB2EB42C",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "I've gotten 4 hours of sleep in two days, i totally get it",
-   "rank": "plain",
-   "ts": 1796717540.826,
-   "url": "voice/202612080812207A60A82EF42BCB2EB42C.mp3"
-  },
-  {
-   "id": "202612081612280A1D342A2CE3AA0290C4",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 we do need a group hug 🫂 beautiful",
-   "rank": "team",
-   "ts": 1796717548.798,
-   "url": "voice/202612081612280A1D342A2CE3AA0290C4.mp3"
-  },
   {
    "id": "2026120808130004C914DDB1349EDE8217",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796717931.755,
    "url": "voice/202612080818511A5A3C9828519BDCF117.mp3"
+  },
+  {
+   "id": "20261208081900B0AFE485EF8EB0E004F0",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Hey TM!!!",
+   "rank": "team",
+   "ts": 1796717941.064,
+   "url": "voice/20261208081900B0AFE485EF8EB0E004F0.mp3"
+  },
+  {
+   "id": "20261208081913CCECABC380C5CDE03861",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yesssssss",
+   "rank": "team",
+   "ts": 1796717953.655,
+   "url": "voice/20261208081913CCECABC380C5CDE03861.mp3"
   }
  ]
 }
