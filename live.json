@@ -1,65 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:14:52.979193+00:00",
- "count": 509,
+ "generated_at": "2026-12-08T09:16:04.398198+00:00",
+ "count": 516,
  "comments": [
-  {
-   "id": "20261208090554F18ED6AF88FA58DE4BE4",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "yes my name is Dennise",
-   "ts": 1796720754.381,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081706344DB1DF2261610CEB9722",
-   "handle": "elssadagnew",
-   "name": "elisa 21 27 444 888",
-   "text": "hi smart 👑💞👑",
-   "ts": 1796720795.161,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080907191A0F1B02381356DDC6BF",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "you both r fun at 2am",
-   "ts": 1796720840.08,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208090723C05036A0C2470BC3D452",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "Oui oui",
-   "ts": 1796720843.972,
-   "rank": "team"
-  },
-  {
-   "id": "202612080907413E9148F716375CDF3742",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "🥰🥰",
-   "ts": 1796720861.886,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080907436735BA9B878A39DF05F7",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "its been a minute",
-   "ts": 1796720863.612,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120809075429AC74473676872F8B0B",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "You look great Bos",
-   "ts": 1796720874.64,
-   "rank": "team"
-  },
   {
    "id": "2026120809080185A62607FFC9ECDE1519",
    "handle": "dennise.halverson",
@@ -323,6 +267,62 @@
    "text": "Just shave the neck. You look so 🔥",
    "ts": 1796721280.856,
    "rank": "team"
+  },
+  {
+   "id": "202612080914562E8A0187FB5B212E04D4",
+   "handle": "l8_n_later",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "text": "I got the email, bos. xoxo ❤️",
+   "ts": 1796721296.977,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091501F7F9C585B109DE2EEE89",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "Nitey nite Messy 💋💋💋",
+   "ts": 1796721302.687,
+   "rank": "team"
+  },
+  {
+   "id": "20261208091503E22731BFFC852CC9D333",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "im not one to share",
+   "ts": 1796721303.982,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091505A69B3261DAC60CDEFC26",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Love potion #666 💋💋",
+   "ts": 1796721306.02,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080915216F7063A6DEB5292D72C2",
+   "handle": "l8_n_later",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "text": "Love the emails! xoxoxo 💕",
+   "ts": 1796721322.173,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080915567D27B736AA19CC2ED238",
+   "handle": "l8_n_later",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "text": "TM ❤️❤️❤️",
+   "ts": 1796721357.349,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080915578DB3C056ECBC48DEDD39",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "well im glad I came in to say hi",
+   "ts": 1796721358.24,
+   "rank": "plain"
   }
  ]
 }
