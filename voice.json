@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:36:35Z",
+ "generated_at": "2026-12-08T08:37:07Z",
  "clips": [
-  {
-   "id": "202612081633043AFEE6D48F5442A51890",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Boss",
-   "rank": "plain",
-   "ts": 1796718784.528,
-   "url": "voice/202612081633043AFEE6D48F5442A51890.mp3"
-  },
-  {
-   "id": "20261208083306D7B1403262C3DACB8969",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "She went out on a Tender date last night",
-   "rank": "plain",
-   "ts": 1796718787.309,
-   "url": "voice/20261208083306D7B1403262C3DACB8969.mp3"
-  },
-  {
-   "id": "20261208083327CA0FBA058952DFDFA8DF",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "Very easy here",
-   "rank": "plain",
-   "ts": 1796718807.605,
-   "url": "voice/20261208083327CA0FBA058952DFDFA8DF.mp3"
-  },
-  {
-   "id": "202612081633316BE819115A21ADBDA231",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Rawr",
-   "rank": "plain",
-   "ts": 1796718811.978,
-   "url": "voice/202612081633316BE819115A21ADBDA231.mp3"
-  },
-  {
-   "id": "20261208163342F6F1E630678FD8052317",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Chu scared",
-   "rank": "plain",
-   "ts": 1796718822.876,
-   "url": "voice/20261208163342F6F1E630678FD8052317.mp3"
-  },
   {
    "id": "20261208163350D9B135EE29C05F0CC760",
    "name": "Lily 🇨🇦 🇲🇰",
@@ -271,6 +226,51 @@
    "rank": "plain",
    "ts": 1796718971.952,
    "url": "voice/202612081636117B224A54AFDEDACE37B0.mp3"
+  },
+  {
+   "id": "20261208163619B2219F958C5430B80178",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "Where’s the live chat on the website",
+   "rank": "plain",
+   "ts": 1796718980.125,
+   "url": "voice/20261208163619B2219F958C5430B80178.mp3"
+  },
+  {
+   "id": "20261208163622F205FDD037621E097CAE",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "U giys talked about it already? Like 5 days ago? Haha",
+   "rank": "plain",
+   "ts": 1796718983.408,
+   "url": "voice/20261208163622F205FDD037621E097CAE.mp3"
+  },
+  {
+   "id": "202612080836398FFB18601C28C3E09F19",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I like both",
+   "rank": "team",
+   "ts": 1796719000.391,
+   "url": "voice/202612080836398FFB18601C28C3E09F19.mp3"
+  },
+  {
+   "id": "202612081636445F8F93DFFD33690E4AC3",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Sha ing",
+   "rank": "plain",
+   "ts": 1796719004.734,
+   "url": "voice/202612081636445F8F93DFFD33690E4AC3.mp3"
+  },
+  {
+   "id": "2026120808365024018C890D38E2DF5DD4",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Bottom and on top",
+   "rank": "team",
+   "ts": 1796719011.357,
+   "url": "voice/2026120808365024018C890D38E2DF5DD4.mp3"
   }
  ]
 }
