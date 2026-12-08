@@ -199,6 +199,20 @@
     .lid .back::after{font-size:110px}
   }
 </style>
+<style>
+  /* ---------- live wire (added) ---------- */
+  .livebar{margin-top:10px; text-align:left}
+  .livebtn{width:100%; min-height:48px; padding:11px 16px; border-radius:12px; cursor:pointer;
+    border:1px solid var(--gold); background:transparent; color:var(--gold-hi);
+    font-size:15px; letter-spacing:.03em; transition:transform .1s}
+  .livebtn:active{transform:scale(.985)}
+  .livebtn.on{background:linear-gradient(180deg,#f0d47a,#c9a227); color:#221a04; font-weight:500;
+    box-shadow:0 6px 18px rgba(201,162,39,.35)}
+  .livenote{margin:8px 0 0; font-size:12px; line-height:1.55; color:var(--ink-faint)}
+  .c-team b{color:#ffe98a}
+  .c-gooner{opacity:.72}
+  .c-gooner b{color:#d47a7a}
+</style>
 </head>
 <body>
 <main class="wrap">
@@ -270,7 +284,7 @@
 
     <div class="join">
       <a href="https://cougarcrusade.com" target="_blank" rel="noopener">Join the team &mdash; cougarcrusade.com</a>
-      <p>Recorded from the Dec 3&ndash;4 night.<br />The live feed follows, when the watcher is wired in.</p>
+      <p>Recorded from the Dec 3&ndash;4 night.<br />When Jacob is live, open the room and tap Listen LIVE to hear it as it happens.</p>
     </div>
   </div>
 
@@ -590,6 +604,188 @@
     addComment();
   });
 })();
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* ================= THE LIVE WIRE =================
+     Polls live.json (published beside this page) and, when Jacob is
+     live and the visitor has tapped Listen LIVE, shows the room's new
+     comments in the wall and speaks each one once, in a voice picked
+     by rank: warm and honourable for the team, plain for everyone
+     else, low and harsh for a Gooner. If the feed cannot be reached
+     or Jacob is not live, nothing changes: the recorded room below
+     behaves exactly as it always has. */
+
+  var FEED_URL = "live.json";
+  var POLL_MS = 4000;
+
+  var wallEl = document.getElementById("wall");
+  var moreBtn = document.getElementById("moreBtn");
+  if(!wallEl || !moreBtn) return;
+  var headEm = document.querySelector(".wall .whead em");
+  var recordedLabel = headEm ? headEm.textContent : "";
+
+  /* ---------- the Listen LIVE button ---------- */
+  var liveBar = document.createElement("div");
+  liveBar.className = "livebar";
+  var liveBtn = document.createElement("button");
+  liveBtn.type = "button";
+  liveBtn.className = "livebtn";
+  liveBtn.setAttribute("aria-pressed", "false");
+  liveBtn.textContent = "Listen LIVE \u2014 hear the room as it happens";
+  var liveNote = document.createElement("p");
+  liveNote.className = "livenote";
+  liveNote.textContent = "When Jacob is live, tap and the room speaks here, in the moment. The Queens get their warm voices. A Gooner gets the voice he deserves.";
+  liveBar.appendChild(liveBtn);
+  liveBar.appendChild(liveNote);
+  moreBtn.parentNode.insertBefore(liveBar, moreBtn);
+
+  var liveOn = false, pollTimer = null, primed = false, seen = {};
+
+  function setLiveBadge(isLive){
+    if(headEm) headEm.textContent = isLive ? "LIVE \u2014 right now" : recordedLabel;
+    if(liveOn){
+      liveNote.textContent = isLive
+        ? "Jacob is LIVE. The room is speaking as it happens."
+        : "Listening. The room is quiet right now \u2014 the moment Jacob goes live, it speaks here.";
+    }
+  }
+
+  /* ---------- voices by rank ---------- */
+  var voices = [];
+  function loadVoices(){
+    if(!("speechSynthesis" in window)) return;
+    voices = speechSynthesis.getVoices() || [];
+  }
+  if("speechSynthesis" in window){
+    loadVoices();
+    if(speechSynthesis.onvoiceschanged !== undefined)
+      speechSynthesis.onvoiceschanged = loadVoices;
+  }
+  function pickVoice(rank){
+    if(!voices.length) return null;
+    var en = voices.filter(function(v){ return /^en([-_]|$)/i.test(v.lang || ""); });
+    var pool = en.length ? en : voices;
+    function find(names){
+      for(var i = 0; i < pool.length; i++){
+        var n = (pool[i].name || "").toLowerCase();
+        for(var j = 0; j < names.length; j++)
+          if(n.indexOf(names[j]) >= 0) return pool[i];
+      }
+      return null;
+    }
+    if(rank === "team")
+      return find(["karen", "moira", "tessa", "serena", "aria", "zira", "catherine", "female"]) || pool[0];
+    if(rank === "gooner"){
+      var men = pool.filter(function(v){ return !/female/i.test(v.name || ""); });
+      for(var i = 0; i < men.length; i++){
+        var n = (men[i].name || "").toLowerCase();
+        if(["daniel", "arthur", "george", "david", "guy", "male"].some(function(w){ return n.indexOf(w) >= 0; }))
+          return men[i];
+      }
+      return men[0] || pool[0];
+    }
+    return pool[0];
+  }
+
+  var speechQ = [], speakingNow = false;
+  function speakable(text){
+    return String(text || "")
+      .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu, " ")
+      .replace(/https?:\/\/\S+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+  function speakNext(){
+    if(speakingNow || !speechQ.length) return;
+    var item = speechQ.shift();
+    var clean = speakable(item.text);
+    if(!clean){ speakNext(); return; }
+    var u = new SpeechSynthesisUtterance((item.name || item.handle) + " says: " + clean.slice(0, 220));
+    var v = pickVoice(item.rank);
+    if(v) u.voice = v;
+    if(item.rank === "team"){ u.pitch = 1.08; u.rate = 0.98; }
+    else if(item.rank === "gooner"){ u.pitch = 0.55; u.rate = 0.92; }
+    else { u.pitch = 1.0; u.rate = 1.0; }
+    speakingNow = true;
+    u.onend = function(){ speakingNow = false; speakNext(); };
+    u.onerror = function(){ speakingNow = false; speakNext(); };
+    try { speechSynthesis.speak(u); }
+    catch(e){ speakingNow = false; speakNext(); }
+  }
+  function enqueueSpeak(c){
+    if(!("speechSynthesis" in window)) return;
+    if(speechQ.length >= 3) return; /* too far behind: it still shows on the wall */
+    speechQ.push(c);
+    speakNext();
+  }
+
+  /* ---------- the wall ---------- */
+  function showComment(c){
+    var d = document.createElement("div");
+    d.className = "c" + (c.rank === "team" ? " c-team" : c.rank === "gooner" ? " c-gooner" : "");
+    var b = document.createElement("b"); b.textContent = c.handle;
+    var s = document.createElement("span"); s.textContent = c.text;
+    d.appendChild(b); d.appendChild(s);
+    wallEl.appendChild(d);
+    while(wallEl.children.length > 6) wallEl.removeChild(wallEl.firstChild);
+  }
+
+  function poll(){
+    fetch(FEED_URL + "?t=" + Date.now(), { cache: "no-store" })
+      .then(function(r){ if(!r.ok) throw new Error("feed"); return r.json(); })
+      .then(function(feed){
+        if(!feed || !feed.comments) return;
+        setLiveBadge(!!feed.live);
+        var fresh = [];
+        feed.comments.forEach(function(c){
+          if(c && c.id && !seen[c.id]){ seen[c.id] = 1; fresh.push(c); }
+        });
+        if(!primed){
+          primed = true;
+          fresh.slice(-5).forEach(showComment); /* show the latest few, never speak a backlog */
+          return;
+        }
+        fresh.forEach(function(c){
+          showComment(c);
+          if(feed.live) enqueueSpeak(c);
+        });
+      })
+      .catch(function(){ setLiveBadge(false); });
+  }
+
+  function setLive(next){
+    liveOn = next;
+    liveBtn.setAttribute("aria-pressed", String(liveOn));
+    liveBtn.classList.toggle("on", liveOn);
+    if(liveOn){
+      liveBtn.textContent = "Listening LIVE \u2014 tap to stop";
+      if("speechSynthesis" in window) speechSynthesis.cancel();
+      speakingNow = false; speechQ = [];
+      primed = false;
+      poll();
+      pollTimer = setInterval(function(){ if(!document.hidden) poll(); }, POLL_MS);
+    } else {
+      liveBtn.textContent = "Listen LIVE \u2014 hear the room as it happens";
+      liveNote.textContent = "When Jacob is live, tap and the room speaks here, in the moment. The Queens get their warm voices. A Gooner gets the voice he deserves.";
+      if(pollTimer){ clearInterval(pollTimer); pollTimer = null; }
+      if("speechSynthesis" in window) speechSynthesis.cancel();
+      speakingNow = false; speechQ = [];
+      setLiveBadge(false);
+    }
+  }
+  liveBtn.addEventListener("click", function(){ setLive(!liveOn); });
+
+  /* Closing the locket stops the listening too. */
+  if(window.MutationObserver){
+    new MutationObserver(function(){
+      if(liveOn && !document.body.classList.contains("open")) setLive(false);
+    }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+  }
+})();
+
 </script>
 </body>
 </html>
