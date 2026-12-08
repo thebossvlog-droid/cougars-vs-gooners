@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:14:57Z",
+ "generated_at": "2026-12-08T08:15:36Z",
  "clips": [
-  {
-   "id": "20261208080809FC938ED1F2E6802CD6C8",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "paintress has such gooners!!",
-   "rank": "team",
-   "ts": 1796717289.756,
-   "url": "voice/20261208080809FC938ED1F2E6802CD6C8.mp3"
-  },
-  {
-   "id": "20261208080811A4A99659FAA11C32C7AD",
-   "name": "a3a",
-   "handle": "x___a3a___x",
-   "text": "Total mess! 💕",
-   "rank": "plain",
-   "ts": 1796717292.459,
-   "url": "voice/20261208080811A4A99659FAA11C32C7AD.mp3"
-  },
-  {
-   "id": "202612080808240AA5A2B860232FDD8535",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 awww soo good!! 😊 I just get crazy when I haven’t heard from him in a bit.. 💋💋",
-   "rank": "team",
-   "ts": 1796717304.775,
-   "url": "voice/202612080808240AA5A2B860232FDD8535.mp3"
-  },
   {
    "id": "202612080808268805AA99447E2E2D92D1",
    "name": "totalmess7 🥚🐥",
@@ -271,6 +244,33 @@
    "rank": "team",
    "ts": 1796717667.197,
    "url": "voice/20261208081426F2052F6D2DE0BB2D2FE0.mp3"
+  },
+  {
+   "id": "20261208081455244E8402547DAADE295B",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 Gawd I hope soooo!! Thank you for always being here with me.. we need each other❤️",
+   "rank": "team",
+   "ts": 1796717695.869,
+   "url": "voice/20261208081455244E8402547DAADE295B.mp3"
+  },
+  {
+   "id": "20261208081509CF3862F7B59C452CB367",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "BOSS BOT totalmess is one word",
+   "rank": "team",
+   "ts": 1796717709.821,
+   "url": "voice/20261208081509CF3862F7B59C452CB367.mp3"
+  },
+  {
+   "id": "20261208081517EC470C386A9CB4DEBEA8",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@totalmess7 🥚🐥 ❤️❤️❤️❤️❤️❤️❤️❤️",
+   "rank": "team",
+   "ts": 1796717717.619,
+   "url": "voice/20261208081517EC470C386A9CB4DEBEA8.mp3"
   }
  ]
 }
