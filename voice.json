@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:42:20Z",
+ "generated_at": "2026-12-08T08:43:24Z",
  "clips": [
-  {
-   "id": "202612081638016D7D4BDD125AD8BC430D",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "hey Vixxen🫶🏽",
-   "rank": "team",
-   "ts": 1796719082.136,
-   "url": "voice/202612081638016D7D4BDD125AD8BC430D.mp3"
-  },
-  {
-   "id": "202612081638097D909AB95BB53D1107A2",
-   "name": "The Jennie Report",
-   "handle": "thejenniereport",
-   "text": "Do you have like literally trying to help you right now? I think I’m just gonna have a good one.",
-   "rank": "plain",
-   "ts": 1796719090.387,
-   "url": "voice/202612081638097D909AB95BB53D1107A2.mp3"
-  },
-  {
-   "id": "20261208163830AC3E420A47BB6D110D68",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hey. So if Jacob and had a match of whatever, who would win?",
-   "rank": "plain",
-   "ts": 1796719111.572,
-   "url": "voice/20261208163830AC3E420A47BB6D110D68.mp3"
-  },
-  {
-   "id": "20261208083831C0CBE9CA7BF244DD2ECC",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Lily 🇨🇦 🇲🇰 I’m happy you see me!! 💋💋",
-   "rank": "team",
-   "ts": 1796719111.788,
-   "url": "voice/20261208083831C0CBE9CA7BF244DD2ECC.mp3"
-  },
   {
    "id": "20261208083832BF0677C5B0E436E04A44",
    "name": "Vixxen_Sixx",
@@ -271,6 +235,42 @@
    "rank": "plain",
    "ts": 1796719321.695,
    "url": "voice/20261208164201D08214DA27DBD4B54427.mp3"
+  },
+  {
+   "id": "2026120816421562116B60A2A347C3DC76",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Ciao giys",
+   "rank": "plain",
+   "ts": 1796719336.26,
+   "url": "voice/2026120816421562116B60A2A347C3DC76.mp3"
+  },
+  {
+   "id": "20261208084253D0C9E649E2AE2EDF2F0A",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "Loll",
+   "rank": "plain",
+   "ts": 1796719373.64,
+   "url": "voice/20261208084253D0C9E649E2AE2EDF2F0A.mp3"
+  },
+  {
+   "id": "202612081642537BEEC35C11747808EB1C",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "I’ll be more consistant. I have no choice. I need to",
+   "rank": "plain",
+   "ts": 1796719374.25,
+   "url": "voice/202612081642537BEEC35C11747808EB1C.mp3"
+  },
+  {
+   "id": "20261208164303D743F536C13B22C1FE7F",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey gal",
+   "rank": "plain",
+   "ts": 1796719384.388,
+   "url": "voice/20261208164303D743F536C13B22C1FE7F.mp3"
   }
  ]
 }
