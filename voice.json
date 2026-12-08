@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:06:02Z",
+ "generated_at": "2026-12-08T08:06:51Z",
  "clips": [
-  {
-   "id": "20261208074315030EF0D29CDE062E4F0A",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "cougarcrusade.com",
-   "rank": "team",
-   "ts": 1796715796.047,
-   "url": "voice/20261208074315030EF0D29CDE062E4F0A.mp3"
-  },
-  {
-   "id": "202612081543180CC707E336DB110F3E5C",
-   "name": "Roxy Roller",
-   "handle": "roxy.roller67",
-   "text": "Cuz the buds aren’t in your ears",
-   "rank": "plain",
-   "ts": 1796715798.434,
-   "url": "voice/202612081543180CC707E336DB110F3E5C.mp3"
-  },
   {
    "id": "2026120807445133AE1C1CB3A2152CF590",
    "name": "totalmess7 🥚🐥",
@@ -253,6 +235,42 @@
    "rank": "plain",
    "ts": 1796717127.465,
    "url": "voice/2026120816052787315FCF1B490BAE1586.mp3"
+  },
+  {
+   "id": "20261208160544B84727952C35D6B38813",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "I’ve been needing to talk to you and messy but haven’t aligned time",
+   "rank": "plain",
+   "ts": 1796717145.492,
+   "url": "voice/20261208160544B84727952C35D6B38813.mp3"
+  },
+  {
+   "id": "2026120808055131CD5E6CB23168DE6F26",
+   "name": "Penske 🐬",
+   "handle": "penniethompson797",
+   "text": "born and raised in Florida",
+   "rank": "plain",
+   "ts": 1796717151.392,
+   "url": "voice/2026120808055131CD5E6CB23168DE6F26.mp3"
+  },
+  {
+   "id": "2026120808060029A939F7A00A0F2C68AB",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@Jennifer Boler woo hoo",
+   "rank": "team",
+   "ts": 1796717161.13,
+   "url": "voice/2026120808060029A939F7A00A0F2C68AB.mp3"
+  },
+  {
+   "id": "20261208080619CF0583378F20C22DC297",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I'm good, but it's been a very rough night. how are you??",
+   "rank": "plain",
+   "ts": 1796717179.656,
+   "url": "voice/20261208080619CF0583378F20C22DC297.mp3"
   }
  ]
 }
