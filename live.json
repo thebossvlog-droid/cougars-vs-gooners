@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:01:42.852387+00:00",
- "count": 117,
+ "generated_at": "2026-12-08T08:03:16.873533+00:00",
+ "count": 123,
  "comments": [
-  {
-   "id": "202612080742232E5E14D1C0979D323DDF",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "😵",
-   "ts": 1796715743.771,
-   "rank": "team"
-  },
-  {
-   "id": "202612080742248679F3862959812DA5BE",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "@totalmess7 🥚🐥 working on recharging but honestly I'm wiped out so I may have to go away",
-   "ts": 1796715744.885,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208074236EB8DB8D2BBEAA32F2757",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "Your brain",
-   "ts": 1796715756.805,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208074249704EEE01807EA92BF1DE",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Mariposa you became a super fan",
-   "ts": 1796715770.134,
-   "rank": "team"
-  },
-  {
-   "id": "20261208074251D4E99DDA0F49B62F03E7",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "lol",
-   "ts": 1796715771.973,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208074315A4CE3E6BF2CBAE2DAE19",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "My brain is clocked out. You clearly know what your doing",
-   "ts": 1796715795.947,
-   "rank": "plain"
-  },
   {
    "id": "20261208074315030EF0D29CDE062E4F0A",
    "handle": "totalmess7",
@@ -322,6 +274,54 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "😆🤣🤣🤣🤣☹️☹️☹️☹️☹️",
    "ts": 1796716874.576,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808020044FA0D1FCCB8952C7D99",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "3",
+   "ts": 1796716921.64,
+   "rank": "team"
+  },
+  {
+   "id": "202612080802027048E3AB36985076F505",
+   "handle": "that_gal100",
+   "name": "🎀𝐿𝑎𝑢𝑟𝑎𝐴𝑠ℎ🎀",
+   "text": "Dg dg dg dg",
+   "ts": 1796716923.289,
+   "rank": "gooner"
+  },
+  {
+   "id": "2026120808020371FF71EA70F7E32C8D0B",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "g",
+   "ts": 1796716923.772,
+   "rank": "team"
+  },
+  {
+   "id": "202612080802042DEFBEAB47DEC5C861DB",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Tap the screen, share and repost",
+   "ts": 1796716925.096,
+   "rank": "team"
+  },
+  {
+   "id": "20261208080205E2BDE763CE7B1A2D5C5A",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "o",
+   "ts": 1796716926.016,
+   "rank": "team"
+  },
+  {
+   "id": "20261208080207FBDD9B41C4AF883389FB",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "r",
+   "ts": 1796716928.09,
    "rank": "team"
   }
  ]
