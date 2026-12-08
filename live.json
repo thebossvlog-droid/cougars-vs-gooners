@@ -1,105 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:08:46.820509+00:00",
- "count": 168,
+ "generated_at": "2026-12-08T08:09:51.779710+00:00",
+ "count": 180,
  "comments": [
-  {
-   "id": "20261208080304C6E1EB031FDABBE3F5AF",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Clock ??🤔",
-   "ts": 1796716985.267,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808033086D3708740B5F9DF89C3",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Let’s gooooo",
-   "ts": 1796717010.541,
-   "rank": "team"
-  },
-  {
-   "id": "202612080803322D1FA7CD1DB54D290A18",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Theresa I was spelling gorgeous, lol",
-   "ts": 1796717013.111,
-   "rank": "team"
-  },
-  {
-   "id": "202612080803414B1762D780CE97DE3B11",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "I yeahhhh",
-   "ts": 1796717021.991,
-   "rank": "team"
-  },
-  {
-   "id": "20261208080356C772C54D3028BE2EA053",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "ok brb",
-   "ts": 1796717037.516,
-   "rank": "team"
-  },
-  {
-   "id": "20261208160357259A76200C99C4BA7BA6",
-   "handle": "theresabkaline",
-   "name": "Theresa",
-   "text": "@totalmess7 🥚🐥 oh lol, i just saw the o r g 🤣",
-   "ts": 1796717037.606,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081604204FA77F1AC16F91589F51",
-   "handle": "serrypera",
-   "name": "sherry Pera Javar",
-   "text": "hello shout from Philippines",
-   "ts": 1796717060.861,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208080434B3CD80FDAB31DD2D52DC",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Theresa I thought you were spelling asmr lol",
-   "ts": 1796717075.05,
-   "rank": "team"
-  },
-  {
-   "id": "20261208080442DD24887CBA59582CE278",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "I'm probably gonna be the typical baby girl and fall asleep here tonight.",
-   "ts": 1796717082.524,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808044660F6D6C971954B2CECFA",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@✌🏻Jess_luv💙🌻🥀 welcome back",
-   "ts": 1796717087.173,
-   "rank": "team"
-  },
-  {
-   "id": "20261208160458B8857687F99B72B43268",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "Yes, sir?",
-   "ts": 1796717099.31,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808050077BBABF9B418CD2D4AF6",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 ",
-   "ts": 1796717100.939,
-   "rank": "team"
-  },
   {
    "id": "202612080805099063E2F53BA6FCDEC6A2",
    "handle": "penniethompson797",
@@ -323,6 +227,102 @@
    "text": "@a3a 🧡💛💜💛🧡",
    "ts": 1796717306.83,
    "rank": "team"
+  },
+  {
+   "id": "20261208080845FD8A3D60ADF3462D1E44",
+   "handle": "effinkr",
+   "name": "Kr",
+   "text": "I am",
+   "ts": 1796717325.788,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808084764EDABE9708EA82C9F9E",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 I'm try to call tomorrow after day job",
+   "ts": 1796717327.681,
+   "rank": "team"
+  },
+  {
+   "id": "20261208080847E03B5165AFC992DF4E13",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@a3a hey pretty! We’ve missed youuuu!!!",
+   "ts": 1796717327.876,
+   "rank": "team"
+  },
+  {
+   "id": "202612080809055B3F7C6C6010EC2D8833",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Erin⚡️Elizabeth hey girl hey",
+   "ts": 1796717345.864,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808090578B506C5C2C9012E9642",
+   "handle": "x___a3a___x",
+   "name": "a3a",
+   "text": "Have an amazing night Jacob!!! 🫶🏼",
+   "ts": 1796717345.89,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080809135B3F7C6C6010EC2D88C1",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 ",
+   "ts": 1796717353.977,
+   "rank": "team"
+  },
+  {
+   "id": "202612081609290CF5A8E1285B800A538D",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 Awh I’m so glad!🩵🙈 and I can imagine! I can’t imagine! Love you!!❤️❤️",
+   "ts": 1796717369.754,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080809349F2556698BFD97C226E1",
+   "handle": "x___a3a___x",
+   "name": "a3a",
+   "text": "🥹",
+   "ts": 1796717374.616,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808093779CEE84040CE9CE0B656",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@Mariposa oh nooo, I cry to self soothe. Can’t help it. We’re so glad you’re here❤️",
+   "ts": 1796717378.113,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808094391757419CB4D372C6F5C",
+   "handle": "x___a3a___x",
+   "name": "a3a",
+   "text": "All love here",
+   "ts": 1796717383.966,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208160943814E1FD9765D3A07E4C0",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "@totalmess7 🥚🐥 love you Messy.",
+   "ts": 1796717384.398,
+   "rank": "team"
+  },
+  {
+   "id": "20261208160944C3180FECC5650C13EF42",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "@totalmess7 🥚🐥 okay sounds good!",
+   "ts": 1796717384.651,
+   "rank": "plain"
   }
  ]
 }
