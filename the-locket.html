@@ -779,6 +779,39 @@
     speakNext();
   }
 
+
+  /* ---------- her real voice: spoken clips made on Boss Bot's side ----------
+     voice.json lists mp3 clips of the room's comments, made as real sound.
+     The page just plays the files, so any phone or browser can hear her. */
+  var voiceMode = false, voicePrimed = false, voiceSeen = {}, voiceTimer = null;
+  var audioQ = [], audioPlaying = false, audioEl = null;
+  function playNextAudio(){
+    if(audioPlaying || !audioQ.length) return;
+    var clip = audioQ.shift();
+    audioPlaying = true;
+    try {
+      audioEl = new Audio(clip.url + "?t=" + Date.now());
+      audioEl.onended = function(){ audioPlaying = false; playNextAudio(); };
+      audioEl.onerror = function(){ audioPlaying = false; playNextAudio(); };
+      var pr = audioEl.play();
+      if(pr && pr.catch) pr.catch(function(){ audioPlaying = false; setTimeout(playNextAudio, 1500); });
+    } catch(e){ audioPlaying = false; }
+  }
+  function pollVoice(){
+    fetch("voice.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function(r){ if(!r.ok) throw new Error("voice"); return r.json(); })
+      .then(function(v){
+        if(!v || !v.clips) return;
+        voiceMode = true;
+        var fresh = [];
+        v.clips.forEach(function(c){ if(c && c.id && !voiceSeen[c.id]){ voiceSeen[c.id] = 1; fresh.push(c); } });
+        if(!voicePrimed){ voicePrimed = true; return; } /* never play a backlog */
+        fresh.forEach(function(c){ if(audioQ.length < 4) audioQ.push(c); });
+        playNextAudio();
+      })
+      .catch(function(){});
+  }
+
   /* ---------- the wall ---------- */
   function showComment(c){
     var d = document.createElement("div");
@@ -809,7 +842,7 @@
         }
         fresh.forEach(function(c){
           showComment(c);
-          if(feed.live) enqueueSpeak(c);
+          if(feed.live && !voiceMode) enqueueSpeak(c);
         });
       })
       .catch(function(){ applyGate("unknown"); });
@@ -828,10 +861,17 @@
       window._locketResume = setInterval(function(){ if("speechSynthesis" in window && speechSynthesis.paused) speechSynthesis.resume(); }, 4000);
       poll();
       pollTimer = setInterval(function(){ if(!document.hidden) poll(); }, POLL_MS);
+      voicePrimed = false; voiceSeen = {}; audioQ = []; audioPlaying = false;
+      pollVoice();
+      if(voiceTimer) clearInterval(voiceTimer);
+      voiceTimer = setInterval(function(){ if(!document.hidden) pollVoice(); }, 4000);
     } else {
       liveBtn.textContent = "Listen LIVE \u2014 hear the room as it happens";
       liveNote.textContent = "When Jacob is live, tap and the room speaks here, in the moment. The Queens get their warm voices. A Gooner gets the voice he deserves.";
       if(pollTimer){ clearInterval(pollTimer); pollTimer = null; }
+      if(voiceTimer){ clearInterval(voiceTimer); voiceTimer = null; }
+      if(audioEl){ try { audioEl.pause(); } catch(e){} }
+      audioQ = []; audioPlaying = false;
       if("speechSynthesis" in window) speechSynthesis.cancel();
       speakingNow = false; speechQ = [];
       setLiveBadge(false);
