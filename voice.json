@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:52:02Z",
+ "generated_at": "2026-12-08T08:52:55Z",
  "clips": [
-  {
-   "id": "20261208084253D0C9E649E2AE2EDF2F0A",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "Loll",
-   "rank": "plain",
-   "ts": 1796719373.64,
-   "url": "voice/20261208084253D0C9E649E2AE2EDF2F0A.mp3"
-  },
-  {
-   "id": "202612081642537BEEC35C11747808EB1C",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "I’ll be more consistant. I have no choice. I need to",
-   "rank": "plain",
-   "ts": 1796719374.25,
-   "url": "voice/202612081642537BEEC35C11747808EB1C.mp3"
-  },
   {
    "id": "20261208164303D743F536C13B22C1FE7F",
    "name": "Ms BossQueen young",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796719883.604,
    "url": "voice/2026120808512302E6A33C06353CE13383.mp3"
+  },
+  {
+   "id": "2026120816514424C3E70FECE202B9B4FA",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "yuppers",
+   "rank": "plain",
+   "ts": 1796719905.189,
+   "url": "voice/2026120816514424C3E70FECE202B9B4FA.mp3"
+  },
+  {
+   "id": "2026120816515142D03CFD56DC23C1064E",
+   "name": "ArarsoT",
+   "handle": "aro_uv_po",
+   "text": "yummy yummy",
+   "rank": "plain",
+   "ts": 1796719911.72,
+   "url": "voice/2026120816515142D03CFD56DC23C1064E.mp3"
   }
  ]
 }
