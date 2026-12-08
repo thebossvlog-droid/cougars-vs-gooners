@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:30:28Z",
+ "generated_at": "2026-12-08T08:30:56Z",
  "clips": [
-  {
-   "id": "20261208082401D7B1403262C3DACB6307",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "New pic",
-   "rank": "plain",
-   "ts": 1796718242.011,
-   "url": "voice/20261208082401D7B1403262C3DACB6307.mp3"
-  },
-  {
-   "id": "202612080824134BE13B89FFD2D3DEF80D",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yes I saw 👀",
-   "rank": "team",
-   "ts": 1796718253.426,
-   "url": "voice/202612080824134BE13B89FFD2D3DEF80D.mp3"
-  },
-  {
-   "id": "202612080824311A5A3C9828519BDD0EAF",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey Kimmy!!!",
-   "rank": "team",
-   "ts": 1796718271.704,
-   "url": "voice/202612080824311A5A3C9828519BDD0EAF.mp3"
-  },
   {
    "id": "202612080824551A5A3C9828519BDD10B4",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796718606.632,
    "url": "voice/202612081630069AEC628606D253BF449A.mp3"
+  },
+  {
+   "id": "20261208083013654E96D1166518DC5FAE",
+   "name": "Lola Page",
+   "handle": "lolapage22",
+   "text": "I’m real just new here",
+   "rank": "plain",
+   "ts": 1796718613.587,
+   "url": "voice/20261208083013654E96D1166518DC5FAE.mp3"
+  },
+  {
+   "id": "2026120808301302C263AB768D5AE3105D",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "Flip that bean lol 😂",
+   "rank": "plain",
+   "ts": 1796718614.402,
+   "url": "voice/2026120808301302C263AB768D5AE3105D.mp3"
+  },
+  {
+   "id": "20261208083040C21F59FC12CE24DD6CDB",
+   "name": "Lola Page",
+   "handle": "lolapage22",
+   "text": "Georgia I’m 43",
+   "rank": "plain",
+   "ts": 1796718640.813,
+   "url": "voice/20261208083040C21F59FC12CE24DD6CDB.mp3"
   }
  ]
 }
