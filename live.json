@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:23:12.838186+00:00",
- "count": 537,
+ "generated_at": "2026-12-08T09:24:24.012759+00:00",
+ "count": 542,
  "comments": [
-  {
-   "id": "20261208091205B09781AD6D6E33DCE021",
-   "handle": "plumbear420",
-   "name": "Plum",
-   "text": "I am I love it",
-   "ts": 1796721126.113,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120809121585C7580147DAE1DFBCD9",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "40",
-   "ts": 1796721135.97,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120809121891468C014A2E962EE9AA",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "I married a man with a micro p3nis. Never again!!!",
-   "ts": 1796721138.726,
-   "rank": "team"
-  },
-  {
-   "id": "20261208091231B642D2ECD38BC3888FC2",
-   "handle": "michelle.stan4",
-   "name": "Michelle Stan",
-   "text": "im old am i",
-   "ts": 1796721152.266,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208091257B642D2ECD38BC3889BC6",
-   "handle": "michelle.stan4",
-   "name": "Michelle Stan",
-   "text": "58",
-   "ts": 1796721178.069,
-   "rank": "plain"
-  },
   {
    "id": "20261208091311557902E9BA788FDBF515",
    "handle": "plumbear420",
@@ -322,6 +282,46 @@
    "name": "🐝L8_n_later🐝🌟🐣",
    "text": "Follow the bos' junk! 😂🤩",
    "ts": 1796721788.971,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092334E4BBB762653A8FDDEEAB",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Flex for us yaaasss",
+   "ts": 1796721814.509,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092341E3CBE36213CEBFE13649",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "🥵🥵🥵🥵",
+   "ts": 1796721821.438,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092346F590AFB8C4B3CD42AC9B",
+   "handle": "babsymona",
+   "name": "Babsy Mona",
+   "text": "good morning",
+   "ts": 1796721827.722,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092357E7FFFF00BA42D62FF880",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "she is attempting talking head",
+   "ts": 1796721837.382,
+   "rank": "team"
+  },
+  {
+   "id": "2026120809241611BA603AB6BA94DF0C2F",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Stabilizer muscles in the shoulder bands are perfect",
+   "ts": 1796721856.52,
    "rank": "plain"
   }
  ]
