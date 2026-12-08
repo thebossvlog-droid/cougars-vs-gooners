@@ -1,81 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:10:56.505072+00:00",
- "count": 185,
+ "generated_at": "2026-12-08T08:11:59.361816+00:00",
+ "count": 194,
  "comments": [
-  {
-   "id": "2026120808055131CD5E6CB23168DE6F26",
-   "handle": "penniethompson797",
-   "name": "Penske 🐬",
-   "text": "born and raised in Florida",
-   "ts": 1796717151.392,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808060029A939F7A00A0F2C68AB",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Jennifer Boler woo hoo",
-   "ts": 1796717161.13,
-   "rank": "team"
-  },
-  {
-   "id": "20261208080619CF0583378F20C22DC297",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I'm good, but it's been a very rough night. how are you??",
-   "ts": 1796717179.656,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081606528C7CF3008D8A50FF4999",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 you never said if you’re okay from last night. Was it bad or good call?",
-   "ts": 1796717212.623,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080806533DFD3F22475D54324417",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "not yet",
-   "ts": 1796717213.597,
-   "rank": "team"
-  },
-  {
-   "id": "20261208080656B4CBFE6FF7E280DE27EC",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Mariposa you okay? I just got home from work about an hour ago.. just relaxing now..",
-   "ts": 1796717216.537,
-   "rank": "team"
-  },
-  {
-   "id": "2026120816065659E7A70D3BB979C57607",
-   "handle": "bingdelcastillo",
-   "name": "Bing Del Castillo",
-   "text": "Watching from Saudi Arabia 🇸🇦",
-   "ts": 1796717216.96,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080806579775835C8F8D652E384B",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "was typing here",
-   "ts": 1796717218.093,
-   "rank": "team"
-  },
-  {
-   "id": "202612081607024B4E1FE114834EEDB4D8",
-   "handle": "exdemi",
-   "name": "Demitrus",
-   "text": "Keep looking at me like that I love it",
-   "ts": 1796717223.28,
-   "rank": "plain"
-  },
   {
    "id": "20261208080720193F1F293E267F2D75C7",
    "handle": "totalmess7",
@@ -323,6 +251,78 @@
    "text": "my eyes are heavy but I'm here",
    "ts": 1796717437.565,
    "rank": "plain"
+  },
+  {
+   "id": "20261208081056F67F6BC517983E2CE9A4",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@a3a ready to join our network???",
+   "ts": 1796717456.955,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808110217035684A88D4A29A358",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Kr 🧡💛💜",
+   "ts": 1796717463.062,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808111406C3F8AA1EAC9FE0A272",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 I so much appreciate u! It means the world to me.Yes it’s the hardest thing ever",
+   "ts": 1796717475.265,
+   "rank": "team"
+  },
+  {
+   "id": "202612080811155F757E7A88C9C9293470",
+   "handle": "x___a3a___x",
+   "name": "a3a",
+   "text": "🥺",
+   "ts": 1796717476.017,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208161117DD01CFF6A4D7AE0C28BB",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "that's my tell too",
+   "ts": 1796717478.149,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808112400ED199E1E185D2E1286",
+   "handle": "effinkr",
+   "name": "Kr",
+   "text": "ive been on a break from tiktox",
+   "ts": 1796717485.139,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808114217035684A88D4A29A6B5",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I see the locket!!",
+   "ts": 1796717502.89,
+   "rank": "team"
+  },
+  {
+   "id": "2026120816115270C7A909F26A0BAEDF74",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 time sucks but it will come a time to be in his arms again soon.❤️🫶🏼✨",
+   "ts": 1796717513.157,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208081156CF6966D07E6C2DE2CE67",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "We all need a group hug 🫂 Im feeling bluer than usual too. I hate this time change",
+   "ts": 1796717516.558,
+   "rank": "team"
   }
  ]
 }
