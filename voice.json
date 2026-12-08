@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:44:21Z",
+ "generated_at": "2026-12-08T08:45:18Z",
  "clips": [
-  {
-   "id": "202612080839317C7A4982679BD6DF7084",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Lily 🇨🇦 🇲🇰 haha guess that depends ..Id like to say you",
-   "rank": "team",
-   "ts": 1796719171.499,
-   "url": "voice/202612080839317C7A4982679BD6DF7084.mp3"
-  },
-  {
-   "id": "202612081639312A468D282C35B30C42B0",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "U clearly dont!",
-   "rank": "plain",
-   "ts": 1796719171.582,
-   "url": "voice/202612081639312A468D282C35B30C42B0.mp3"
-  },
   {
    "id": "20261208163949D6C1033A16D358C8A46B",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796719426.764,
    "url": "voice/20261208084346037CB4511761E9DDD210.mp3"
+  },
+  {
+   "id": "20261208084437095C7CE77370AEDE5877",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "That’s what I saw too TM.. was goin off of what Jacob said lol 😝",
+   "rank": "team",
+   "ts": 1796719477.665,
+   "url": "voice/20261208084437095C7CE77370AEDE5877.mp3"
+  },
+  {
+   "id": "20261208084445095C7CE77370AEDE58F9",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Music maybe ??",
+   "rank": "team",
+   "ts": 1796719485.494,
+   "url": "voice/20261208084445095C7CE77370AEDE58F9.mp3"
   }
  ]
 }
