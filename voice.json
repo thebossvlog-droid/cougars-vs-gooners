@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:27:30Z",
+ "generated_at": "2026-12-08T08:28:12Z",
  "clips": [
-  {
-   "id": "20261208081838494ABB8964D00ADD7E00",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Biobreak",
-   "rank": "team",
-   "ts": 1796717918.707,
-   "url": "voice/20261208081838494ABB8964D00ADD7E00.mp3"
-  },
-  {
-   "id": "2026120808183838144CFD40205A2C954B",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "bio break",
-   "rank": "team",
-   "ts": 1796717919.123,
-   "url": "voice/2026120808183838144CFD40205A2C954B.mp3"
-  },
-  {
-   "id": "202612080818511A5A3C9828519BDCF117",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Can I follow you to the bathroom ?!🤣🤣🤣",
-   "rank": "team",
-   "ts": 1796717931.755,
-   "url": "voice/202612080818511A5A3C9828519BDCF117.mp3"
-  },
-  {
-   "id": "20261208081900B0AFE485EF8EB0E004F0",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Hey TM!!!",
-   "rank": "team",
-   "ts": 1796717941.064,
-   "url": "voice/20261208081900B0AFE485EF8EB0E004F0.mp3"
-  },
-  {
-   "id": "20261208081913CCECABC380C5CDE03861",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yesssssss",
-   "rank": "team",
-   "ts": 1796717953.655,
-   "url": "voice/20261208081913CCECABC380C5CDE03861.mp3"
-  },
-  {
-   "id": "2026120816192813EAA8F1964B730DE05F",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "dont forget your heart me",
-   "rank": "team",
-   "ts": 1796717968.426,
-   "url": "voice/2026120816192813EAA8F1964B730DE05F.mp3"
-  },
   {
    "id": "20261208082057BB7F1ECAB49DBEDD8433",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +217,60 @@
    "rank": "team",
    "ts": 1796718424.456,
    "url": "voice/2026120808270369E25410B554E1DE8D17.mp3"
+  },
+  {
+   "id": "202612081627166549A8073D3EB4038FDB",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 that's great",
+   "rank": "team",
+   "ts": 1796718437.272,
+   "url": "voice/202612081627166549A8073D3EB4038FDB.mp3"
+  },
+  {
+   "id": "202612080827231ED3DBEA491788DCE850",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "She said a week then got here on Dec1st",
+   "rank": "plain",
+   "ts": 1796718443.84,
+   "url": "voice/202612080827231ED3DBEA491788DCE850.mp3"
+  },
+  {
+   "id": "20261208082726D7B1403262C3DACB72B7",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "Exactly",
+   "rank": "plain",
+   "ts": 1796718447.378,
+   "url": "voice/20261208082726D7B1403262C3DACB72B7.mp3"
+  },
+  {
+   "id": "20261208162737B6E2AB54C1C128C807AE",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "I would have never met all of you and Carisa she’s like my bff",
+   "rank": "plain",
+   "ts": 1796718457.72,
+   "url": "voice/20261208162737B6E2AB54C1C128C807AE.mp3"
+  },
+  {
+   "id": "20261208082737DD7FC7325FA028DE5114",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Is Chuggs still with her man?",
+   "rank": "team",
+   "ts": 1796718458.177,
+   "url": "voice/20261208082737DD7FC7325FA028DE5114.mp3"
+  },
+  {
+   "id": "20261208082744701F7FDDC57B4BDBD77C",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 Ya it’s fun",
+   "rank": "plain",
+   "ts": 1796718465.389,
+   "url": "voice/20261208082744701F7FDDC57B4BDBD77C.mp3"
   }
  ]
 }
