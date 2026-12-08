@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:55:41Z",
+ "generated_at": "2026-12-08T08:56:36Z",
  "clips": [
-  {
-   "id": "20261208084531095C7CE77370AEDE5CA9",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Omgah that’s soooo my life",
-   "rank": "team",
-   "ts": 1796719531.582,
-   "url": "voice/20261208084531095C7CE77370AEDE5CA9.mp3"
-  },
-  {
-   "id": "2026120808455734DE5D628E3657CA349D",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yes I need to message her and check on Wisco",
-   "rank": "team",
-   "ts": 1796719558.213,
-   "url": "voice/2026120808455734DE5D628E3657CA349D.mp3"
-  },
-  {
-   "id": "202612080846066B8E0284422231DEA9A2",
-   "name": "Erin⚡️Elizabeth",
-   "handle": "snavenire",
-   "text": "my son has it",
-   "rank": "plain",
-   "ts": 1796719566.691,
-   "url": "voice/202612080846066B8E0284422231DEA9A2.mp3"
-  },
-  {
-   "id": "2026120808461177607501D439EFDD8CB1",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "Lolll love it",
-   "rank": "plain",
-   "ts": 1796719572.282,
-   "url": "voice/2026120808461177607501D439EFDD8CB1.mp3"
-  },
   {
    "id": "202612080846266B1B34EA388D96DDC88F",
    "name": "Erin⚡️Elizabeth",
@@ -271,6 +235,42 @@
    "rank": "plain",
    "ts": 1796720116.544,
    "url": "voice/2026120808551616382F1E644F092E4859.mp3"
+  },
+  {
+   "id": "202612080855291A04FA0ACC64D9300C69",
+   "name": "Myth",
+   "handle": "redfoxmythos",
+   "text": "I’m good",
+   "rank": "plain",
+   "ts": 1796720129.688,
+   "url": "voice/202612080855291A04FA0ACC64D9300C69.mp3"
+  },
+  {
+   "id": "20261208085532672F077732B58D2CBA04",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "Was I a bad girl? 😈",
+   "rank": "team",
+   "ts": 1796720132.754,
+   "url": "voice/20261208085532672F077732B58D2CBA04.mp3"
+  },
+  {
+   "id": "20261208085552AC52FC9DA73C642F6094",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "LOL!",
+   "rank": "team",
+   "ts": 1796720152.851,
+   "url": "voice/20261208085552AC52FC9DA73C642F6094.mp3"
+  },
+  {
+   "id": "2026120808560658FDB61C587A00298A1E",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "cougarcrusade.com",
+   "rank": "team",
+   "ts": 1796720166.533,
+   "url": "voice/2026120808560658FDB61C587A00298A1E.mp3"
   }
  ]
 }
