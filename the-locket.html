@@ -614,9 +614,12 @@
      live and the visitor has tapped Listen LIVE, shows the room's new
      comments in the wall and speaks each one once, in a voice picked
      by rank: warm and honourable for the team, plain for everyone
-     else, low and harsh for a Gooner. If the feed cannot be reached
-     or Jacob is not live, nothing changes: the recorded room below
-     behaves exactly as it always has. */
+     else, low and harsh for a Gooner.
+     Jacob's rule, Dec 7: while he is live she never falls back to
+     the recorded room. The old chat may only play when the feed
+     freshly says he is NOT live. The moment the feed says live, or
+     the feed cannot prove either way, the recorded wall is cleared
+     and she sits quiet, reading only the live chat. */
 
   var FEED_URL = "live.json";
   var POLL_MS = 4000;
@@ -645,13 +648,65 @@
   var liveOn = false, pollTimer = null, primed = false, seen = {};
 
   function setLiveBadge(isLive){
-    if(headEm) headEm.textContent = isLive ? "LIVE \u2014 right now" : recordedLabel;
+    if(headEm) headEm.textContent = isLive
+      ? "LIVE \u2014 right now"
+      : (gateOn ? (feedState === "live" ? "LIVE \u2014 right now" : "Quiet \u2014 waiting for the live room") : recordedLabel);
     if(liveOn){
       liveNote.textContent = isLive
         ? "Jacob is LIVE. The room is speaking as it happens."
         : "Listening. The room is quiet right now \u2014 the moment Jacob goes live, it speaks here.";
     }
   }
+
+  /* ---------- the gate: no old chat while he is live ----------
+     feedState is "live", "offair" or "unknown". The recorded wall is
+     allowed only on a fresh "offair". On "live" or "unknown" the
+     wall is cleared and any recorded comment the page tries to add
+     is stripped at once, so she sits quiet. */
+  var feedState = "unknown", gateOn = true;
+
+  function feedIsFresh(feed){
+    if(!feed || !feed.generated_at) return false;
+    var t = Date.parse(feed.generated_at);
+    if(isNaN(t)) return false;
+    return (Date.now() - t) < 6 * 60 * 1000;
+  }
+
+  function applyGate(state){
+    feedState = state;
+    gateOn = state !== "offair";
+    if(gateOn){
+      Array.prototype.slice.call(wallEl.children).forEach(function(el){
+        if(!el.getAttribute("data-live")) wallEl.removeChild(el);
+      });
+      if(headEm) headEm.textContent = state === "live"
+        ? "LIVE \u2014 right now"
+        : "Quiet \u2014 waiting for the live room";
+    } else if(headEm && !liveOn){
+      headEm.textContent = recordedLabel;
+    }
+  }
+
+  if(window.MutationObserver){
+    new MutationObserver(function(){
+      if(!gateOn) return;
+      Array.prototype.slice.call(wallEl.children).forEach(function(el){
+        if(!el.getAttribute("data-live")) wallEl.removeChild(el);
+      });
+    }).observe(wallEl, { childList: true });
+  }
+
+  function watchFeed(){
+    fetch(FEED_URL + "?t=" + Date.now(), { cache: "no-store" })
+      .then(function(r){ if(!r.ok) throw new Error("feed"); return r.json(); })
+      .then(function(feed){
+        if(!feedIsFresh(feed)){ applyGate("unknown"); return; }
+        applyGate(feed.live ? "live" : "offair");
+      })
+      .catch(function(){ applyGate("unknown"); });
+  }
+  watchFeed();
+  setInterval(function(){ if(!document.hidden) watchFeed(); }, 20000);
 
   /* ---------- voices by rank ---------- */
   var voices = [];
@@ -725,6 +780,7 @@
   /* ---------- the wall ---------- */
   function showComment(c){
     var d = document.createElement("div");
+    d.setAttribute("data-live", "1");
     d.className = "c" + (c.rank === "team" ? " c-team" : c.rank === "gooner" ? " c-gooner" : "");
     var b = document.createElement("b"); b.textContent = c.handle;
     var s = document.createElement("span"); s.textContent = c.text;
@@ -738,6 +794,7 @@
       .then(function(r){ if(!r.ok) throw new Error("feed"); return r.json(); })
       .then(function(feed){
         if(!feed || !feed.comments) return;
+        applyGate(feedIsFresh(feed) ? (feed.live ? "live" : "offair") : "unknown");
         setLiveBadge(!!feed.live);
         var fresh = [];
         feed.comments.forEach(function(c){
@@ -753,7 +810,7 @@
           if(feed.live) enqueueSpeak(c);
         });
       })
-      .catch(function(){ setLiveBadge(false); });
+      .catch(function(){ applyGate("unknown"); });
   }
 
   function setLive(next){
