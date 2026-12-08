@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:24:47Z",
+ "generated_at": "2026-12-08T08:24:54Z",
  "clips": [
-  {
-   "id": "20261208081630D9D924FE12A443E089E7",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 yesss meee toooo!!! You’re amazing 🤩 ❤️😁",
-   "rank": "team",
-   "ts": 1796717790.869,
-   "url": "voice/20261208081630D9D924FE12A443E089E7.mp3"
-  },
   {
    "id": "202612081616427D10E82925A1B1B96D8E",
    "name": "Susanna Reid",
@@ -271,6 +262,15 @@
    "rank": "team",
    "ts": 1796718253.426,
    "url": "voice/202612080824134BE13B89FFD2D3DEF80D.mp3"
+  },
+  {
+   "id": "202612080824311A5A3C9828519BDD0EAF",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey Kimmy!!!",
+   "rank": "team",
+   "ts": 1796718271.704,
+   "url": "voice/202612080824311A5A3C9828519BDD0EAF.mp3"
   }
  ]
 }
