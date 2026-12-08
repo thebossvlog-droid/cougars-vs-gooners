@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:30:02.688619+00:00",
- "count": 20,
+ "generated_at": "2026-12-08T07:31:37.791403+00:00",
+ "count": 33,
  "comments": [
   {
    "id": "2026120815242711E54F1B97C8AAA6AAA6",
@@ -163,6 +163,110 @@
    "text": "yes, I heard my phone buzz",
    "ts": 1796714995.25,
    "rank": "team"
+  },
+  {
+   "id": "2026120815295951FE838E10D80FDCD543",
+   "handle": "chonacuntapay1",
+   "name": "chonacuntapay0",
+   "text": "Yes",
+   "ts": 1796714999.824,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080730108F21F99D7025EC2D9E73",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "Hi",
+   "ts": 1796715011.585,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081530202BB8B9CF688FD7AD97DF",
+   "handle": "miss.prudence12",
+   "name": "Miss Prudence",
+   "text": "Hi",
+   "ts": 1796715020.51,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073021C14ADAEE4B275AE504EF",
+   "handle": "chara_rose21",
+   "name": "Chara",
+   "text": "Hi",
+   "ts": 1796715022.229,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081530246EB7003FC21B26B9525F",
+   "handle": "daisyherman07",
+   "name": "daisy",
+   "text": "bye",
+   "ts": 1796715025.031,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080730273A1AD5E6C3FE56B3E13C",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "hello handsome!!",
+   "ts": 1796715028.147,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208153043D4AC38766CD5EDAB3E4E",
+   "handle": "user5dtzvpl6lv",
+   "name": "Monday",
+   "text": "hi",
+   "ts": 1796715044.111,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073043BDF9C52FF88E2E2BE6A2",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@daisy you joined us to leave us?",
+   "ts": 1796715044.169,
+   "rank": "team"
+  },
+  {
+   "id": "202612080730494E0AD11F54BC6B2D33A7",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "lol",
+   "ts": 1796715049.637,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120807305636547695168902334E87",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Chara welcome to our team 🥳",
+   "ts": 1796715057.559,
+   "rank": "team"
+  },
+  {
+   "id": "20261208153100F7DB1177FC34F4B0312A",
+   "handle": "salutbonsoirsa",
+   "name": "Manu",
+   "text": "WTF ???",
+   "ts": 1796715061.246,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120807310236547695168902334F27",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Dayna 🖤 🧡💛💜",
+   "ts": 1796715063.148,
+   "rank": "team"
+  },
+  {
+   "id": "20261208073117F3006F815BECFA755C25",
+   "handle": "daynalou90",
+   "name": "Dayna 🖤",
+   "text": "@totalmess7 🥚🐥 hey beautiful 💕",
+   "ts": 1796715077.94,
+   "rank": "plain"
   }
  ]
 }
