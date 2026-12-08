@@ -1,65 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:56:07.058429+00:00",
- "count": 434,
+ "generated_at": "2026-12-08T08:59:08.195577+00:00",
+ "count": 441,
  "comments": [
-  {
-   "id": "20261208084445095C7CE77370AEDE58F9",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Music maybe ??",
-   "ts": 1796719485.494,
-   "rank": "team"
-  },
-  {
-   "id": "202612080845139402856E60A1A2DDA2D6",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Yesss go for it … sing baby",
-   "ts": 1796719514.276,
-   "rank": "team"
-  },
-  {
-   "id": "202612081645255D00E50D60F23C0AE737",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "It works on my phone you just have to give it a minute",
-   "ts": 1796719525.601,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208084531095C7CE77370AEDE5CA9",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Omgah that’s soooo my life",
-   "ts": 1796719531.582,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808455734DE5D628E3657CA349D",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Yes I need to message her and check on Wisco",
-   "ts": 1796719558.213,
-   "rank": "team"
-  },
-  {
-   "id": "202612080846066B8E0284422231DEA9A2",
-   "handle": "snavenire",
-   "name": "Erin⚡️Elizabeth",
-   "text": "my son has it",
-   "ts": 1796719566.691,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808461177607501D439EFDD8CB1",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "Lolll love it",
-   "ts": 1796719572.282,
-   "rank": "plain"
-  },
   {
    "id": "202612080846266B1B34EA388D96DDC88F",
    "handle": "snavenire",
@@ -323,6 +267,62 @@
    "text": "LOL!",
    "ts": 1796720152.851,
    "rank": "team"
+  },
+  {
+   "id": "2026120808560658FDB61C587A00298A1E",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "cougarcrusade.com",
+   "ts": 1796720166.533,
+   "rank": "team"
+  },
+  {
+   "id": "2026120816562388750C58DF71C5BBAC2E",
+   "handle": "lisajanders",
+   "name": "Lisa Anders",
+   "text": "I sure have",
+   "ts": 1796720184.367,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208085731126FC8CE356A60DDCBEB",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Broccoli down broccoli down 😫😫",
+   "ts": 1796720251.951,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808574882B28175FE5EBADF6206",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "His",
+   "ts": 1796720268.441,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080858011E4DF23AF1F063E05093",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "My broccoli is just fine hehehe",
+   "ts": 1796720281.9,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080858042FAE5D5BC6E31FC90486",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "Cold 🥶",
+   "ts": 1796720285.459,
+   "rank": "team"
+  },
+  {
+   "id": "20261208085849BCE12493234367DE0C85",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "I been working crazy hours trying to meet holiday deadline 😮‍💨",
+   "ts": 1796720329.966,
+   "rank": "plain"
   }
  ]
 }
