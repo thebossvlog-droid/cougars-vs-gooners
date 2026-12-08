@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:15:36Z",
+ "generated_at": "2026-12-08T08:16:10Z",
  "clips": [
-  {
-   "id": "202612080808268805AA99447E2E2D92D1",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@a3a 🧡💛💜💛🧡",
-   "rank": "team",
-   "ts": 1796717306.83,
-   "url": "voice/202612080808268805AA99447E2E2D92D1.mp3"
-  },
-  {
-   "id": "202612080809055B3F7C6C6010EC2D8833",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Erin⚡️Elizabeth hey girl hey",
-   "rank": "team",
-   "ts": 1796717345.864,
-   "url": "voice/202612080809055B3F7C6C6010EC2D8833.mp3"
-  },
   {
    "id": "2026120808090578B506C5C2C9012E9642",
    "name": "a3a",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796717717.619,
    "url": "voice/20261208081517EC470C386A9CB4DEBEA8.mp3"
+  },
+  {
+   "id": "20261208081543FDECCFE438856CDDC249",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Boss bot make Julie sound sassy and classy",
+   "rank": "team",
+   "ts": 1796717743.614,
+   "url": "voice/20261208081543FDECCFE438856CDDC249.mp3"
+  },
+  {
+   "id": "202612081615486586AAC1465CDDB4564A",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 of course! I am so happy to have a friend like you Julie! Thank u🥹🩵",
+   "rank": "plain",
+   "ts": 1796717749.449,
+   "url": "voice/202612081615486586AAC1465CDDB4564A.mp3"
   }
  ]
 }
