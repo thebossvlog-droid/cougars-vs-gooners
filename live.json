@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:18:19.995388+00:00",
- "count": 224,
+ "generated_at": "2026-12-08T08:18:54.581228+00:00",
+ "count": 229,
  "comments": [
-  {
-   "id": "202612080810360487F9FAEA012D2E941D",
-   "handle": "effinkr",
-   "name": "Kr",
-   "text": "my eyes are heavy but I'm here",
-   "ts": 1796717437.565,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208081056F67F6BC517983E2CE9A4",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@a3a ready to join our network???",
-   "ts": 1796717456.955,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808110217035684A88D4A29A358",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Kr 🧡💛💜",
-   "ts": 1796717463.062,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808111406C3F8AA1EAC9FE0A272",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 I so much appreciate u! It means the world to me.Yes it’s the hardest thing ever",
-   "ts": 1796717475.265,
-   "rank": "team"
-  },
-  {
-   "id": "202612080811155F757E7A88C9C9293470",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "🥺",
-   "ts": 1796717476.017,
-   "rank": "plain"
-  },
   {
    "id": "20261208161117DD01CFF6A4D7AE0C28BB",
    "handle": "shereen_the_queen",
@@ -322,6 +282,46 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "@totalmess7 🥚🐥 you’re the bestest!!",
    "ts": 1796717880.618,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081822ED04ECE3562523326D6A",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 no, you guys are!",
+   "ts": 1796717903.27,
+   "rank": "team"
+  },
+  {
+   "id": "20261208161836406034048CE94FE25246",
+   "handle": "aurita.pereira.gu",
+   "name": "Davita Gusmao 🇹🇱🇹🇱❤️❤️",
+   "text": "Hi how are you",
+   "ts": 1796717916.786,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208081838494ABB8964D00ADD7E00",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Biobreak",
+   "ts": 1796717918.707,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808183838144CFD40205A2C954B",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "bio break",
+   "ts": 1796717919.123,
+   "rank": "team"
+  },
+  {
+   "id": "202612080818511A5A3C9828519BDCF117",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Can I follow you to the bathroom ?!🤣🤣🤣",
+   "ts": 1796717931.755,
    "rank": "team"
   }
  ]
