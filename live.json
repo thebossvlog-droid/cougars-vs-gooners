@@ -1,73 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:41:52.830215+00:00",
- "count": 77,
+ "generated_at": "2026-12-08T07:43:28.531600+00:00",
+ "count": 85,
  "comments": [
-  {
-   "id": "20261208073207521ED3AEF764AB2D2726",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "the world is a vampire 🎵🎵🎵",
-   "ts": 1796715128.084,
-   "rank": "team"
-  },
-  {
-   "id": "20261208073220A94580489087D97E9554",
-   "handle": "daynalou90",
-   "name": "Dayna 🖤",
-   "text": "@totalmess7 🥚🐥 all good over here, it’s the morning manic rush 🫩😂",
-   "ts": 1796715140.74,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073225AE1B97CE9677782C3764",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "I don’t know anything about the battles lol.",
-   "ts": 1796715145.66,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073230EB7C0E458464F82CA81C",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "big first gift 🎁",
-   "ts": 1796715150.531,
-   "rank": "team"
-  },
-  {
-   "id": "20261208153259D4425A2303186D046ED2",
-   "handle": "hadrum4",
-   "name": "Hadrum",
-   "text": "hi",
-   "ts": 1796715179.34,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073429A21B6D6164D4F0652E33",
-   "handle": "daynalou90",
-   "name": "Dayna 🖤",
-   "text": "🔥🔥",
-   "ts": 1796715270.186,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208153503AC678217FFFF6EB9F9EE",
-   "handle": "jr94405",
-   "name": "jr",
-   "text": "a ella le gusta hacer reto caliente no t quedé pegado grigo",
-   "ts": 1796715304.171,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120807350913E752B81E8DE4410E5E",
-   "handle": "ronalex25",
-   "name": "adamo",
-   "text": "que rico la  papa",
-   "ts": 1796715310.378,
-   "rank": "plain"
-  },
   {
    "id": "20261208073519C25DB1E627DADB8298F1",
    "handle": "daynalou90",
@@ -322,6 +258,70 @@
    "name": "KariBuilt",
    "text": "Yes",
    "ts": 1796715700.116,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080742232E5E14D1C0979D323DDF",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "😵",
+   "ts": 1796715743.771,
+   "rank": "team"
+  },
+  {
+   "id": "202612080742248679F3862959812DA5BE",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "@totalmess7 🥚🐥 working on recharging but honestly I'm wiped out so I may have to go away",
+   "ts": 1796715744.885,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074236EB8DB8D2BBEAA32F2757",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "Your brain",
+   "ts": 1796715756.805,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074249704EEE01807EA92BF1DE",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Mariposa you became a super fan",
+   "ts": 1796715770.134,
+   "rank": "team"
+  },
+  {
+   "id": "20261208074251D4E99DDA0F49B62F03E7",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "lol",
+   "ts": 1796715771.973,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074315A4CE3E6BF2CBAE2DAE19",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "My brain is clocked out. You clearly know what your doing",
+   "ts": 1796715795.947,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074315030EF0D29CDE062E4F0A",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "cougarcrusade.com",
+   "ts": 1796715796.047,
+   "rank": "team"
+  },
+  {
+   "id": "202612081543180CC707E336DB110F3E5C",
+   "handle": "roxy.roller67",
+   "name": "Roxy Roller",
+   "text": "Cuz the buds aren’t in your ears",
+   "ts": 1796715798.434,
    "rank": "plain"
   }
  ]
