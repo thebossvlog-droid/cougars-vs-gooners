@@ -38,18 +38,30 @@ function showLine(name, text){
   logEl.insertBefore(d, logEl.firstChild);
   while (logEl.children.length > 8) logEl.removeChild(logEl.lastChild);
 }
+var watchdog = null;
+function armWatchdog(clip){
+  if (watchdog) clearTimeout(watchdog);
+  watchdog = setTimeout(function(){
+    if (playing){
+      playing = false;
+      if (clip.tries < 6){ q.unshift(clip); }
+      playNext();
+    }
+  }, 12000);
+}
 function playNext(){
   if (playing || !q.length) return;
   var clip = q.shift();
   clip.tries = (clip.tries || 0) + 1;
   playing = true;
+  armWatchdog(clip);
   nowEl.innerHTML = "";
   var b = document.createElement("b"); b.textContent = clip.name + " says: ";
   nowEl.appendChild(b); nowEl.appendChild(document.createTextNode(clip.text));
   showLine(clip.name, clip.text);
   try {
     if (!player) player = new Audio();
-    player.onended = function(){ playing = false; playNext(); };
+    player.onended = function(){ if (watchdog) clearTimeout(watchdog); playing = false; playNext(); };
     player.onerror = function(){
       playing = false;
       if (clip.tries < 6){ q.unshift(clip); setTimeout(playNext, 5000); }
@@ -73,6 +85,9 @@ function poll(){
     })
     .catch(function(){});
 }
+document.addEventListener("visibilitychange", function(){
+  if (!document.hidden && on){ poll(); playNext(); }
+});
 btn.addEventListener("click", function(){
   on = !on;
   if (on){
