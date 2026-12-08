@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:51:08Z",
+ "generated_at": "2026-12-08T08:52:02Z",
  "clips": [
-  {
-   "id": "20261208164201D08214DA27DBD4B54427",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Dont fear the reaper",
-   "rank": "plain",
-   "ts": 1796719321.695,
-   "url": "voice/20261208164201D08214DA27DBD4B54427.mp3"
-  },
-  {
-   "id": "2026120816421562116B60A2A347C3DC76",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Ciao giys",
-   "rank": "plain",
-   "ts": 1796719336.26,
-   "url": "voice/2026120816421562116B60A2A347C3DC76.mp3"
-  },
   {
    "id": "20261208084253D0C9E649E2AE2EDF2F0A",
    "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796719842.597,
    "url": "voice/2026120808504213B62DDE3A8AAADC1A22.mp3"
+  },
+  {
+   "id": "20261208165111C80E4BE2128572A7D2B2",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "love it",
+   "rank": "plain",
+   "ts": 1796719872.221,
+   "url": "voice/20261208165111C80E4BE2128572A7D2B2.mp3"
+  },
+  {
+   "id": "2026120808512302E6A33C06353CE13383",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yeppppp",
+   "rank": "team",
+   "ts": 1796719883.604,
+   "url": "voice/2026120808512302E6A33C06353CE13383.mp3"
   }
  ]
 }
