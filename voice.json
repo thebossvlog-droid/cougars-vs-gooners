@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:49:05Z",
+ "generated_at": "2026-12-08T08:49:59Z",
  "clips": [
-  {
-   "id": "2026120808411896251979B53823DF2290",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Haha yeppp that’s valid",
-   "rank": "team",
-   "ts": 1796719278.611,
-   "url": "voice/2026120808411896251979B53823DF2290.mp3"
-  },
-  {
-   "id": "20261208164131D743F536C13B22C1E24C",
-   "name": "Ms BossQueen young",
-   "handle": "michele.young0",
-   "text": "lol",
-   "rank": "plain",
-   "ts": 1796719291.667,
-   "url": "voice/20261208164131D743F536C13B22C1E24C.mp3"
-  },
   {
    "id": "2026120808414290E81C0D2EABB8DFDB9F",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796719727.939,
    "url": "voice/2026120808484713A4B87117831DDE931A.mp3"
+  },
+  {
+   "id": "20261208164855C2F937CCBCFE150B74EB",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "lol",
+   "rank": "plain",
+   "ts": 1796719736.263,
+   "url": "voice/20261208164855C2F937CCBCFE150B74EB.mp3"
+  },
+  {
+   "id": "20261208084905AE1347AA8D5774DF8655",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "You can eat my avocado 🥑 Jacob.",
+   "rank": "team",
+   "ts": 1796719745.834,
+   "url": "voice/20261208084905AE1347AA8D5774DF8655.mp3"
   }
  ]
 }
