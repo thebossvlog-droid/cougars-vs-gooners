@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:12:26Z",
+ "generated_at": "2026-12-08T08:13:15Z",
  "clips": [
-  {
-   "id": "2026120808055131CD5E6CB23168DE6F26",
-   "name": "Penske 🐬",
-   "handle": "penniethompson797",
-   "text": "born and raised in Florida",
-   "rank": "plain",
-   "ts": 1796717151.392,
-   "url": "voice/2026120808055131CD5E6CB23168DE6F26.mp3"
-  },
-  {
-   "id": "2026120808060029A939F7A00A0F2C68AB",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Jennifer Boler woo hoo",
-   "rank": "team",
-   "ts": 1796717161.13,
-   "url": "voice/2026120808060029A939F7A00A0F2C68AB.mp3"
-  },
-  {
-   "id": "20261208080619CF0583378F20C22DC297",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I'm good, but it's been a very rough night. how are you??",
-   "rank": "plain",
-   "ts": 1796717179.656,
-   "url": "voice/20261208080619CF0583378F20C22DC297.mp3"
-  },
-  {
-   "id": "2026120816065659E7A70D3BB979C57607",
-   "name": "Bing Del Castillo",
-   "handle": "bingdelcastillo",
-   "text": "Watching from Saudi Arabia 🇸🇦",
-   "rank": "plain",
-   "ts": 1796717216.96,
-   "url": "voice/2026120816065659E7A70D3BB979C57607.mp3"
-  },
   {
    "id": "202612080806579775835C8F8D652E384B",
    "name": "totalmess7 🥚🐥",
@@ -271,6 +235,42 @@
    "rank": "team",
    "ts": 1796717516.558,
    "url": "voice/20261208081156CF6966D07E6C2DE2CE67.mp3"
+  },
+  {
+   "id": "202612080812028805AA99447E2E2DA2CF",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "BOSS BOT, UPDATE THE ADDRESS!!",
+   "rank": "team",
+   "ts": 1796717522.98,
+   "url": "voice/202612080812028805AA99447E2E2DA2CF.mp3"
+  },
+  {
+   "id": "202612080812207A60A82EF42BCB2EB42C",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "I've gotten 4 hours of sleep in two days, i totally get it",
+   "rank": "plain",
+   "ts": 1796717540.826,
+   "url": "voice/202612080812207A60A82EF42BCB2EB42C.mp3"
+  },
+  {
+   "id": "202612081612280A1D342A2CE3AA0290C4",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 we do need a group hug 🫂 beautiful",
+   "rank": "team",
+   "ts": 1796717548.798,
+   "url": "voice/202612081612280A1D342A2CE3AA0290C4.mp3"
+  },
+  {
+   "id": "2026120808130004C914DDB1349EDE8217",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 he tells me this daily!! Gotta keep looking forward… positivity always",
+   "rank": "team",
+   "ts": 1796717580.832,
+   "url": "voice/2026120808130004C914DDB1349EDE8217.mp3"
   }
  ]
 }
