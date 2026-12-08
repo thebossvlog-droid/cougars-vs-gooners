@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:12:32Z",
+ "generated_at": "2026-12-08T09:13:29Z",
  "clips": [
-  {
-   "id": "2026120809045685E81F62AEC88AE01A31",
-   "name": "Gram Gram",
-   "handle": "dennise.halverson",
-   "text": "ok what do i need to do to join your team",
-   "rank": "plain",
-   "ts": 1796720697.414,
-   "url": "voice/2026120809045685E81F62AEC88AE01A31.mp3"
-  },
-  {
-   "id": "202612081705197C960C0B76B379BAE6CE",
-   "name": "annamarie.8873gmail.com",
-   "handle": "annamarie.8873gmail.com",
-   "text": "I work here in kuwait at dental clinic",
-   "rank": "plain",
-   "ts": 1796720719.712,
-   "url": "voice/202612081705197C960C0B76B379BAE6CE.mp3"
-  },
-  {
-   "id": "20261208090554F18ED6AF88FA58DE4BE4",
-   "name": "Gram Gram",
-   "handle": "dennise.halverson",
-   "text": "yes my name is Dennise",
-   "rank": "plain",
-   "ts": 1796720754.381,
-   "url": "voice/20261208090554F18ED6AF88FA58DE4BE4.mp3"
-  },
-  {
-   "id": "202612081706344DB1DF2261610CEB9722",
-   "name": "elisa 21 27 444 888",
-   "handle": "elssadagnew",
-   "text": "hi smart 👑💞👑",
-   "rank": "plain",
-   "ts": 1796720795.161,
-   "url": "voice/202612081706344DB1DF2261610CEB9722.mp3"
-  },
-  {
-   "id": "202612080907191A0F1B02381356DDC6BF",
-   "name": "Gram Gram",
-   "handle": "dennise.halverson",
-   "text": "you both r fun at 2am",
-   "rank": "plain",
-   "ts": 1796720840.08,
-   "url": "voice/202612080907191A0F1B02381356DDC6BF.mp3"
-  },
-  {
-   "id": "20261208090723C05036A0C2470BC3D452",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "handle": "serenitynow__",
-   "text": "Oui oui",
-   "rank": "team",
-   "ts": 1796720843.972,
-   "url": "voice/20261208090723C05036A0C2470BC3D452.mp3"
-  },
   {
    "id": "202612080907436735BA9B878A39DF05F7",
    "name": "Gram Gram",
@@ -271,6 +217,60 @@
    "rank": "plain",
    "ts": 1796721126.113,
    "url": "voice/20261208091205B09781AD6D6E33DCE021.mp3"
+  },
+  {
+   "id": "2026120809121585C7580147DAE1DFBCD9",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "40",
+   "rank": "plain",
+   "ts": 1796721135.97,
+   "url": "voice/2026120809121585C7580147DAE1DFBCD9.mp3"
+  },
+  {
+   "id": "2026120809121891468C014A2E962EE9AA",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "I married a man with a micro p3nis. Never again!!!",
+   "rank": "team",
+   "ts": 1796721138.726,
+   "url": "voice/2026120809121891468C014A2E962EE9AA.mp3"
+  },
+  {
+   "id": "20261208091231B642D2ECD38BC3888FC2",
+   "name": "Michelle Stan",
+   "handle": "michelle.stan4",
+   "text": "im old am i",
+   "rank": "plain",
+   "ts": 1796721152.266,
+   "url": "voice/20261208091231B642D2ECD38BC3888FC2.mp3"
+  },
+  {
+   "id": "20261208091257B642D2ECD38BC3889BC6",
+   "name": "Michelle Stan",
+   "handle": "michelle.stan4",
+   "text": "58",
+   "rank": "plain",
+   "ts": 1796721178.069,
+   "url": "voice/20261208091257B642D2ECD38BC3889BC6.mp3"
+  },
+  {
+   "id": "20261208091311557902E9BA788FDBF515",
+   "name": "Plum",
+   "handle": "plumbear420",
+   "text": "Just been busy keeping up with 26 year old not easy lol",
+   "rank": "plain",
+   "ts": 1796721192.212,
+   "url": "voice/20261208091311557902E9BA788FDBF515.mp3"
+  },
+  {
+   "id": "202612080913139D9AAA3B896A7AE02BB6",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "ok how old r you",
+   "rank": "plain",
+   "ts": 1796721194.413,
+   "url": "voice/202612080913139D9AAA3B896A7AE02BB6.mp3"
   }
  ]
 }
