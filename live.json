@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:43:35.206381+00:00",
- "count": 390,
+ "generated_at": "2026-12-08T08:44:43.776113+00:00",
+ "count": 394,
  "comments": [
-  {
-   "id": "20261208083831A53B0419679F17DC9E48",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "😂🥦🥦",
-   "ts": 1796719111.852,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208083832BF0677C5B0E436E04A44",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "No email booo :(",
-   "ts": 1796719112.481,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080838502853D9B9C132CDDE50A0",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "🥰🥰",
-   "ts": 1796719130.798,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208083850DA08B7750421E2DE44CB",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "😂😂😂❤️‍🔥",
-   "ts": 1796719130.88,
-   "rank": "plain"
-  },
   {
    "id": "20261208083908C29A501DADBC73E15D5A",
    "handle": "jenniferboler5",
@@ -322,6 +290,38 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "Insanity",
    "ts": 1796719402.64,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808433628F1B6F1CBD93EE0F4D8",
+   "handle": "kimhughes555",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "text": "@Ms BossQueen young Hi beautiful",
+   "ts": 1796719416.82,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208164343EFCF8F8AD911241112EB",
+   "handle": "phvendor1",
+   "name": "Mudoz Exclusive",
+   "text": "It my birthday 🎂 today",
+   "ts": 1796719424.206,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208084346037CB4511761E9DDD210",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Down to 200 people.. our team",
+   "ts": 1796719426.764,
+   "rank": "team"
+  },
+  {
+   "id": "20261208084437095C7CE77370AEDE5877",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "That’s what I saw too TM.. was goin off of what Jacob said lol 😝",
+   "ts": 1796719477.665,
    "rank": "team"
   }
  ]
