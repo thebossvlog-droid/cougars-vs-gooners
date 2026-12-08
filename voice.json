@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:37:01Z",
+ "generated_at": "2026-12-08T09:38:15Z",
  "clips": [
-  {
-   "id": "202612080922019722D4AFEF8F992EA7C5",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "you can just hi to her",
-   "rank": "team",
-   "ts": 1796721722.102,
-   "url": "voice/202612080922019722D4AFEF8F992EA7C5.mp3"
-  },
-  {
-   "id": "2026120809223343D1687E04CEE02FB9AC",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "handle": "serenitynow__",
-   "text": "Follow the bouncing ball",
-   "rank": "team",
-   "ts": 1796721754.057,
-   "url": "voice/2026120809223343D1687E04CEE02FB9AC.mp3"
-  },
-  {
-   "id": "20261208092308601A9CB497A63F34A3D7",
-   "name": "🐝L8_n_later🐝🌟🐣",
-   "handle": "l8_n_later",
-   "text": "Follow the bos' junk! 😂🤩",
-   "rank": "plain",
-   "ts": 1796721788.971,
-   "url": "voice/20261208092308601A9CB497A63F34A3D7.mp3"
-  },
   {
    "id": "20261208092334E4BBB762653A8FDDEEAB",
    "name": "Vixxen_Sixx",
@@ -271,6 +244,33 @@
    "rank": "team",
    "ts": 1796722609.631,
    "url": "voice/202612081736494295BC2F4C8142B8C5E5.mp3"
+  },
+  {
+   "id": "202612080937224374A817C9608DE03647",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "I knew I could help you find it 🥰🥰",
+   "rank": "plain",
+   "ts": 1796722642.992,
+   "url": "voice/202612080937224374A817C9608DE03647.mp3"
+  },
+  {
+   "id": "20261208093732DA51F7165FD5E0DF42F9",
+   "name": "1Bossy_Bee🐝🐥",
+   "handle": "1bossy_bee",
+   "text": "No way, did she really?? 😮",
+   "rank": "plain",
+   "ts": 1796722652.871,
+   "url": "voice/20261208093732DA51F7165FD5E0DF42F9.mp3"
+  },
+  {
+   "id": "20261208173740A3EADDB491F769EC227D",
+   "name": "queen❤️alpha🌹1985",
+   "handle": "queenalpha1985",
+   "text": "your doing great man",
+   "rank": "plain",
+   "ts": 1796722660.588,
+   "url": "voice/20261208173740A3EADDB491F769EC227D.mp3"
   }
  ]
 }
