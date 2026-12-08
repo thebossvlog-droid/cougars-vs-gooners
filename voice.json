@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:33:06Z",
+ "generated_at": "2026-12-08T08:33:19Z",
  "clips": [
-  {
-   "id": "202612080827231ED3DBEA491788DCE850",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "She said a week then got here on Dec1st",
-   "rank": "plain",
-   "ts": 1796718443.84,
-   "url": "voice/202612080827231ED3DBEA491788DCE850.mp3"
-  },
-  {
-   "id": "20261208082726D7B1403262C3DACB72B7",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "Exactly",
-   "rank": "plain",
-   "ts": 1796718447.378,
-   "url": "voice/20261208082726D7B1403262C3DACB72B7.mp3"
-  },
   {
    "id": "20261208162737B6E2AB54C1C128C807AE",
    "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796718768.964,
    "url": "voice/202612081632487E94EC1499AE92E8480F.mp3"
+  },
+  {
+   "id": "2026120816330021DA6A1BF13CC4D3598C",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Exactly",
+   "rank": "plain",
+   "ts": 1796718781.334,
+   "url": "voice/2026120816330021DA6A1BF13CC4D3598C.mp3"
+  },
+  {
+   "id": "202612081633043AFEE6D48F5442A51890",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Boss",
+   "rank": "plain",
+   "ts": 1796718784.528,
+   "url": "voice/202612081633043AFEE6D48F5442A51890.mp3"
   }
  ]
 }
