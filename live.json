@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:26:12.706406+00:00",
- "count": 545,
+ "generated_at": "2026-12-08T09:27:25.773827+00:00",
+ "count": 547,
  "comments": [
-  {
-   "id": "2026120809133920A648F95AB12ADFADD1",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "38",
-   "ts": 1796721219.967,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080913443882979186F5152F3537",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "I love the beard",
-   "ts": 1796721225.391,
-   "rank": "team"
-  },
   {
    "id": "20261208091426760A073643F5C1E17388",
    "handle": "ms_vixxen_sixx6",
@@ -322,6 +306,22 @@
    "name": "🐝L8_n_later🐝🌟🐣",
    "text": "naughty",
    "ts": 1796721959.159,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208172643D8E281F2297D9DBEEC69",
+   "handle": "jancena793",
+   "name": "sherlyn jan cena☆",
+   "text": "mashallah",
+   "ts": 1796722004.305,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208172705A7EC9175234AFBEC7D76",
+   "handle": "jancena793",
+   "name": "sherlyn jan cena☆",
+   "text": "shout out idol",
+   "ts": 1796722026.052,
    "rank": "plain"
   }
  ]
