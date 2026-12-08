@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:21:16.273609+00:00",
- "count": 235,
+ "generated_at": "2026-12-08T08:21:51.552766+00:00",
+ "count": 239,
  "comments": [
-  {
-   "id": "202612080812207A60A82EF42BCB2EB42C",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "I've gotten 4 hours of sleep in two days, i totally get it",
-   "ts": 1796717540.826,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081612280A1D342A2CE3AA0290C4",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 we do need a group hug 🫂 beautiful",
-   "ts": 1796717548.798,
-   "rank": "team"
-  },
-  {
-   "id": "202612081612452F0C2910111DFAB48486",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "Taking a rong bip for you Jacobo🥦😮‍💨✨",
-   "ts": 1796717566.223,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808130004C914DDB1349EDE8217",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 he tells me this daily!! Gotta keep looking forward… positivity always",
-   "ts": 1796717580.832,
-   "rank": "team"
-  },
   {
    "id": "202612080813211785E7D6D8C5FF2EAEA9",
    "handle": "totalmess7",
@@ -322,6 +290,38 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "yay",
    "ts": 1796718071.472,
+   "rank": "team"
+  },
+  {
+   "id": "20261208082120210A9C7C7DCACFDCD673",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Yeehaw",
+   "ts": 1796718080.937,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808212529C34DB66E6306E06937",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "🤣🤣🤣🤣🤣🤣",
+   "ts": 1796718086.02,
+   "rank": "team"
+  },
+  {
+   "id": "20261208082141E78E8EDDED6AD5DCF964",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "🤠🤠🤠🤠🤠🤠",
+   "ts": 1796718102.007,
+   "rank": "team"
+  },
+  {
+   "id": "20261208162146D78E2582AD8B270C5F9B",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "🤣😂🤣😂",
+   "ts": 1796718107.414,
    "rank": "team"
   }
  ]
