@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:13:04.531983+00:00",
- "count": 199,
+ "generated_at": "2026-12-08T08:13:48.975345+00:00",
+ "count": 203,
  "comments": [
-  {
-   "id": "202612080807441B030558DD19722E3F2B",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "this is my happy place",
-   "ts": 1796717265.075,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120816074571DA5AE738E6D1BE0941",
-   "handle": "exdemi",
-   "name": "Demitrus",
-   "text": "To young?",
-   "ts": 1796717265.927,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081607519220D1651172900432CE",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "@totalmess7 🥚🐥 I’ve been going through a very hard time but I’ll try to make it next week promise!",
-   "ts": 1796717271.462,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208160754C60C3882255FFEB77A63",
-   "handle": "bingdelcastillo",
-   "name": "Bing Del Castillo",
-   "text": "Watching from Saudi Arabia 🇸🇦",
-   "ts": 1796717274.548,
-   "rank": "plain"
-  },
   {
    "id": "20261208080758E53E700D32F2372DB8F5",
    "handle": "x___a3a___x",
@@ -322,6 +290,38 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 he tells me this daily!! Gotta keep looking forward… positivity always",
    "ts": 1796717580.832,
+   "rank": "team"
+  },
+  {
+   "id": "202612080813211785E7D6D8C5FF2EAEA9",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I can see the chat!",
+   "ts": 1796717601.35,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081321244E8402547DAADE2190",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 💋❤️🫂😬💋🫂",
+   "ts": 1796717601.511,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808132519D3C979C143C62D18FD",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "on the site",
+   "ts": 1796717605.637,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081329B79C85AFDEBAF32D2190",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "its a little behind",
+   "ts": 1796717610.544,
    "rank": "team"
   }
  ]
