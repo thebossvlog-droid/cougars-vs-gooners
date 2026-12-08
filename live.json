@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:10:07.522205+00:00",
- "count": 487,
+ "generated_at": "2026-12-08T09:11:18.318022+00:00",
+ "count": 491,
  "comments": [
-  {
-   "id": "20261208170238CBA061A2CA5DABC502ED",
-   "handle": "annamarie.8873gmail.com",
-   "name": "annamarie.8873gmail.com",
-   "text": "Hi",
-   "ts": 1796720559.21,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081702476E5AF5DE2C0E42BBC5D8",
-   "handle": "annamarie.8873gmail.com",
-   "name": "annamarie.8873gmail.com",
-   "text": "Im new here",
-   "ts": 1796720568.235,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081702586E5AF5DE2C0E42BBC726",
-   "handle": "annamarie.8873gmail.com",
-   "name": "annamarie.8873gmail.com",
-   "text": "Sound interesting",
-   "ts": 1796720579.198,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081703049E832EE2D46C13BAE9BB",
-   "handle": "annamarie.8873gmail.com",
-   "name": "annamarie.8873gmail.com",
-   "text": "Im from kuwait",
-   "ts": 1796720584.738,
-   "rank": "plain"
-  },
   {
    "id": "20261208090304725BA7208BE0A72D3BED",
    "handle": "serenitynow__",
@@ -323,6 +291,38 @@
    "text": "whats wrong",
    "ts": 1796720998.336,
    "rank": "plain"
+  },
+  {
+   "id": "20261208091010C5272B96652FFF2EF345",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "I do!!!",
+   "ts": 1796721010.506,
+   "rank": "team"
+  },
+  {
+   "id": "2026120809103934C5B11FD2B61ADD902E",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "I think its hard to date these days",
+   "ts": 1796721040.363,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120817104118AFAA5210A467AE2450",
+   "handle": "annamarie.8873gmail.com",
+   "name": "annamarie.8873gmail.com",
+   "text": "Nice to be here made my day full of smile, but need to go , next time again .. Boss..  💪",
+   "ts": 1796721042.461,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120809110118413B99DF06862E1C29",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "I’ve had no luck with FB dating",
+   "ts": 1796721061.957,
+   "rank": "team"
   }
  ]
 }
