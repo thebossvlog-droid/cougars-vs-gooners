@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:34:17Z",
+ "generated_at": "2026-12-08T08:34:44Z",
  "clips": [
-  {
-   "id": "20261208082820D7B1403262C3DACB7683",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "Helllll nooo",
-   "rank": "plain",
-   "ts": 1796718501.11,
-   "url": "voice/20261208082820D7B1403262C3DACB7683.mp3"
-  },
-  {
-   "id": "202612080828264DF12B30D27CAC2CD1AF",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Theresa glad to have you here！",
-   "rank": "team",
-   "ts": 1796718507.245,
-   "url": "voice/202612080828264DF12B30D27CAC2CD1AF.mp3"
-  },
-  {
-   "id": "2026120808284757107417AD9339DE77F2",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "I love that it calls me Jules",
-   "rank": "team",
-   "ts": 1796718528.446,
-   "url": "voice/2026120808284757107417AD9339DE77F2.mp3"
-  },
-  {
-   "id": "2026120816290300F9F293DDBFAFBF8843",
-   "name": "The Jennie Report",
-   "handle": "thejenniereport",
-   "text": "There is a loop issue",
-   "rank": "plain",
-   "ts": 1796718544.505,
-   "url": "voice/2026120816290300F9F293DDBFAFBF8843.mp3"
-  },
-  {
-   "id": "2026120808290492108F7C1A03AEE07D18",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yessss",
-   "rank": "team",
-   "ts": 1796718544.791,
-   "url": "voice/2026120808290492108F7C1A03AEE07D18.mp3"
-  },
   {
    "id": "202612081629103532402793F662CDFFA3",
    "name": "The Jennie Report",
@@ -271,6 +226,51 @@
    "rank": "plain",
    "ts": 1796718831.046,
    "url": "voice/2026120808335086403C3B5FF5DADF0FEB.mp3"
+  },
+  {
+   "id": "20261208163404ABBA54B4C41AF70DFB6B",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "You are my first",
+   "rank": "plain",
+   "ts": 1796718844.784,
+   "url": "voice/20261208163404ABBA54B4C41AF70DFB6B.mp3"
+  },
+  {
+   "id": "20261208083411606935524364ABF88B61",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "Going down for her lmao",
+   "rank": "plain",
+   "ts": 1796718852.459,
+   "url": "voice/20261208083411606935524364ABF88B61.mp3"
+  },
+  {
+   "id": "20261208163411D7CDCD47B307630E11F6",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "yes",
+   "rank": "team",
+   "ts": 1796718852.533,
+   "url": "voice/20261208163411D7CDCD47B307630E11F6.mp3"
+  },
+  {
+   "id": "20261208163428FF26EAC2EF9B32BF19F0",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Almost",
+   "rank": "plain",
+   "ts": 1796718869.463,
+   "url": "voice/20261208163428FF26EAC2EF9B32BF19F0.mp3"
+  },
+  {
+   "id": "202612080834297E27D209EC37707A0152",
+   "name": "Dayna 🖤",
+   "handle": "daynalou90",
+   "text": "Your the boss 😂",
+   "rank": "plain",
+   "ts": 1796718870.387,
+   "url": "voice/202612080834297E27D209EC37707A0152.mp3"
   }
  ]
 }
