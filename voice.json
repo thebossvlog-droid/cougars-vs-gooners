@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:59:15Z",
+ "generated_at": "2026-12-08T09:00:08Z",
  "clips": [
-  {
-   "id": "202612080848325889CCF9B8B317DDD492",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "I’ll be your avocado 🥑",
-   "rank": "team",
-   "ts": 1796719713.168,
-   "url": "voice/202612080848325889CCF9B8B317DDD492.mp3"
-  },
   {
    "id": "2026120808484713A4B87117831DDE931A",
    "name": "Vixxen_Sixx",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796720329.966,
    "url": "voice/20261208085849BCE12493234367DE0C85.mp3"
+  },
+  {
+   "id": "2026120808594169A6A2CAC5FF062E2E86",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "I did!! LOL",
+   "rank": "team",
+   "ts": 1796720382.886,
+   "url": "voice/2026120808594169A6A2CAC5FF062E2E86.mp3"
   }
  ]
 }
