@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:24:24.012759+00:00",
- "count": 542,
+ "generated_at": "2026-12-08T09:26:12.706406+00:00",
+ "count": 545,
  "comments": [
-  {
-   "id": "20261208091311557902E9BA788FDBF515",
-   "handle": "plumbear420",
-   "name": "Plum",
-   "text": "Just been busy keeping up with 26 year old not easy lol",
-   "ts": 1796721192.212,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080913139D9AAA3B896A7AE02BB6",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "ok how old r you",
-   "ts": 1796721194.413,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120809132185C7580147DAE1DFC23F",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "I guessed 40",
-   "ts": 1796721201.759,
-   "rank": "plain"
-  },
   {
    "id": "2026120809133920A648F95AB12ADFADD1",
    "handle": "dennise.halverson",
@@ -322,6 +298,30 @@
    "name": "Vixxen_Sixx",
    "text": "Stabilizer muscles in the shoulder bands are perfect",
    "ts": 1796721856.52,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092432043E03CBA8CF74E04F36",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "You’re doing what you need to do 🥰💋💋",
+   "ts": 1796721872.94,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080924559164CD544C5A22DDD3E1",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Paintresss pretty hair ☺️☺️",
+   "ts": 1796721895.428,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092558E45D2FA5F1C73A2DE865",
+   "handle": "l8_n_later",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "text": "naughty",
+   "ts": 1796721959.159,
    "rank": "plain"
   }
  ]
