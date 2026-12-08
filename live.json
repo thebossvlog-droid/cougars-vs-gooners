@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:24:33.026312+00:00",
- "count": 250,
+ "generated_at": "2026-12-08T08:25:05.501353+00:00",
+ "count": 253,
  "comments": [
-  {
-   "id": "20261208081543FDECCFE438856CDDC249",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Boss bot make Julie sound sassy and classy",
-   "ts": 1796717743.614,
-   "rank": "team"
-  },
-  {
-   "id": "202612081615486586AAC1465CDDB4564A",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 of course! I am so happy to have a friend like you Julie! Thank u🥹🩵",
-   "ts": 1796717749.449,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808160619D3C979C143C62D25DE",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "I can't hear it on site",
-   "ts": 1796717766.749,
-   "rank": "team"
-  },
   {
    "id": "20261208081630D9D924FE12A443E089E7",
    "handle": "justmejulesxo",
@@ -322,6 +298,30 @@
    "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
    "text": "❤️❤️",
    "ts": 1796718256.116,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080824311A5A3C9828519BDD0EAF",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey Kimmy!!!",
+   "ts": 1796718271.704,
+   "rank": "team"
+  },
+  {
+   "id": "202612080824551A5A3C9828519BDD10B4",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "It keeps requesting myself lol",
+   "ts": 1796718296.015,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808245820C465CDE104DBDE051F",
+   "handle": "kimhughes555",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hi beautiful",
+   "ts": 1796718299.237,
    "rank": "plain"
   }
  ]
