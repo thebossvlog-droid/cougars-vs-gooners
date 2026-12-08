@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:47:13Z",
+ "generated_at": "2026-12-08T08:48:12Z",
  "clips": [
-  {
-   "id": "2026120816402911B0207EE4243FBD9276",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "It could refresh live though. And maybe go a little faster",
-   "rank": "plain",
-   "ts": 1796719229.737,
-   "url": "voice/2026120816402911B0207EE4243FBD9276.mp3"
-  },
   {
    "id": "202612080840389FE0D53FA21667DE74BF",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +262,15 @@
    "rank": "team",
    "ts": 1796719614.099,
    "url": "voice/202612080846535711EB8F77DF10DED4FF.mp3"
+  },
+  {
+   "id": "20261208084714217EBD03343A17630843",
+   "name": "Beckyboo",
+   "handle": "beckybsbnewton",
+   "text": "Hey gorgeous xx",
+   "rank": "plain",
+   "ts": 1796719634.69,
+   "url": "voice/20261208084714217EBD03343A17630843.mp3"
   }
  ]
 }
