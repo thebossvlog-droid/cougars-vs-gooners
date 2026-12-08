@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:21:58Z",
+ "generated_at": "2026-12-08T08:22:37Z",
  "clips": [
-  {
-   "id": "20261208081350DDE2164C1AF9542DA682",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "come faster",
-   "rank": "team",
-   "ts": 1796717630.407,
-   "url": "voice/20261208081350DDE2164C1AF9542DA682.mp3"
-  },
-  {
-   "id": "202612080814112BA43CA841A3622D41DD",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "I'm on computer",
-   "rank": "team",
-   "ts": 1796717651.623,
-   "url": "voice/202612080814112BA43CA841A3622D41DD.mp3"
-  },
   {
    "id": "20261208081426F2052F6D2DE0BB2D2FE0",
    "name": "totalmess7 🥚🐥",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796718080.937,
    "url": "voice/20261208082120210A9C7C7DCACFDCD673.mp3"
+  },
+  {
+   "id": "20261208082213F9E14F05FE04F1E0669B",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Hahaha that’s what my parents here use as their house song Green Acres 🎶🎵",
+   "rank": "team",
+   "ts": 1796718133.601,
+   "url": "voice/20261208082213F9E14F05FE04F1E0669B.mp3"
+  },
+  {
+   "id": "202612081622168E0B87A754B607B88B56",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "I love green acres",
+   "rank": "team",
+   "ts": 1796718136.992,
+   "url": "voice/202612081622168E0B87A754B607B88B56.mp3"
   }
  ]
 }
