@@ -1,79 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:34:44Z",
+ "generated_at": "2026-12-08T08:35:23Z",
  "clips": [
-  {
-   "id": "202612081629103532402793F662CDFFA3",
-   "name": "The Jennie Report",
-   "handle": "thejenniereport",
-   "text": "I can help",
-   "rank": "plain",
-   "ts": 1796718550.612,
-   "url": "voice/202612081629103532402793F662CDFFA3.mp3"
-  },
-  {
-   "id": "202612081629578CD97D02E8EF64C365FF",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "I know",
-   "rank": "plain",
-   "ts": 1796718598.153,
-   "url": "voice/202612081629578CD97D02E8EF64C365FF.mp3"
-  },
-  {
-   "id": "202612081630069AEC628606D253BF449A",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "What I want my live to be about",
-   "rank": "plain",
-   "ts": 1796718606.632,
-   "url": "voice/202612081630069AEC628606D253BF449A.mp3"
-  },
-  {
-   "id": "20261208083013654E96D1166518DC5FAE",
-   "name": "Lola Page",
-   "handle": "lolapage22",
-   "text": "I’m real just new here",
-   "rank": "plain",
-   "ts": 1796718613.587,
-   "url": "voice/20261208083013654E96D1166518DC5FAE.mp3"
-  },
-  {
-   "id": "2026120808301302C263AB768D5AE3105D",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "Flip that bean lol 😂",
-   "rank": "plain",
-   "ts": 1796718614.402,
-   "url": "voice/2026120808301302C263AB768D5AE3105D.mp3"
-  },
-  {
-   "id": "20261208083040C21F59FC12CE24DD6CDB",
-   "name": "Lola Page",
-   "handle": "lolapage22",
-   "text": "Georgia I’m 43",
-   "rank": "plain",
-   "ts": 1796718640.813,
-   "url": "voice/20261208083040C21F59FC12CE24DD6CDB.mp3"
-  },
-  {
-   "id": "20261208163056E93D57D285BCE70AA05A",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Those profilers and girls begging for it is CONCERNING!",
-   "rank": "plain",
-   "ts": 1796718657.371,
-   "url": "voice/20261208163056E93D57D285BCE70AA05A.mp3"
-  },
-  {
-   "id": "20261208083108116A81477188AADD26A3",
-   "name": "Autumn 🍂 boss b!tch",
-   "handle": "autumnrjordan",
-   "text": "I got it",
-   "rank": "plain",
-   "ts": 1796718668.726,
-   "url": "voice/20261208083108116A81477188AADD26A3.mp3"
-  },
   {
    "id": "2026120816311174EC0DE4B3AAE5EDA4BB",
    "name": "Lily 🇨🇦 🇲🇰",
@@ -271,6 +199,78 @@
    "rank": "plain",
    "ts": 1796718870.387,
    "url": "voice/202612080834297E27D209EC37707A0152.mp3"
+  },
+  {
+   "id": "20261208163431E2754B0655BC3403A517",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "Bos King",
+   "rank": "team",
+   "ts": 1796718872.065,
+   "url": "voice/20261208163431E2754B0655BC3403A517.mp3"
+  },
+  {
+   "id": "20261208163433016DDE9A6F898ABC4333",
+   "name": "The Jennie Report",
+   "handle": "thejenniereport",
+   "text": "the sign in is a bit hard. Anyone else have issue or just me",
+   "rank": "plain",
+   "ts": 1796718873.912,
+   "url": "voice/20261208163433016DDE9A6F898ABC4333.mp3"
+  },
+  {
+   "id": "202612081634411F80AC469B8960CAEF7E",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "U just Phuc iy it up",
+   "rank": "plain",
+   "ts": 1796718882.343,
+   "url": "voice/202612081634411F80AC469B8960CAEF7E.mp3"
+  },
+  {
+   "id": "2026120808344588DE0B32B7D3C9DBEA87",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "No going down lol",
+   "rank": "plain",
+   "ts": 1796718885.438,
+   "url": "voice/2026120808344588DE0B32B7D3C9DBEA87.mp3"
+  },
+  {
+   "id": "2026120816345716BB43304A9E5AAE21E8",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Loook",
+   "rank": "plain",
+   "ts": 1796718897.771,
+   "url": "voice/2026120816345716BB43304A9E5AAE21E8.mp3"
+  },
+  {
+   "id": "202612081635009BF01D8FAC29FE0E7B84",
+   "name": "The Jennie Report",
+   "handle": "thejenniereport",
+   "text": "Runs in a loop. But I finally got it. Sign in.",
+   "rank": "plain",
+   "ts": 1796718901.27,
+   "url": "voice/202612081635009BF01D8FAC29FE0E7B84.mp3"
+  },
+  {
+   "id": "202612081635027F0B77B0CA12CBA99807",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "He wants to fight me",
+   "rank": "plain",
+   "ts": 1796718902.624,
+   "url": "voice/202612081635027F0B77B0CA12CBA99807.mp3"
+  },
+  {
+   "id": "20261208083504F7F3E38BACB5E62D65F2",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "cougarcrusade.com",
+   "rank": "team",
+   "ts": 1796718905.373,
+   "url": "voice/20261208083504F7F3E38BACB5E62D65F2.mp3"
   }
  ]
 }
