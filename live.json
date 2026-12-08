@@ -1,7 +1,64 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:26:14.875140+00:00",
- "count": 0,
- "comments": []
+ "generated_at": "2026-12-08T07:26:47.918246+00:00",
+ "count": 7,
+ "comments": [
+  {
+   "id": "2026120815242711E54F1B97C8AAA6AAA6",
+   "handle": "bossvlogger",
+   "name": "Jacob Bos",
+   "text": "Yooo",
+   "ts": 1796714668.061,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120815245213E13228B0A094BA9849",
+   "handle": "bossvlogger",
+   "name": "Jacob Bos",
+   "text": "Yoo",
+   "ts": 1796714693.49,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120815253047AB94FE3519DCD3CE2E",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "hey 😊 no worries",
+   "ts": 1796714731.067,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081525574E03D1F9DF6E9C0E3541",
+   "handle": "lisag19830",
+   "name": "Barbie 🩷💋",
+   "text": "Hey there",
+   "ts": 1796714757.782,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120815262922EA5ECD0F071BB4656A",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "I think so but I'll go check",
+   "ts": 1796714789.481,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208152634C66E5369E296B8EFA941",
+   "handle": "lisag19830",
+   "name": "Barbie 🩷💋",
+   "text": "What time is it where you are?",
+   "ts": 1796714794.693,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081526440D5BF246F3EAA7A25767",
+   "handle": "daisyherman07",
+   "name": "daisy",
+   "text": "[heart]",
+   "ts": 1796714804.72,
+   "rank": "plain"
+  }
+ ]
 }
