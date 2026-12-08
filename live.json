@@ -1,65 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:53:47.321010+00:00",
- "count": 422,
+ "generated_at": "2026-12-08T08:54:56.169351+00:00",
+ "count": 429,
  "comments": [
-  {
-   "id": "20261208164148D95F8819F35036B56FDC",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Ok. I’ll be back….",
-   "ts": 1796719309.153,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081641490E51BEC2156F7DE91DE9",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "So.. you said you needed to chat about lives? Did I do sumthin wrong🙈",
-   "ts": 1796719310.047,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208164201D08214DA27DBD4B54427",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Dont fear the reaper",
-   "ts": 1796719321.695,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120816421562116B60A2A347C3DC76",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Ciao giys",
-   "ts": 1796719336.26,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208084253D0C9E649E2AE2EDF2F0A",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "Loll",
-   "ts": 1796719373.64,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081642537BEEC35C11747808EB1C",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "I’ll be more consistant. I have no choice. I need to",
-   "ts": 1796719374.25,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208164303D743F536C13B22C1FE7F",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey gal",
-   "ts": 1796719384.388,
-   "rank": "plain"
-  },
   {
    "id": "20261208084322C50AB024681CDFDE36C4",
    "handle": "justmejulesxo",
@@ -322,6 +266,62 @@
    "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
    "text": "Hey!!! 👋🏼",
    "ts": 1796720007.518,
+   "rank": "team"
+  },
+  {
+   "id": "20261208085349A4D2D882B32CE52DA22D",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "Your email told me you were live!",
+   "ts": 1796720029.864,
+   "rank": "team"
+  },
+  {
+   "id": "202612080853564B93E372F2B7572B0FFC",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "Hey Messy!!",
+   "ts": 1796720037.283,
+   "rank": "team"
+  },
+  {
+   "id": "2026120816540747680680A4457D0E68ED",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "new device is neat",
+   "ts": 1796720047.494,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080854129FD2797C4B25A3E022F0",
+   "handle": "hollyanne69",
+   "name": "🦋✨️🦋 HollyAnne 🦋✨️🦋",
+   "text": "hello",
+   "ts": 1796720052.38,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080854314EE4FB18F0FD59DD7CCC",
+   "handle": "hollyanne69",
+   "name": "🦋✨️🦋 HollyAnne 🦋✨️🦋",
+   "text": "how are you??",
+   "ts": 1796720071.767,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208085441944FC3ADC95FE934CE6F",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "😅😅😬",
+   "ts": 1796720081.493,
+   "rank": "team"
+  },
+  {
+   "id": "202612080854489C6C6E064585542E0BAB",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "cougarcrusade.com",
+   "ts": 1796720089.221,
    "rank": "team"
   }
  ]
