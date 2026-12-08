@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:31:37.791403+00:00",
- "count": 33,
+ "generated_at": "2026-12-08T07:33:17.159726+00:00",
+ "count": 42,
  "comments": [
-  {
-   "id": "2026120815242711E54F1B97C8AAA6AAA6",
-   "handle": "bossvlogger",
-   "name": "Jacob Bos",
-   "text": "Yooo",
-   "ts": 1796714668.061,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120815245213E13228B0A094BA9849",
-   "handle": "bossvlogger",
-   "name": "Jacob Bos",
-   "text": "Yoo",
-   "ts": 1796714693.49,
-   "rank": "plain"
-  },
   {
    "id": "2026120815253047AB94FE3519DCD3CE2E",
    "handle": "theresabkaline",
@@ -266,6 +250,78 @@
    "name": "Dayna 🖤",
    "text": "@totalmess7 🥚🐥 hey beautiful 💕",
    "ts": 1796715077.94,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073140C73379555158702C67B8",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Dayna 🖤 how are you doing?",
+   "ts": 1796715100.64,
+   "rank": "team"
+  },
+  {
+   "id": "20261208073143FB1458A59FDD7BDC76D0",
+   "handle": "chara_rose21",
+   "name": "Chara",
+   "text": "@totalmess7 Thank you 😊",
+   "ts": 1796715104.295,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073151DCEB49D9FC33C02CAAC0",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "I’m just here falling asleep 🤪",
+   "ts": 1796715111.919,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208153202679B102C697B9E05200B",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "I don't have much of anything for a battle right now",
+   "ts": 1796715123.05,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073207521ED3AEF764AB2D2726",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "the world is a vampire 🎵🎵🎵",
+   "ts": 1796715128.084,
+   "rank": "team"
+  },
+  {
+   "id": "20261208073220A94580489087D97E9554",
+   "handle": "daynalou90",
+   "name": "Dayna 🖤",
+   "text": "@totalmess7 🥚🐥 all good over here, it’s the morning manic rush 🫩😂",
+   "ts": 1796715140.74,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073225AE1B97CE9677782C3764",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "I don’t know anything about the battles lol.",
+   "ts": 1796715145.66,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073230EB7C0E458464F82CA81C",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "big first gift 🎁",
+   "ts": 1796715150.531,
+   "rank": "team"
+  },
+  {
+   "id": "20261208153259D4425A2303186D046ED2",
+   "handle": "hadrum4",
+   "name": "Hadrum",
+   "text": "hi",
+   "ts": 1796715179.34,
    "rank": "plain"
   }
  ]
