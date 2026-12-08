@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:28:55.301637+00:00",
- "count": 549,
+ "generated_at": "2026-12-08T09:31:16.599952+00:00",
+ "count": 551,
  "comments": [
-  {
-   "id": "202612080914562E8A0187FB5B212E04D4",
-   "handle": "l8_n_later",
-   "name": "🐝L8_n_later🐝🌟🐣",
-   "text": "I got the email, bos. xoxo ❤️",
-   "ts": 1796721296.977,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208091501F7F9C585B109DE2EEE89",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "Nitey nite Messy 💋💋💋",
-   "ts": 1796721302.687,
-   "rank": "team"
-  },
   {
    "id": "20261208091503E22731BFFC852CC9D333",
    "handle": "dennise.halverson",
@@ -322,6 +306,22 @@
    "name": "Vixxen_Sixx",
    "text": "I’m 18 😇😇",
    "ts": 1796722117.496,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208172915B11D8D011986E5C2D2B7",
+   "handle": "munyenya7",
+   "name": "KETRAH ♥️",
+   "text": "Hi",
+   "ts": 1796722155.859,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208173109A8B33EF915982A08EDCD",
+   "handle": "jenniferaveryreid",
+   "name": "JennyBabyGirl 🥚🐥",
+   "text": "I've been good.",
+   "ts": 1796722270.639,
    "rank": "plain"
   }
  ]
