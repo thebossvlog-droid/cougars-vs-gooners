@@ -1,81 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:31:40.140372+00:00",
- "count": 287,
+ "generated_at": "2026-12-08T08:32:51.208576+00:00",
+ "count": 296,
  "comments": [
-  {
-   "id": "20261208082401D7B1403262C3DACB6307",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "New pic",
-   "ts": 1796718242.011,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080824134BE13B89FFD2D3DEF80D",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Yes I saw 👀",
-   "ts": 1796718253.426,
-   "rank": "team"
-  },
-  {
-   "id": "20261208082415D7B1403262C3DACB644E",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "❤️❤️",
-   "ts": 1796718256.116,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080824311A5A3C9828519BDD0EAF",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey Kimmy!!!",
-   "ts": 1796718271.704,
-   "rank": "team"
-  },
-  {
-   "id": "202612080824551A5A3C9828519BDD10B4",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "It keeps requesting myself lol",
-   "ts": 1796718296.015,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808245820C465CDE104DBDE051F",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hi beautiful",
-   "ts": 1796718299.237,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808253755205BBF5C8836E249E2",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 awe 🤭😬hi baby",
-   "ts": 1796718338.245,
-   "rank": "team"
-  },
-  {
-   "id": "202612081625474B0F75B873F88B054BC1",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "Cheers Jacobo😮‍💨🥦🩵",
-   "ts": 1796718348.062,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080826052FB3AAD225B2CACC6C37",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Roll on trolls 🧌",
-   "ts": 1796718365.564,
-   "rank": "team"
-  },
   {
    "id": "202612081626077DBA2E527F9EC4139F42",
    "handle": "theresabkaline",
@@ -322,6 +250,78 @@
    "name": "Lily 🇨🇦 🇲🇰",
    "text": "Who wants to figt them.",
    "ts": 1796718696.32,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081631537D3C91F52364C5A7D4A8",
+   "handle": "lil2525",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "text": "Jacob. Youre alright",
+   "ts": 1796718713.771,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808315881E43849F22E1BE0B33B",
+   "handle": "autumnrjordan",
+   "name": "Autumn 🍂 boss b!tch",
+   "text": "I checked out the website too, it looks good ❤️",
+   "ts": 1796718718.978,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080832004E0B4DB37E3D1FDFC9C5",
+   "handle": "kimhughes555",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "text": "You know it",
+   "ts": 1796718721.169,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208163215D05B1225649637A18632",
+   "handle": "lil2525",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "text": "Isnt that ridiculous?????",
+   "ts": 1796718736.564,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208083221B1218E9459E37ADEEF1D",
+   "handle": "kimhughes555",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "text": "I’ll always love you guys",
+   "ts": 1796718741.805,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208163222DE870DA7D4B6FD0BB262",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey beautiful!!",
+   "ts": 1796718742.918,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080832448731E9561B17D0E032CA",
+   "handle": "kimhughes555",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 Hi beautiful",
+   "ts": 1796718764.495,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081632443AA8FE64C8392010C6FB",
+   "handle": "lil2525",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "text": "Jacob. Don’t mind me",
+   "ts": 1796718765.318,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081632487E94EC1499AE92E8480F",
+   "handle": "lil2525",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "text": "Lol",
+   "ts": 1796718768.964,
    "rank": "plain"
   }
  ]
