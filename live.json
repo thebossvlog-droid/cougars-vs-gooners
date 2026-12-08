@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:48:34.191873+00:00",
- "count": 409,
+ "generated_at": "2026-12-08T08:50:53.779268+00:00",
+ "count": 415,
  "comments": [
-  {
-   "id": "2026120816400867C3385C541F4810448F",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "hi messy",
-   "ts": 1796719208.805,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120816400938F10D4B31FF2911007B",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Battle",
-   "ts": 1796719209.827,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208084017700F2E5D8CE84BE06117",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Lily 🇨🇦 🇲🇰 yes",
-   "ts": 1796719218.27,
-   "rank": "team"
-  },
-  {
-   "id": "202612081640264AB50F575CA2C9B1094D",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "I don’t want to fight ness",
-   "ts": 1796719226.78,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120816402911B0207EE4243FBD9276",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "It could refresh live though. And maybe go a little faster",
-   "ts": 1796719229.737,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080840389FE0D53FA21667DE74BF",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Ms BossQueen young ❤️❤️❤️❤️❤️❤️",
-   "ts": 1796719238.936,
-   "rank": "team"
-  },
   {
    "id": "20261208164053DAD80203F31C0DC5AD16",
    "handle": "lil2525",
@@ -322,6 +274,54 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "I’ll be your avocado 🥑",
    "ts": 1796719713.168,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808484713A4B87117831DDE931A",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Omnomnom",
+   "ts": 1796719727.939,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208164855C2F937CCBCFE150B74EB",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "lol",
+   "ts": 1796719736.263,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208084905AE1347AA8D5774DF8655",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "You can eat my avocado 🥑 Jacob.",
+   "ts": 1796719745.834,
+   "rank": "team"
+  },
+  {
+   "id": "20261208085019CF9D7271B4D4ACDD19CC",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "My avocados have been awful toooo",
+   "ts": 1796719820.307,
+   "rank": "team"
+  },
+  {
+   "id": "20261208085033DCB3F0B1DF378CDDC459",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Yeess Ive made that before!!",
+   "ts": 1796719833.642,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808504213B62DDE3A8AAADC1A22",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Soooo good",
+   "ts": 1796719842.597,
    "rank": "team"
   }
  ]
