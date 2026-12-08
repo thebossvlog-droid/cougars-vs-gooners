@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:09:51.779710+00:00",
- "count": 180,
+ "generated_at": "2026-12-08T08:10:56.505072+00:00",
+ "count": 185,
  "comments": [
-  {
-   "id": "202612080805099063E2F53BA6FCDEC6A2",
-   "handle": "penniethompson797",
-   "name": "Penske 🐬",
-   "text": "hello from Florida",
-   "ts": 1796717109.383,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120816052787315FCF1B490BAE1586",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "I am gonna keep going. I need some form of income",
-   "ts": 1796717127.465,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208080540390C4AA53E6929DD8C26",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Mariposa hi sweetie how are you?",
-   "ts": 1796717140.557,
-   "rank": "team"
-  },
-  {
-   "id": "2026120816054190827E67042F4ABA2D89",
-   "handle": "bingdelcastillo",
-   "name": "Bing Del Castillo",
-   "text": "Watching from Saudi Arabia 🇸🇦",
-   "ts": 1796717142.121,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208160544B84727952C35D6B38813",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "I’ve been needing to talk to you and messy but haven’t aligned time",
-   "ts": 1796717145.492,
-   "rank": "plain"
-  },
   {
    "id": "2026120808055131CD5E6CB23168DE6F26",
    "handle": "penniethompson797",
@@ -322,6 +282,46 @@
    "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
    "text": "@totalmess7 🥚🐥 okay sounds good!",
    "ts": 1796717384.651,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808095276FD73286FFBF82F10F6",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@a3a my favorite when I was talking to you trying to navigate",
+   "ts": 1796717393.257,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081004A4A99659FAA11C32CFA9",
+   "handle": "x___a3a___x",
+   "name": "a3a",
+   "text": "I’ve been on a social media break",
+   "ts": 1796717404.449,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808101553C6D8B66745E52CA150",
+   "handle": "x___a3a___x",
+   "name": "a3a",
+   "text": "Oh",
+   "ts": 1796717415.804,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208081023A9EE52DB998D083008EB",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@a3a ⚰️",
+   "ts": 1796717424.44,
+   "rank": "team"
+  },
+  {
+   "id": "202612080810360487F9FAEA012D2E941D",
+   "handle": "effinkr",
+   "name": "Kr",
+   "text": "my eyes are heavy but I'm here",
+   "ts": 1796717437.565,
    "rank": "plain"
   }
  ]
