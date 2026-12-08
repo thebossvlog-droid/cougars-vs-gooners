@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:49:59Z",
+ "generated_at": "2026-12-08T08:51:08Z",
  "clips": [
-  {
-   "id": "2026120808414290E81C0D2EABB8DFDB9F",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "My love of Georgie",
-   "rank": "team",
-   "ts": 1796719302.48,
-   "url": "voice/2026120808414290E81C0D2EABB8DFDB9F.mp3"
-  },
-  {
-   "id": "20261208164148D95F8819F35036B56FDC",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Ok. I’ll be back….",
-   "rank": "plain",
-   "ts": 1796719309.153,
-   "url": "voice/20261208164148D95F8819F35036B56FDC.mp3"
-  },
-  {
-   "id": "202612081641490E51BEC2156F7DE91DE9",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "So.. you said you needed to chat about lives? Did I do sumthin wrong🙈",
-   "rank": "plain",
-   "ts": 1796719310.047,
-   "url": "voice/202612081641490E51BEC2156F7DE91DE9.mp3"
-  },
   {
    "id": "20261208164201D08214DA27DBD4B54427",
    "name": "Lily 🇨🇦 🇲🇰",
@@ -271,6 +244,33 @@
    "rank": "team",
    "ts": 1796719745.834,
    "url": "voice/20261208084905AE1347AA8D5774DF8655.mp3"
+  },
+  {
+   "id": "20261208085019CF9D7271B4D4ACDD19CC",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "My avocados have been awful toooo",
+   "rank": "team",
+   "ts": 1796719820.307,
+   "url": "voice/20261208085019CF9D7271B4D4ACDD19CC.mp3"
+  },
+  {
+   "id": "20261208085033DCB3F0B1DF378CDDC459",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yeess Ive made that before!!",
+   "rank": "team",
+   "ts": 1796719833.642,
+   "url": "voice/20261208085033DCB3F0B1DF378CDDC459.mp3"
+  },
+  {
+   "id": "2026120808504213B62DDE3A8AAADC1A22",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Soooo good",
+   "rank": "team",
+   "ts": 1796719842.597,
+   "url": "voice/2026120808504213B62DDE3A8AAADC1A22.mp3"
   }
  ]
 }
