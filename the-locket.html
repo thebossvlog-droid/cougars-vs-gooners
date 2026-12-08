@@ -765,8 +765,10 @@
     else if(item.rank === "gooner"){ u.pitch = 0.55; u.rate = 0.92; }
     else { u.pitch = 1.0; u.rate = 1.0; }
     speakingNow = true;
-    u.onend = function(){ speakingNow = false; speakNext(); };
-    u.onerror = function(){ speakingNow = false; speakNext(); };
+    clearTimeout(speakNext._t);
+    speakNext._t = setTimeout(function(){ speakingNow = false; speakNext(); }, 25000);
+    u.onend = function(){ clearTimeout(speakNext._t); speakingNow = false; speakNext(); };
+    u.onerror = function(){ clearTimeout(speakNext._t); speakingNow = false; speakNext(); };
     try { speechSynthesis.speak(u); }
     catch(e){ speakingNow = false; speakNext(); }
   }
@@ -822,6 +824,8 @@
       if("speechSynthesis" in window) speechSynthesis.cancel();
       speakingNow = false; speechQ = [];
       primed = false;
+      if(window._locketResume) clearInterval(window._locketResume);
+      window._locketResume = setInterval(function(){ if("speechSynthesis" in window && speechSynthesis.paused) speechSynthesis.resume(); }, 4000);
       poll();
       pollTimer = setInterval(function(){ if(!document.hidden) poll(); }, POLL_MS);
     } else {
