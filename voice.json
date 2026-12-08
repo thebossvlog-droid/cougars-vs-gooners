@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:31:32Z",
+ "generated_at": "2026-12-08T08:32:02Z",
  "clips": [
-  {
-   "id": "202612080826052FB3AAD225B2CACC6C37",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Roll on trolls 🧌",
-   "rank": "team",
-   "ts": 1796718365.564,
-   "url": "voice/202612080826052FB3AAD225B2CACC6C37.mp3"
-  },
-  {
-   "id": "202612081626077DBA2E527F9EC4139F42",
-   "name": "Theresa",
-   "handle": "theresabkaline",
-   "text": "lol it was funny",
-   "rank": "plain",
-   "ts": 1796718367.967,
-   "url": "voice/202612081626077DBA2E527F9EC4139F42.mp3"
-  },
   {
    "id": "20261208162618368B8B0B3758F7103F75",
    "name": "Theresa",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796718671.477,
    "url": "voice/2026120816311174EC0DE4B3AAE5EDA4BB.mp3"
+  },
+  {
+   "id": "2026120816313546C13C192D9ECBBBF5F7",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Who wants to figt them.",
+   "rank": "plain",
+   "ts": 1796718696.32,
+   "url": "voice/2026120816313546C13C192D9ECBBBF5F7.mp3"
+  },
+  {
+   "id": "202612081631537D3C91F52364C5A7D4A8",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Jacob. Youre alright",
+   "rank": "plain",
+   "ts": 1796718713.771,
+   "url": "voice/202612081631537D3C91F52364C5A7D4A8.mp3"
   }
  ]
 }
