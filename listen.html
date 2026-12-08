@@ -41,6 +41,7 @@ function showLine(name, text){
 function playNext(){
   if (playing || !q.length) return;
   var clip = q.shift();
+  clip.tries = (clip.tries || 0) + 1;
   playing = true;
   nowEl.innerHTML = "";
   var b = document.createElement("b"); b.textContent = clip.name + " says: ";
@@ -49,7 +50,11 @@ function playNext(){
   try {
     if (!player) player = new Audio();
     player.onended = function(){ playing = false; playNext(); };
-    player.onerror = function(){ playing = false; playNext(); };
+    player.onerror = function(){
+      playing = false;
+      if (clip.tries < 6){ q.unshift(clip); setTimeout(playNext, 5000); }
+      else playNext();
+    };
     player.src = clip.url + "?t=" + Date.now();
     var pr = player.play();
     if (pr && pr.catch) pr.catch(function(){ playing = false; setTimeout(playNext, 1500); });
@@ -63,7 +68,7 @@ function poll(){
       var fresh = [];
       v.clips.forEach(function(c){ if (c && c.id && !seen[c.id]){ seen[c.id] = 1; fresh.push(c); } });
       if (!primed){ primed = true; return; }
-      fresh.forEach(function(c){ if (q.length < 4) q.push(c); });
+      fresh.forEach(function(c){ if (q.length < 10) q.push(c); });
       playNext();
     })
     .catch(function(){});
