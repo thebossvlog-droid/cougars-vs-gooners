@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:22:56Z",
+ "generated_at": "2026-12-08T09:23:51Z",
  "clips": [
-  {
-   "id": "202612080913443882979186F5152F3537",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "handle": "serenitynow__",
-   "text": "I love the beard",
-   "rank": "team",
-   "ts": 1796721225.391,
-   "url": "voice/202612080913443882979186F5152F3537.mp3"
-  },
-  {
-   "id": "20261208091426760A073643F5C1E17388",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "Come hibernate with me 🥰🥰",
-   "rank": "plain",
-   "ts": 1796721266.469,
-   "url": "voice/20261208091426760A073643F5C1E17388.mp3"
-  },
   {
    "id": "202612080914402BD8AECCDF61182DECD2",
    "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796721754.057,
    "url": "voice/2026120809223343D1687E04CEE02FB9AC.mp3"
+  },
+  {
+   "id": "20261208092308601A9CB497A63F34A3D7",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "handle": "l8_n_later",
+   "text": "Follow the bos' junk! 😂🤩",
+   "rank": "plain",
+   "ts": 1796721788.971,
+   "url": "voice/20261208092308601A9CB497A63F34A3D7.mp3"
+  },
+  {
+   "id": "20261208092334E4BBB762653A8FDDEEAB",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Flex for us yaaasss",
+   "rank": "plain",
+   "ts": 1796721814.509,
+   "url": "voice/20261208092334E4BBB762653A8FDDEEAB.mp3"
   }
  ]
 }
