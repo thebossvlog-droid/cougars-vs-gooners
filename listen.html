@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hear the Room — Bossvloggerson LIVE</title>
+<style>
+  body { background:#0d0a06; color:#f3e5c3; font-family: Georgia, serif; margin:0; padding:24px 18px; text-align:center; }
+  h1 { color:#d4af37; font-size:26px; margin:8px 0 4px; }
+  p.sub { color:#cbbd93; margin:0 0 22px; font-size:15px; }
+  button { background:#d4af37; color:#1a1408; border:0; border-radius:999px; padding:20px 34px; font-size:21px; font-weight:bold; width:100%; max-width:420px; }
+  button.on { background:#3f7a3f; color:#fff; }
+  #now { margin:26px auto 8px; max-width:460px; font-size:19px; min-height:56px; }
+  #now b { color:#d4af37; }
+  #log { margin:18px auto; max-width:460px; text-align:left; font-size:15px; color:#e8dcc0; }
+  #log div { padding:7px 0; border-bottom:1px solid #2a2113; }
+  #log b { color:#d4af37; }
+  .note { color:#8d8168; font-size:13px; margin-top:20px; }
+</style>
+</head>
+<body>
+<h1>Hear the Room</h1>
+<p class="sub">The Locket reads the live room out loud, in real voices.</p>
+<button id="btn" type="button">Tap to hear the room</button>
+<div id="now">She is quiet until you tap. Then every new comment is spoken as it comes in.</div>
+<div id="log"></div>
+<p class="note">Keep this page open in front. New comments only, nothing old replays.</p>
+<script>
+var btn = document.getElementById("btn");
+var nowEl = document.getElementById("now");
+var logEl = document.getElementById("log");
+var on = false, primed = false, seen = {}, q = [], playing = false, player = null, timer = null;
+
+function showLine(name, text){
+  var d = document.createElement("div");
+  var b = document.createElement("b"); b.textContent = name + "  ";
+  d.appendChild(b); d.appendChild(document.createTextNode(text));
+  logEl.insertBefore(d, logEl.firstChild);
+  while (logEl.children.length > 8) logEl.removeChild(logEl.lastChild);
+}
+function playNext(){
+  if (playing || !q.length) return;
+  var clip = q.shift();
+  playing = true;
+  nowEl.innerHTML = "";
+  var b = document.createElement("b"); b.textContent = clip.name + " says: ";
+  nowEl.appendChild(b); nowEl.appendChild(document.createTextNode(clip.text));
+  showLine(clip.name, clip.text);
+  try {
+    if (!player) player = new Audio();
+    player.onended = function(){ playing = false; playNext(); };
+    player.onerror = function(){ playing = false; playNext(); };
+    player.src = clip.url + "?t=" + Date.now();
+    var pr = player.play();
+    if (pr && pr.catch) pr.catch(function(){ playing = false; setTimeout(playNext, 1500); });
+  } catch(e){ playing = false; }
+}
+function poll(){
+  fetch("voice.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function(r){ if(!r.ok) throw new Error("v"); return r.json(); })
+    .then(function(v){
+      if (!v || !v.clips) return;
+      var fresh = [];
+      v.clips.forEach(function(c){ if (c && c.id && !seen[c.id]){ seen[c.id] = 1; fresh.push(c); } });
+      if (!primed){ primed = true; return; }
+      fresh.forEach(function(c){ if (q.length < 4) q.push(c); });
+      playNext();
+    })
+    .catch(function(){});
+}
+btn.addEventListener("click", function(){
+  on = !on;
+  if (on){
+    btn.textContent = "Listening — tap to stop";
+    btn.classList.add("on");
+    try {
+      if (!player) player = new Audio();
+      player.src = "voice/unlock.mp3";
+      var pr = player.play();
+      if (pr && pr.catch) pr.catch(function(){});
+    } catch(e){}
+    primed = false; seen = {}; q = []; playing = false;
+    poll();
+    timer = setInterval(function(){ if (!document.hidden) poll(); }, 4000);
+    nowEl.textContent = "Listening. The next comment that lands, you will hear her say it.";
+  } else {
+    btn.textContent = "Tap to hear the room";
+    btn.classList.remove("on");
+    if (timer){ clearInterval(timer); timer = null; }
+    if (player){ try { player.pause(); } catch(e){} }
+    q = []; playing = false;
+    nowEl.textContent = "She is quiet until you tap. Then every new comment is spoken as it comes in.";
+  }
+});
+</script>
+</body>
+</html>
