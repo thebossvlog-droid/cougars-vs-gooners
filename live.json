@@ -1,89 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:03:25.069235+00:00",
- "count": 454,
+ "generated_at": "2026-12-08T09:04:35.861186+00:00",
+ "count": 464,
  "comments": [
-  {
-   "id": "2026120808504213B62DDE3A8AAADC1A22",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Soooo good",
-   "ts": 1796719842.597,
-   "rank": "team"
-  },
-  {
-   "id": "20261208085056E06A46896B14E8DDCA42",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "😂 🤣🤣🤣🤣🤣🤣",
-   "ts": 1796719856.615,
-   "rank": "team"
-  },
-  {
-   "id": "20261208165111C80E4BE2128572A7D2B2",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "love it",
-   "ts": 1796719872.221,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808512302E6A33C06353CE13383",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Yeppppp",
-   "ts": 1796719883.604,
-   "rank": "team"
-  },
-  {
-   "id": "2026120816514424C3E70FECE202B9B4FA",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "yuppers",
-   "ts": 1796719905.189,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120816515142D03CFD56DC23C1064E",
-   "handle": "aro_uv_po",
-   "name": "ArarsoT",
-   "text": "yummy yummy",
-   "ts": 1796719911.72,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080852025FA8CC4673B35ADF414A",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "🤣🤣🤣🤣🤣",
-   "ts": 1796719923.356,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808532624DCEE0E2239772DAAFD",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "Hey!!! 👋🏼",
-   "ts": 1796720007.518,
-   "rank": "team"
-  },
-  {
-   "id": "20261208085349A4D2D882B32CE52DA22D",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "Your email told me you were live!",
-   "ts": 1796720029.864,
-   "rank": "team"
-  },
-  {
-   "id": "202612080853564B93E372F2B7572B0FFC",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "Hey Messy!!",
-   "ts": 1796720037.283,
-   "rank": "team"
-  },
   {
    "id": "2026120816540747680680A4457D0E68ED",
    "handle": "michele.young0",
@@ -323,6 +243,86 @@
    "text": "cougarcrusade.com",
    "ts": 1796720599.402,
    "rank": "team"
+  },
+  {
+   "id": "2026120809032498F89496434CA8DFE568",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "hello",
+   "ts": 1796720604.33,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090331F8A3B9F56B5952E2B807",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "newbie",
+   "ts": 1796720611.516,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208170341CBA061A2CA5DABC508C6",
+   "handle": "annamarie.8873gmail.com",
+   "name": "annamarie.8873gmail.com",
+   "text": "Whats up here",
+   "ts": 1796720622.02,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080903414CCA8C5558E4CCE01085",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "how r you",
+   "ts": 1796720622.022,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081703574490F77308C1BCB34655",
+   "handle": "annamarie.8873gmail.com",
+   "name": "annamarie.8873gmail.com",
+   "text": "Theres an echo",
+   "ts": 1796720638.327,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120809035983AD9FF403118ADD61A4",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "no im not a robot",
+   "ts": 1796720639.344,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090410C54A943D20AD72DFDB1E",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "im from Colorado",
+   "ts": 1796720650.859,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120817041702FDDB2EE3DEC2BBB1D1",
+   "handle": "annamarie.8873gmail.com",
+   "name": "annamarie.8873gmail.com",
+   "text": "😄😄😄😄",
+   "ts": 1796720657.776,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080904298E755E0B28EB18DE2C22",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "go broncos",
+   "ts": 1796720670.314,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120817043069114949A37747D39A5B",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "Jacob BOSS our tiktok BOSS BOMB 💣",
+   "ts": 1796720670.88,
+   "rank": "plain"
   }
  ]
 }
