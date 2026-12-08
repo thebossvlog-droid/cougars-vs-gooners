@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:42:24.378416+00:00",
- "count": 386,
+ "generated_at": "2026-12-08T08:43:35.206381+00:00",
+ "count": 390,
  "comments": [
-  {
-   "id": "202612081638097D909AB95BB53D1107A2",
-   "handle": "thejenniereport",
-   "name": "The Jennie Report",
-   "text": "Do you have like literally trying to help you right now? I think I’m just gonna have a good one.",
-   "ts": 1796719090.387,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808381451FF5E369A3286DD38B9",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "💋💋",
-   "ts": 1796719095.256,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208163830AC3E420A47BB6D110D68",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hey. So if Jacob and had a match of whatever, who would win?",
-   "ts": 1796719111.572,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208083831C0CBE9CA7BF244DD2ECC",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Lily 🇨🇦 🇲🇰 I’m happy you see me!! 💋💋",
-   "ts": 1796719111.788,
-   "rank": "team"
-  },
   {
    "id": "20261208083831A53B0419679F17DC9E48",
    "handle": "kimhughes555",
@@ -323,6 +291,38 @@
    "text": "Ciao giys",
    "ts": 1796719336.26,
    "rank": "plain"
+  },
+  {
+   "id": "20261208084253D0C9E649E2AE2EDF2F0A",
+   "handle": "kimhughes555",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "text": "Loll",
+   "ts": 1796719373.64,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081642537BEEC35C11747808EB1C",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "I’ll be more consistant. I have no choice. I need to",
+   "ts": 1796719374.25,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208164303D743F536C13B22C1FE7F",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey gal",
+   "ts": 1796719384.388,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208084322C50AB024681CDFDE36C4",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Insanity",
+   "ts": 1796719402.64,
+   "rank": "team"
   }
  ]
 }
