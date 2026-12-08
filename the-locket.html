@@ -790,12 +790,26 @@
     var clip = audioQ.shift();
     audioPlaying = true;
     try {
-      audioEl = new Audio(clip.url + "?t=" + Date.now());
+      if(!audioEl) audioEl = new Audio();
       audioEl.onended = function(){ audioPlaying = false; playNextAudio(); };
       audioEl.onerror = function(){ audioPlaying = false; playNextAudio(); };
+      audioEl.src = clip.url + "?t=" + Date.now();
       var pr = audioEl.play();
       if(pr && pr.catch) pr.catch(function(){ audioPlaying = false; setTimeout(playNextAudio, 1500); });
     } catch(e){ audioPlaying = false; }
+  }
+  function unlockAudio(){
+    /* The tap itself wakes the sound: one unlocked player, reused all night,
+       so the phone cannot refuse the clips that arrive later. */
+    try {
+      if(!audioEl) audioEl = new Audio();
+      audioEl.src = "voice/unlock.mp3";
+      var pr = audioEl.play();
+      if(pr && pr.catch) pr.catch(function(){});
+    } catch(e){}
+    if("speechSynthesis" in window){
+      try { speechSynthesis.speak(new SpeechSynthesisUtterance(" ")); } catch(e){}
+    }
   }
   function pollVoice(){
     fetch("voice.json?t=" + Date.now(), { cache: "no-store" })
@@ -853,6 +867,7 @@
     liveBtn.setAttribute("aria-pressed", String(liveOn));
     liveBtn.classList.toggle("on", liveOn);
     if(liveOn){
+      unlockAudio();
       liveBtn.textContent = "Listening LIVE \u2014 tap to stop";
       if("speechSynthesis" in window) speechSynthesis.cancel();
       speakingNow = false; speechQ = [];
