@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:22:27.190603+00:00",
- "count": 241,
+ "generated_at": "2026-12-08T08:23:02.475706+00:00",
+ "count": 244,
  "comments": [
-  {
-   "id": "2026120808132519D3C979C143C62D18FD",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "on the site",
-   "ts": 1796717605.637,
-   "rank": "team"
-  },
-  {
-   "id": "20261208081329B79C85AFDEBAF32D2190",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "its a little behind",
-   "ts": 1796717610.544,
-   "rank": "team"
-  },
-  {
-   "id": "20261208161339C354B436FC3009BCAFEE",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 yes! Stay strong and press forward! It’s gotta be soon that u see him",
-   "ts": 1796717620.343,
-   "rank": "plain"
-  },
   {
    "id": "20261208081350DDE2164C1AF9542DA682",
    "handle": "totalmess7",
@@ -322,6 +298,30 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "I love green acres",
    "ts": 1796718136.992,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808225145D90AC8CF4941DDF6BD",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "My maiden name is Green.. so yes Green Acres",
+   "ts": 1796718171.775,
+   "rank": "team"
+  },
+  {
+   "id": "202612080822568F7FFB90468B0DDD1A2B",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 yesssss",
+   "ts": 1796718177.126,
+   "rank": "team"
+  },
+  {
+   "id": "202612081622591A9488C53ECB1DC43A54",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "The emails are getting better babes",
+   "ts": 1796718179.647,
    "rank": "team"
   }
  ]
