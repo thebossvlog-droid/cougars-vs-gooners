@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:06:51Z",
+ "generated_at": "2026-12-08T08:07:53Z",
  "clips": [
-  {
-   "id": "2026120807445133AE1C1CB3A2152CF590",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Mama D hinagain",
-   "rank": "team",
-   "ts": 1796715891.763,
-   "url": "voice/2026120807445133AE1C1CB3A2152CF590.mp3"
-  },
-  {
-   "id": "20261208074456704EEE01807EA92BF992",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Mariposa 🧡💛💜",
-   "rank": "team",
-   "ts": 1796715897.258,
-   "url": "voice/20261208074456704EEE01807EA92BF992.mp3"
-  },
-  {
-   "id": "202612081545022B89C0D207A9B5BEF599",
-   "name": "Febby Jito",
-   "handle": "febbyjito",
-   "text": "Hi",
-   "rank": "plain",
-   "ts": 1796715903.011,
-   "url": "voice/202612081545022B89C0D207A9B5BEF599.mp3"
-  },
-  {
-   "id": "20261208074616809B35A7889BE7DCC94E",
-   "name": "Lauren",
-   "handle": "lokelley",
-   "text": "Haha",
-   "rank": "plain",
-   "ts": 1796715976.566,
-   "url": "voice/20261208074616809B35A7889BE7DCC94E.mp3"
-  },
-  {
-   "id": "2026120807462248040054A65B302D6263",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Mariposa you have joined the club!",
-   "rank": "team",
-   "ts": 1796715983.26,
-   "url": "voice/2026120807462248040054A65B302D6263.mp3"
-  },
-  {
-   "id": "202612080746413D6F25FEB05FAD2D11E0",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "@totalmess7 🥚🐥 woohoo!",
-   "rank": "plain",
-   "ts": 1796716002.069,
-   "url": "voice/202612080746413D6F25FEB05FAD2D11E0.mp3"
-  },
   {
    "id": "202612080747512B418DC19B91AC2D82CC",
    "name": "Mariposa",
@@ -271,6 +217,60 @@
    "rank": "plain",
    "ts": 1796717179.656,
    "url": "voice/20261208080619CF0583378F20C22DC297.mp3"
+  },
+  {
+   "id": "2026120816065659E7A70D3BB979C57607",
+   "name": "Bing Del Castillo",
+   "handle": "bingdelcastillo",
+   "text": "Watching from Saudi Arabia 🇸🇦",
+   "rank": "plain",
+   "ts": 1796717216.96,
+   "url": "voice/2026120816065659E7A70D3BB979C57607.mp3"
+  },
+  {
+   "id": "202612080806579775835C8F8D652E384B",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "was typing here",
+   "rank": "team",
+   "ts": 1796717218.093,
+   "url": "voice/202612080806579775835C8F8D652E384B.mp3"
+  },
+  {
+   "id": "202612081607024B4E1FE114834EEDB4D8",
+   "name": "Demitrus",
+   "handle": "exdemi",
+   "text": "Keep looking at me like that I love it",
+   "rank": "plain",
+   "ts": 1796717223.28,
+   "url": "voice/202612081607024B4E1FE114834EEDB4D8.mp3"
+  },
+  {
+   "id": "20261208080724B094E1DE921AFC29DC7B",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "ANDREA!!",
+   "rank": "team",
+   "ts": 1796717244.633,
+   "url": "voice/20261208080724B094E1DE921AFC29DC7B.mp3"
+  },
+  {
+   "id": "202612081607254DDBFBD53759DC0C6CD3",
+   "name": "Demitrus",
+   "handle": "exdemi",
+   "text": "Spam?",
+   "rank": "plain",
+   "ts": 1796717245.424,
+   "url": "voice/202612081607254DDBFBD53759DC0C6CD3.mp3"
+  },
+  {
+   "id": "20261208080734710112F993DF3A2D4C43",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 just a lot of crying but peeped up as soon as I got in here.",
+   "rank": "plain",
+   "ts": 1796717254.994,
+   "url": "voice/20261208080734710112F993DF3A2D4C43.mp3"
   }
  ]
 }
