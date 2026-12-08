@@ -1,65 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:07:40.428553+00:00",
- "count": 473,
+ "generated_at": "2026-12-08T09:08:51.193545+00:00",
+ "count": 480,
  "comments": [
-  {
-   "id": "20261208085552AC52FC9DA73C642F6094",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "LOL!",
-   "ts": 1796720152.851,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808560658FDB61C587A00298A1E",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "cougarcrusade.com",
-   "ts": 1796720166.533,
-   "rank": "team"
-  },
-  {
-   "id": "2026120816562388750C58DF71C5BBAC2E",
-   "handle": "lisajanders",
-   "name": "Lisa Anders",
-   "text": "I sure have",
-   "ts": 1796720184.367,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208085731126FC8CE356A60DDCBEB",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "Broccoli down broccoli down 😫😫",
-   "ts": 1796720251.951,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808574882B28175FE5EBADF6206",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "His",
-   "ts": 1796720268.441,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080858011E4DF23AF1F063E05093",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "My broccoli is just fine hehehe",
-   "ts": 1796720281.9,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080858042FAE5D5BC6E31FC90486",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "Cold 🥶",
-   "ts": 1796720285.459,
-   "rank": "team"
-  },
   {
    "id": "20261208085849BCE12493234367DE0C85",
    "handle": "ms_vixxen_sixx6",
@@ -323,6 +267,62 @@
    "text": "Oui oui",
    "ts": 1796720843.972,
    "rank": "team"
+  },
+  {
+   "id": "202612080907413E9148F716375CDF3742",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "🥰🥰",
+   "ts": 1796720861.886,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080907436735BA9B878A39DF05F7",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "its been a minute",
+   "ts": 1796720863.612,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120809075429AC74473676872F8B0B",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "You look great Bos",
+   "ts": 1796720874.64,
+   "rank": "team"
+  },
+  {
+   "id": "2026120809080185A62607FFC9ECDE1519",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "4am its time for u to get up",
+   "ts": 1796720882.062,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090817E018FBC9CE2166E312A4",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Bosssss getting so big and lean afffff 🥵🥵🥵",
+   "ts": 1796720898.136,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208170834A99F3002507CB3C72C7C",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "ur arms r bigger I can swing on them now",
+   "ts": 1796720914.751,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090837CD78BAF672A297DE33BC",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "very nice",
+   "ts": 1796720917.532,
+   "rank": "plain"
   }
  ]
 }
