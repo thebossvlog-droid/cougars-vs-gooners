@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:13:48.975345+00:00",
- "count": 203,
+ "generated_at": "2026-12-08T08:14:29.520317+00:00",
+ "count": 207,
  "comments": [
-  {
-   "id": "20261208080758E53E700D32F2372DB8F5",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "I love you Jacob!",
-   "ts": 1796717278.44,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208080809FC938ED1F2E6802CD6C8",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "paintress has such gooners!!",
-   "ts": 1796717289.756,
-   "rank": "team"
-  },
-  {
-   "id": "20261208080811A4A99659FAA11C32C7AD",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "Total mess! 💕",
-   "ts": 1796717292.459,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080808240AA5A2B860232FDD8535",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 awww soo good!! 😊 I just get crazy when I haven’t heard from him in a bit.. 💋💋",
-   "ts": 1796717304.775,
-   "rank": "team"
-  },
   {
    "id": "202612080808268805AA99447E2E2D92D1",
    "handle": "totalmess7",
@@ -322,6 +290,38 @@
    "name": "totalmess7 🥚🐥",
    "text": "its a little behind",
    "ts": 1796717610.544,
+   "rank": "team"
+  },
+  {
+   "id": "20261208161339C354B436FC3009BCAFEE",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 yes! Stay strong and press forward! It’s gotta be soon that u see him",
+   "ts": 1796717620.343,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208081350DDE2164C1AF9542DA682",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "come faster",
+   "ts": 1796717630.407,
+   "rank": "team"
+  },
+  {
+   "id": "202612080814112BA43CA841A3622D41DD",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I'm on computer",
+   "ts": 1796717651.623,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081426F2052F6D2DE0BB2D2FE0",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I don't hear it",
+   "ts": 1796717667.197,
    "rank": "team"
   }
  ]
