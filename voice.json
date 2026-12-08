@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:54:45Z",
+ "generated_at": "2026-12-08T08:55:41Z",
  "clips": [
-  {
-   "id": "20261208084445095C7CE77370AEDE58F9",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Music maybe ??",
-   "rank": "team",
-   "ts": 1796719485.494,
-   "url": "voice/20261208084445095C7CE77370AEDE58F9.mp3"
-  },
-  {
-   "id": "202612080845139402856E60A1A2DDA2D6",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yesss go for it … sing baby",
-   "rank": "team",
-   "ts": 1796719514.276,
-   "url": "voice/202612080845139402856E60A1A2DDA2D6.mp3"
-  },
-  {
-   "id": "202612081645255D00E50D60F23C0AE737",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "It works on my phone you just have to give it a minute",
-   "rank": "plain",
-   "ts": 1796719525.601,
-   "url": "voice/202612081645255D00E50D60F23C0AE737.mp3"
-  },
   {
    "id": "20261208084531095C7CE77370AEDE5CA9",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796720071.767,
    "url": "voice/202612080854314EE4FB18F0FD59DD7CCC.mp3"
+  },
+  {
+   "id": "202612080854489C6C6E064585542E0BAB",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "cougarcrusade.com",
+   "rank": "team",
+   "ts": 1796720089.221,
+   "url": "voice/202612080854489C6C6E064585542E0BAB.mp3"
+  },
+  {
+   "id": "2026120808550108F097CEAEA2182E75C8",
+   "name": "Myth",
+   "handle": "redfoxmythos",
+   "text": "Hullo",
+   "rank": "plain",
+   "ts": 1796720102.188,
+   "url": "voice/2026120808550108F097CEAEA2182E75C8.mp3"
+  },
+  {
+   "id": "2026120808551616382F1E644F092E4859",
+   "name": "Myth",
+   "handle": "redfoxmythos",
+   "text": "Hru ?",
+   "rank": "plain",
+   "ts": 1796720116.544,
+   "url": "voice/2026120808551616382F1E644F092E4859.mp3"
   }
  ]
 }
