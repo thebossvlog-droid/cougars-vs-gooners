@@ -1,65 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:38:39.202349+00:00",
- "count": 63,
+ "generated_at": "2026-12-08T07:40:15.677216+00:00",
+ "count": 70,
  "comments": [
-  {
-   "id": "20261208073021C14ADAEE4B275AE504EF",
-   "handle": "chara_rose21",
-   "name": "Chara",
-   "text": "Hi",
-   "ts": 1796715022.229,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081530246EB7003FC21B26B9525F",
-   "handle": "daisyherman07",
-   "name": "daisy",
-   "text": "bye",
-   "ts": 1796715025.031,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080730273A1AD5E6C3FE56B3E13C",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "hello handsome!!",
-   "ts": 1796715028.147,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208153043D4AC38766CD5EDAB3E4E",
-   "handle": "user5dtzvpl6lv",
-   "name": "Monday",
-   "text": "hi",
-   "ts": 1796715044.111,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073043BDF9C52FF88E2E2BE6A2",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@daisy you joined us to leave us?",
-   "ts": 1796715044.169,
-   "rank": "team"
-  },
-  {
-   "id": "202612080730494E0AD11F54BC6B2D33A7",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "lol",
-   "ts": 1796715049.637,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120807305636547695168902334E87",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Chara welcome to our team 🥳",
-   "ts": 1796715057.559,
-   "rank": "team"
-  },
   {
    "id": "20261208153100F7DB1177FC34F4B0312A",
    "handle": "salutbonsoirsa",
@@ -323,6 +267,62 @@
    "text": "🤣🤣🤣",
    "ts": 1796715514.825,
    "rank": "team"
+  },
+  {
+   "id": "202612080738511B2DF5D5927C272DC413",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Theresa I couldn't translate either. brb",
+   "ts": 1796715531.663,
+   "rank": "team"
+  },
+  {
+   "id": "202612080738539F6A52577D88112CB4D9",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "hello again",
+   "ts": 1796715534.377,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080739067AB5D82C3D1EFE2C1C4A",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "I just learned about lats. I’m 2026 Ms Indiana Figure",
+   "ts": 1796715547.093,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080739299D232E8EC17AB92D8C4D",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "That’s awesome!",
+   "ts": 1796715570.298,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073952D8B961EDC1F02A2DDCA1",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "That’s crazy",
+   "ts": 1796715592.74,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080740017AB5D82C3D1EFE2C2192",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "I’m 50. So I have to be careful",
+   "ts": 1796715601.648,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074005D1D6D3DB4701C42E4E14",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "how are you feeling today?",
+   "ts": 1796715605.971,
+   "rank": "plain"
   }
  ]
 }
