@@ -1,81 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:11:18.318022+00:00",
- "count": 491,
+ "generated_at": "2026-12-08T09:12:29.705106+00:00",
+ "count": 500,
  "comments": [
-  {
-   "id": "20261208090304725BA7208BE0A72D3BED",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "The CC.com is great! 😊 Great job",
-   "ts": 1796720585.344,
-   "rank": "team"
-  },
-  {
-   "id": "2026120817031896E5535097F62CB2EE36",
-   "handle": "agboblessing130",
-   "name": "David Jazmine",
-   "text": "I’m new here",
-   "ts": 1796720598.798,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208090319AE9E9C1A8CDA9C2EF99B",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "cougarcrusade.com",
-   "ts": 1796720599.402,
-   "rank": "team"
-  },
-  {
-   "id": "2026120809032498F89496434CA8DFE568",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "hello",
-   "ts": 1796720604.33,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208090331F8A3B9F56B5952E2B807",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "newbie",
-   "ts": 1796720611.516,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208170341CBA061A2CA5DABC508C6",
-   "handle": "annamarie.8873gmail.com",
-   "name": "annamarie.8873gmail.com",
-   "text": "Whats up here",
-   "ts": 1796720622.02,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080903414CCA8C5558E4CCE01085",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "how r you",
-   "ts": 1796720622.022,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081703574490F77308C1BCB34655",
-   "handle": "annamarie.8873gmail.com",
-   "name": "annamarie.8873gmail.com",
-   "text": "Theres an echo",
-   "ts": 1796720638.327,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120809035983AD9FF403118ADD61A4",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "no im not a robot",
-   "ts": 1796720639.344,
-   "rank": "plain"
-  },
   {
    "id": "20261208090410C54A943D20AD72DFDB1E",
    "handle": "dennise.halverson",
@@ -322,6 +250,78 @@
    "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
    "text": "I’ve had no luck with FB dating",
    "ts": 1796721061.957,
+   "rank": "team"
+  },
+  {
+   "id": "2026120809111950BF24F38CC7B0CA4A18",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "oh I want just 1 man lol",
+   "ts": 1796721079.72,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091145375F513944AABCDF57E9",
+   "handle": "plumbear420",
+   "name": "Plum",
+   "text": "Hello yall!",
+   "ts": 1796721106.059,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091147D06AABFFB93A7E6F4D52",
+   "handle": "michelle.stan4",
+   "name": "Michelle Stan",
+   "text": "no chance",
+   "ts": 1796721108.414,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080911596B1B34EA388D96DE2ECD",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "Jacob what is your age",
+   "ts": 1796721120.159,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091202835D1ACD54B31F2F4898",
+   "handle": "lornamorehouse",
+   "name": "Lorna Morehouse",
+   "text": "R u stoned lmao",
+   "ts": 1796721123.332,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208171204595E7AF3C36249B7DB01",
+   "handle": "ellabellag4",
+   "name": "ellabellag4",
+   "text": "@Jacob Bos 🥚 do you know bellagoodman",
+   "ts": 1796721124.543,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091205B09781AD6D6E33DCE021",
+   "handle": "plumbear420",
+   "name": "Plum",
+   "text": "I am I love it",
+   "ts": 1796721126.113,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120809121585C7580147DAE1DFBCD9",
+   "handle": "dennise.halverson",
+   "name": "Gram Gram",
+   "text": "40",
+   "ts": 1796721135.97,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120809121891468C014A2E962EE9AA",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "I married a man with a micro p3nis. Never again!!!",
+   "ts": 1796721138.726,
    "rank": "team"
   }
  ]
