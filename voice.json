@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:11:35Z",
+ "generated_at": "2026-12-08T08:12:26Z",
  "clips": [
-  {
-   "id": "202612080805099063E2F53BA6FCDEC6A2",
-   "name": "Penske 🐬",
-   "handle": "penniethompson797",
-   "text": "hello from Florida",
-   "rank": "plain",
-   "ts": 1796717109.383,
-   "url": "voice/202612080805099063E2F53BA6FCDEC6A2.mp3"
-  },
-  {
-   "id": "2026120816052787315FCF1B490BAE1586",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "I am gonna keep going. I need some form of income",
-   "rank": "plain",
-   "ts": 1796717127.465,
-   "url": "voice/2026120816052787315FCF1B490BAE1586.mp3"
-  },
-  {
-   "id": "20261208160544B84727952C35D6B38813",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "I’ve been needing to talk to you and messy but haven’t aligned time",
-   "rank": "plain",
-   "ts": 1796717145.492,
-   "url": "voice/20261208160544B84727952C35D6B38813.mp3"
-  },
   {
    "id": "2026120808055131CD5E6CB23168DE6F26",
    "name": "Penske 🐬",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796717485.139,
    "url": "voice/2026120808112400ED199E1E185D2E1286.mp3"
+  },
+  {
+   "id": "2026120808114217035684A88D4A29A6B5",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "I see the locket!!",
+   "rank": "team",
+   "ts": 1796717502.89,
+   "url": "voice/2026120808114217035684A88D4A29A6B5.mp3"
+  },
+  {
+   "id": "2026120816115270C7A909F26A0BAEDF74",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 time sucks but it will come a time to be in his arms again soon.❤️🫶🏼✨",
+   "rank": "plain",
+   "ts": 1796717513.157,
+   "url": "voice/2026120816115270C7A909F26A0BAEDF74.mp3"
+  },
+  {
+   "id": "20261208081156CF6966D07E6C2DE2CE67",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "We all need a group hug 🫂 Im feeling bluer than usual too. I hate this time change",
+   "rank": "team",
+   "ts": 1796717516.558,
+   "url": "voice/20261208081156CF6966D07E6C2DE2CE67.mp3"
   }
  ]
 }
