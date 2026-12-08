@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:46:11Z",
+ "generated_at": "2026-12-08T08:47:13Z",
  "clips": [
-  {
-   "id": "20261208164000671E1BE33F38C5BE498B",
-   "name": "Ms BossQueen young",
-   "handle": "michele.young0",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hi beautiful",
-   "rank": "plain",
-   "ts": 1796719200.968,
-   "url": "voice/20261208164000671E1BE33F38C5BE498B.mp3"
-  },
-  {
-   "id": "202612081640050B0B3643A3377011C0F8",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Thats it. Let’s do it.",
-   "rank": "plain",
-   "ts": 1796719205.627,
-   "url": "voice/202612081640050B0B3643A3377011C0F8.mp3"
-  },
-  {
-   "id": "2026120816400867C3385C541F4810448F",
-   "name": "Ms BossQueen young",
-   "handle": "michele.young0",
-   "text": "hi messy",
-   "rank": "plain",
-   "ts": 1796719208.805,
-   "url": "voice/2026120816400867C3385C541F4810448F.mp3"
-  },
-  {
-   "id": "2026120816400938F10D4B31FF2911007B",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Battle",
-   "rank": "plain",
-   "ts": 1796719209.827,
-   "url": "voice/2026120816400938F10D4B31FF2911007B.mp3"
-  },
-  {
-   "id": "20261208084017700F2E5D8CE84BE06117",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Lily 🇨🇦 🇲🇰 yes",
-   "rank": "team",
-   "ts": 1796719218.27,
-   "url": "voice/20261208084017700F2E5D8CE84BE06117.mp3"
-  },
-  {
-   "id": "202612081640264AB50F575CA2C9B1094D",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "I don’t want to fight ness",
-   "rank": "plain",
-   "ts": 1796719226.78,
-   "url": "voice/202612081640264AB50F575CA2C9B1094D.mp3"
-  },
   {
    "id": "2026120816402911B0207EE4243FBD9276",
    "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
@@ -271,6 +217,60 @@
    "rank": "team",
    "ts": 1796719531.582,
    "url": "voice/20261208084531095C7CE77370AEDE5CA9.mp3"
+  },
+  {
+   "id": "2026120808455734DE5D628E3657CA349D",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yes I need to message her and check on Wisco",
+   "rank": "team",
+   "ts": 1796719558.213,
+   "url": "voice/2026120808455734DE5D628E3657CA349D.mp3"
+  },
+  {
+   "id": "202612080846066B8E0284422231DEA9A2",
+   "name": "Erin⚡️Elizabeth",
+   "handle": "snavenire",
+   "text": "my son has it",
+   "rank": "plain",
+   "ts": 1796719566.691,
+   "url": "voice/202612080846066B8E0284422231DEA9A2.mp3"
+  },
+  {
+   "id": "2026120808461177607501D439EFDD8CB1",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "Lolll love it",
+   "rank": "plain",
+   "ts": 1796719572.282,
+   "url": "voice/2026120808461177607501D439EFDD8CB1.mp3"
+  },
+  {
+   "id": "202612080846266B1B34EA388D96DDC88F",
+   "name": "Erin⚡️Elizabeth",
+   "handle": "snavenire",
+   "text": "I dont tho soooo",
+   "rank": "plain",
+   "ts": 1796719587.255,
+   "url": "voice/202612080846266B1B34EA388D96DDC88F.mp3"
+  },
+  {
+   "id": "202612080846459BD0971AB298EEDD7DD4",
+   "name": "Erin⚡️Elizabeth",
+   "handle": "snavenire",
+   "text": "check in with me in a few days 😅",
+   "rank": "plain",
+   "ts": 1796719605.779,
+   "url": "voice/202612080846459BD0971AB298EEDD7DD4.mp3"
+  },
+  {
+   "id": "202612080846535711EB8F77DF10DED4FF",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Geeeez 😫😫😫😫",
+   "rank": "team",
+   "ts": 1796719614.099,
+   "url": "voice/202612080846535711EB8F77DF10DED4FF.mp3"
   }
  ]
 }
