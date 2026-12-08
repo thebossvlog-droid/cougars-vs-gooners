@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:13:29Z",
+ "generated_at": "2026-12-08T09:14:31Z",
  "clips": [
-  {
-   "id": "202612080907436735BA9B878A39DF05F7",
-   "name": "Gram Gram",
-   "handle": "dennise.halverson",
-   "text": "its been a minute",
-   "rank": "plain",
-   "ts": 1796720863.612,
-   "url": "voice/202612080907436735BA9B878A39DF05F7.mp3"
-  },
-  {
-   "id": "2026120809075429AC74473676872F8B0B",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "handle": "serenitynow__",
-   "text": "You look great Bos",
-   "rank": "team",
-   "ts": 1796720874.64,
-   "url": "voice/2026120809075429AC74473676872F8B0B.mp3"
-  },
-  {
-   "id": "2026120809080185A62607FFC9ECDE1519",
-   "name": "Gram Gram",
-   "handle": "dennise.halverson",
-   "text": "4am its time for u to get up",
-   "rank": "plain",
-   "ts": 1796720882.062,
-   "url": "voice/2026120809080185A62607FFC9ECDE1519.mp3"
-  },
   {
    "id": "20261208090817E018FBC9CE2166E312A4",
    "name": "Vixxen_Sixx",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796721194.413,
    "url": "voice/202612080913139D9AAA3B896A7AE02BB6.mp3"
+  },
+  {
+   "id": "2026120809132185C7580147DAE1DFC23F",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "I guessed 40",
+   "rank": "plain",
+   "ts": 1796721201.759,
+   "url": "voice/2026120809132185C7580147DAE1DFC23F.mp3"
+  },
+  {
+   "id": "2026120809133920A648F95AB12ADFADD1",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "38",
+   "rank": "plain",
+   "ts": 1796721219.967,
+   "url": "voice/2026120809133920A648F95AB12ADFADD1.mp3"
+  },
+  {
+   "id": "202612080913443882979186F5152F3537",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "I love the beard",
+   "rank": "team",
+   "ts": 1796721225.391,
+   "url": "voice/202612080913443882979186F5152F3537.mp3"
   }
  ]
 }
