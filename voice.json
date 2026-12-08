@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:17:16Z",
+ "generated_at": "2026-12-08T08:17:57Z",
  "clips": [
-  {
-   "id": "20261208081004A4A99659FAA11C32CFA9",
-   "name": "a3a",
-   "handle": "x___a3a___x",
-   "text": "I’ve been on a social media break",
-   "rank": "plain",
-   "ts": 1796717404.449,
-   "url": "voice/20261208081004A4A99659FAA11C32CFA9.mp3"
-  },
-  {
-   "id": "2026120808101553C6D8B66745E52CA150",
-   "name": "a3a",
-   "handle": "x___a3a___x",
-   "text": "Oh",
-   "rank": "plain",
-   "ts": 1796717415.804,
-   "url": "voice/2026120808101553C6D8B66745E52CA150.mp3"
-  },
-  {
-   "id": "20261208081023A9EE52DB998D083008EB",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@a3a ⚰️",
-   "rank": "team",
-   "ts": 1796717424.44,
-   "url": "voice/20261208081023A9EE52DB998D083008EB.mp3"
-  },
-  {
-   "id": "202612080810360487F9FAEA012D2E941D",
-   "name": "Kr",
-   "handle": "effinkr",
-   "text": "my eyes are heavy but I'm here",
-   "rank": "plain",
-   "ts": 1796717437.565,
-   "url": "voice/202612080810360487F9FAEA012D2E941D.mp3"
-  },
   {
    "id": "20261208161117DD01CFF6A4D7AE0C28BB",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -271,6 +235,42 @@
    "rank": "team",
    "ts": 1796717819.758,
    "url": "voice/20261208081659060A711FE4D9D0DCAA00.mp3"
+  },
+  {
+   "id": "202612080817106C3D498BA0B13ADD568C",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@totalmess7 🥚🐥 🙃🙃🙃🙃",
+   "rank": "team",
+   "ts": 1796717830.769,
+   "url": "voice/202612080817106C3D498BA0B13ADD568C.mp3"
+  },
+  {
+   "id": "20261208081727ED04ECE356252332686F",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "the bot is slow todd",
+   "rank": "team",
+   "ts": 1796717847.685,
+   "url": "voice/20261208081727ED04ECE356252332686F.mp3"
+  },
+  {
+   "id": "2026120808172935422C64C608BEF689A4",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I love your face either way!!",
+   "rank": "team",
+   "ts": 1796717850.039,
+   "url": "voice/2026120808172935422C64C608BEF689A4.mp3"
+  },
+  {
+   "id": "20261208081734038BAB539AEDAF2CC997",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
+   "rank": "team",
+   "ts": 1796717855.351,
+   "url": "voice/20261208081734038BAB539AEDAF2CC997.mp3"
   }
  ]
 }
