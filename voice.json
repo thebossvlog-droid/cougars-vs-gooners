@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:25:54Z",
+ "generated_at": "2026-12-08T08:26:26Z",
  "clips": [
-  {
-   "id": "202612080817106C3D498BA0B13ADD568C",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@totalmess7 🥚🐥 🙃🙃🙃🙃",
-   "rank": "team",
-   "ts": 1796717830.769,
-   "url": "voice/202612080817106C3D498BA0B13ADD568C.mp3"
-  },
-  {
-   "id": "20261208081727ED04ECE356252332686F",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "the bot is slow todd",
-   "rank": "team",
-   "ts": 1796717847.685,
-   "url": "voice/20261208081727ED04ECE356252332686F.mp3"
-  },
   {
    "id": "2026120808172935422C64C608BEF689A4",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796718338.245,
    "url": "voice/2026120808253755205BBF5C8836E249E2.mp3"
+  },
+  {
+   "id": "202612080826052FB3AAD225B2CACC6C37",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Roll on trolls 🧌",
+   "rank": "team",
+   "ts": 1796718365.564,
+   "url": "voice/202612080826052FB3AAD225B2CACC6C37.mp3"
+  },
+  {
+   "id": "202612081626077DBA2E527F9EC4139F42",
+   "name": "Theresa",
+   "handle": "theresabkaline",
+   "text": "lol it was funny",
+   "rank": "plain",
+   "ts": 1796718367.967,
+   "url": "voice/202612081626077DBA2E527F9EC4139F42.mp3"
   }
  ]
 }
