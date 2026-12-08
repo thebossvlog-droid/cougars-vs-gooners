@@ -1,65 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:40:15.677216+00:00",
- "count": 70,
+ "generated_at": "2026-12-08T07:41:52.830215+00:00",
+ "count": 77,
  "comments": [
-  {
-   "id": "20261208153100F7DB1177FC34F4B0312A",
-   "handle": "salutbonsoirsa",
-   "name": "Manu",
-   "text": "WTF ???",
-   "ts": 1796715061.246,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120807310236547695168902334F27",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Dayna 🖤 🧡💛💜",
-   "ts": 1796715063.148,
-   "rank": "team"
-  },
-  {
-   "id": "20261208073117F3006F815BECFA755C25",
-   "handle": "daynalou90",
-   "name": "Dayna 🖤",
-   "text": "@totalmess7 🥚🐥 hey beautiful 💕",
-   "ts": 1796715077.94,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073140C73379555158702C67B8",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Dayna 🖤 how are you doing?",
-   "ts": 1796715100.64,
-   "rank": "team"
-  },
-  {
-   "id": "20261208073143FB1458A59FDD7BDC76D0",
-   "handle": "chara_rose21",
-   "name": "Chara",
-   "text": "@totalmess7 Thank you 😊",
-   "ts": 1796715104.295,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073151DCEB49D9FC33C02CAAC0",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "I’m just here falling asleep 🤪",
-   "ts": 1796715111.919,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208153202679B102C697B9E05200B",
-   "handle": "theresabkaline",
-   "name": "Theresa",
-   "text": "I don't have much of anything for a battle right now",
-   "ts": 1796715123.05,
-   "rank": "plain"
-  },
   {
    "id": "20261208073207521ED3AEF764AB2D2726",
    "handle": "totalmess7",
@@ -322,6 +266,62 @@
    "name": "Mariposa",
    "text": "how are you feeling today?",
    "ts": 1796715605.971,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120807402054CD2881B1274E2CBC3D",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "I'm lit up",
+   "ts": 1796715621.065,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080740583A1DD60CE013BA2CD9C7",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "No man btw",
+   "ts": 1796715658.69,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074110F7A840468DAA563189C2",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Mariposa you need to send heart me daily and if too early, send populars",
+   "ts": 1796715671.322,
+   "rank": "team"
+  },
+  {
+   "id": "202612080741141C808A248517022DEF1D",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "Lovers are good",
+   "ts": 1796715674.854,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074122E485B7B89EF0782C7CEC",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "Well that’s good",
+   "ts": 1796715683.505,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074134E681EF998C43992C5823",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Theresa tt keeps muting me",
+   "ts": 1796715695.218,
+   "rank": "team"
+  },
+  {
+   "id": "202612080741391531DA7ABF771F2D45F6",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "Yes",
+   "ts": 1796715700.116,
    "rank": "plain"
   }
  ]
