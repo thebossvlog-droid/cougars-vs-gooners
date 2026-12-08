@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:21:51.552766+00:00",
- "count": 239,
+ "generated_at": "2026-12-08T08:22:27.190603+00:00",
+ "count": 241,
  "comments": [
-  {
-   "id": "202612080813211785E7D6D8C5FF2EAEA9",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "I can see the chat!",
-   "ts": 1796717601.35,
-   "rank": "team"
-  },
-  {
-   "id": "20261208081321244E8402547DAADE2190",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 💋❤️🫂😬💋🫂",
-   "ts": 1796717601.511,
-   "rank": "team"
-  },
   {
    "id": "2026120808132519D3C979C143C62D18FD",
    "handle": "totalmess7",
@@ -322,6 +306,22 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "🤣😂🤣😂",
    "ts": 1796718107.414,
+   "rank": "team"
+  },
+  {
+   "id": "20261208082213F9E14F05FE04F1E0669B",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Hahaha that’s what my parents here use as their house song Green Acres 🎶🎵",
+   "ts": 1796718133.601,
+   "rank": "team"
+  },
+  {
+   "id": "202612081622168E0B87A754B607B88B56",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "I love green acres",
+   "ts": 1796718136.992,
    "rank": "team"
   }
  ]
