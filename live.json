@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:19:29.808274+00:00",
- "count": 231,
+ "generated_at": "2026-12-08T08:21:16.273609+00:00",
+ "count": 235,
  "comments": [
-  {
-   "id": "2026120808114217035684A88D4A29A6B5",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "I see the locket!!",
-   "ts": 1796717502.89,
-   "rank": "team"
-  },
-  {
-   "id": "2026120816115270C7A909F26A0BAEDF74",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 time sucks but it will come a time to be in his arms again soon.❤️🫶🏼✨",
-   "ts": 1796717513.157,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208081156CF6966D07E6C2DE2CE67",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "We all need a group hug 🫂 Im feeling bluer than usual too. I hate this time change",
-   "ts": 1796717516.558,
-   "rank": "team"
-  },
-  {
-   "id": "202612080812028805AA99447E2E2DA2CF",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "BOSS BOT, UPDATE THE ADDRESS!!",
-   "ts": 1796717522.98,
-   "rank": "team"
-  },
   {
    "id": "202612080812207A60A82EF42BCB2EB42C",
    "handle": "beautifulthingsin",
@@ -322,6 +290,38 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "Yesssssss",
    "ts": 1796717953.655,
+   "rank": "team"
+  },
+  {
+   "id": "2026120816192813EAA8F1964B730DE05F",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "dont forget your heart me",
+   "ts": 1796717968.426,
+   "rank": "team"
+  },
+  {
+   "id": "20261208082057BB7F1ECAB49DBEDD8433",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Yepppp",
+   "ts": 1796718057.974,
+   "rank": "team"
+  },
+  {
+   "id": "202612080821021A5A3C9828519BDCFE97",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Hahaha",
+   "ts": 1796718062.695,
+   "rank": "team"
+  },
+  {
+   "id": "20261208162110895C0C171E63EB094A98",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "yay",
+   "ts": 1796718071.472,
    "rank": "team"
   }
  ]
