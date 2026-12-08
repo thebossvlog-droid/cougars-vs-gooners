@@ -1,65 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:43:28.531600+00:00",
- "count": 85,
+ "generated_at": "2026-12-08T07:45:06.911461+00:00",
+ "count": 92,
  "comments": [
-  {
-   "id": "20261208073519C25DB1E627DADB8298F1",
-   "handle": "daynalou90",
-   "name": "Dayna 🖤",
-   "text": "🥰",
-   "ts": 1796715320.176,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120807353160D098F8A7DB462BD6BB",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "lol",
-   "ts": 1796715332.286,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073547B2D07B704A7E9ADA974A",
-   "handle": "ronalex25",
-   "name": "adamo",
-   "text": "rico papa",
-   "ts": 1796715348.109,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073606482434526825B52D5E42",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "it says we won!",
-   "ts": 1796715366.684,
-   "rank": "team"
-  },
-  {
-   "id": "20261208073616F6A14A54BE13622D00BA",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "Yay!",
-   "ts": 1796715377.298,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073616482434526825B52D5F60",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Dayna 🖤 ",
-   "ts": 1796715377.538,
-   "rank": "team"
-  },
-  {
-   "id": "2026120807362701645D32CC79482BB3DB",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Theresa ",
-   "ts": 1796715387.978,
-   "rank": "team"
-  },
   {
    "id": "202612081536280F86D6AE6D0B180D0AC6",
    "handle": "alphasniperfx",
@@ -322,6 +266,62 @@
    "name": "Roxy Roller",
    "text": "Cuz the buds aren’t in your ears",
    "ts": 1796715798.434,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080743374CCE3924ABDA132D22FA",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "Agreed",
+   "ts": 1796715817.723,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074342EB8DB8D2BBEAA32F2B4B",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "Night",
+   "ts": 1796715822.945,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074442CD1B06C2268EA22CCC99",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@🐦‍🔥🌙FoxyMama🦊🧞‍♀️ helloooo",
+   "ts": 1796715883.382,
+   "rank": "team"
+  },
+  {
+   "id": "20261208074444CBCB37301B2EE129E70D",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "I love you 😉",
+   "ts": 1796715885.369,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120807445133AE1C1CB3A2152CF590",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Mama D hinagain",
+   "ts": 1796715891.763,
+   "rank": "team"
+  },
+  {
+   "id": "20261208074456704EEE01807EA92BF992",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Mariposa 🧡💛💜",
+   "ts": 1796715897.258,
+   "rank": "team"
+  },
+  {
+   "id": "202612081545022B89C0D207A9B5BEF599",
+   "handle": "febbyjito",
+   "name": "Febby Jito",
+   "text": "Hi",
+   "ts": 1796715903.011,
    "rank": "plain"
   }
  ]
