@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:47:25.374894+00:00",
- "count": 406,
+ "generated_at": "2026-12-08T08:48:34.191873+00:00",
+ "count": 409,
  "comments": [
-  {
-   "id": "20261208164000671E1BE33F38C5BE498B",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hi beautiful",
-   "ts": 1796719200.968,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081640026D86ECB3EA5CF8BE1A78",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "Just kidding it does work!",
-   "ts": 1796719202.788,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081640050B0B3643A3377011C0F8",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Thats it. Let’s do it.",
-   "ts": 1796719205.627,
-   "rank": "plain"
-  },
   {
    "id": "2026120816400867C3385C541F4810448F",
    "handle": "michele.young0",
@@ -323,6 +299,30 @@
    "text": "Hey gorgeous xx",
    "ts": 1796719634.69,
    "rank": "plain"
+  },
+  {
+   "id": "2026120816475955F36136CA8A62BF7614",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "I got",
+   "ts": 1796719680.426,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080848025B104C22D444EADDD792",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "What you eatin tonight Jacob ?!",
+   "ts": 1796719683.31,
+   "rank": "team"
+  },
+  {
+   "id": "202612080848325889CCF9B8B317DDD492",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I’ll be your avocado 🥑",
+   "ts": 1796719713.168,
+   "rank": "team"
   }
  ]
 }
