@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:39:16.373616+00:00",
- "count": 573,
+ "generated_at": "2026-12-08T09:41:05.449957+00:00",
+ "count": 576,
  "comments": [
-  {
-   "id": "20261208092144C232E67A7016A0DD5999",
-   "handle": "plumbear420",
-   "name": "Plum",
-   "text": "That looked like a stand up guy",
-   "ts": 1796721705.504,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080922019722D4AFEF8F992EA7C5",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "you can just hi to her",
-   "ts": 1796721722.102,
-   "rank": "team"
-  },
-  {
-   "id": "2026120809223343D1687E04CEE02FB9AC",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "Follow the bouncing ball",
-   "ts": 1796721754.057,
-   "rank": "team"
-  },
   {
    "id": "20261208092308601A9CB497A63F34A3D7",
    "handle": "l8_n_later",
@@ -323,6 +299,30 @@
    "text": "❤️❤️",
    "ts": 1796722748.95,
    "rank": "team"
+  },
+  {
+   "id": "20261208173948585ED80A59880ABCFC9E",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Love you",
+   "ts": 1796722789.345,
+   "rank": "team"
+  },
+  {
+   "id": "20261208093949E1BE3672A6376FE16895",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Ooo that’s it right there 😍",
+   "ts": 1796722790.234,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120809405997C79F9EB44536E06C5E",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "🥰🥰🥰🥰",
+   "ts": 1796722859.663,
+   "rank": "plain"
   }
  ]
 }
