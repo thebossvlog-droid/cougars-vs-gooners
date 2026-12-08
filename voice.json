@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:07:47Z",
+ "generated_at": "2026-12-08T09:08:41Z",
  "clips": [
-  {
-   "id": "20261208085849BCE12493234367DE0C85",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "I been working crazy hours trying to meet holiday deadline 😮‍💨",
-   "rank": "plain",
-   "ts": 1796720329.966,
-   "url": "voice/20261208085849BCE12493234367DE0C85.mp3"
-  },
-  {
-   "id": "2026120808594169A6A2CAC5FF062E2E86",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "handle": "serenitynow__",
-   "text": "I did!! LOL",
-   "rank": "team",
-   "ts": 1796720382.886,
-   "url": "voice/2026120808594169A6A2CAC5FF062E2E86.mp3"
-  },
-  {
-   "id": "20261208090056D106ED6F92B1BE2D8F2A",
-   "name": "🐬DirtTrackRacingGirlForever🐬",
-   "handle": "clyde.bear.dorothy26",
-   "text": "Ur welcome",
-   "rank": "plain",
-   "ts": 1796720456.755,
-   "url": "voice/20261208090056D106ED6F92B1BE2D8F2A.mp3"
-  },
-  {
-   "id": "20261208090132DDBF50380E4C94DD593C",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "I like the new voice she’s just a lil slow ☺️🤔",
-   "rank": "plain",
-   "ts": 1796720492.431,
-   "url": "voice/20261208090132DDBF50380E4C94DD593C.mp3"
-  },
   {
    "id": "20261208170155A4BC8076DA762EC84CB5",
    "name": "Ms BossQueen young",
@@ -271,6 +235,42 @@
    "rank": "team",
    "ts": 1796720843.972,
    "url": "voice/20261208090723C05036A0C2470BC3D452.mp3"
+  },
+  {
+   "id": "202612080907436735BA9B878A39DF05F7",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "its been a minute",
+   "rank": "plain",
+   "ts": 1796720863.612,
+   "url": "voice/202612080907436735BA9B878A39DF05F7.mp3"
+  },
+  {
+   "id": "2026120809075429AC74473676872F8B0B",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "You look great Bos",
+   "rank": "team",
+   "ts": 1796720874.64,
+   "url": "voice/2026120809075429AC74473676872F8B0B.mp3"
+  },
+  {
+   "id": "2026120809080185A62607FFC9ECDE1519",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "4am its time for u to get up",
+   "rank": "plain",
+   "ts": 1796720882.062,
+   "url": "voice/2026120809080185A62607FFC9ECDE1519.mp3"
+  },
+  {
+   "id": "20261208090817E018FBC9CE2166E312A4",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Bosssss getting so big and lean afffff 🥵🥵🥵",
+   "rank": "plain",
+   "ts": 1796720898.136,
+   "url": "voice/20261208090817E018FBC9CE2166E312A4.mp3"
   }
  ]
 }
