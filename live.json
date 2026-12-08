@@ -1,9 +1,49 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:05:52.835537+00:00",
- "count": 469,
+ "generated_at": "2026-12-08T09:04:35.861186+00:00",
+ "count": 464,
  "comments": [
+  {
+   "id": "2026120816540747680680A4457D0E68ED",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "new device is neat",
+   "ts": 1796720047.494,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080854129FD2797C4B25A3E022F0",
+   "handle": "hollyanne69",
+   "name": "🦋✨️🦋 HollyAnne 🦋✨️🦋",
+   "text": "hello",
+   "ts": 1796720052.38,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080854314EE4FB18F0FD59DD7CCC",
+   "handle": "hollyanne69",
+   "name": "🦋✨️🦋 HollyAnne 🦋✨️🦋",
+   "text": "how are you??",
+   "ts": 1796720071.767,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208085441944FC3ADC95FE934CE6F",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "😅😅😬",
+   "ts": 1796720081.493,
+   "rank": "team"
+  },
+  {
+   "id": "202612080854489C6C6E064585542E0BAB",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "cougarcrusade.com",
+   "ts": 1796720089.221,
+   "rank": "team"
+  },
   {
    "id": "2026120808550108F097CEAEA2182E75C8",
    "handle": "redfoxmythos",
@@ -283,46 +323,6 @@
    "text": "Jacob BOSS our tiktok BOSS BOMB 💣",
    "ts": 1796720670.88,
    "rank": "plain"
-  },
-  {
-   "id": "202612081704412C30AD2751D7E8B08C5A",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "we love our Mess",
-   "ts": 1796720682.338,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208170447180379FD2DECDFB67E41",
-   "handle": "annamarie.8873gmail.com",
-   "name": "annamarie.8873gmail.com",
-   "text": "Alright im going to tap here",
-   "ts": 1796720687.794,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120809045685E81F62AEC88AE01A31",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "ok what do i need to do to join your team",
-   "ts": 1796720697.414,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081705197C960C0B76B379BAE6CE",
-   "handle": "annamarie.8873gmail.com",
-   "name": "annamarie.8873gmail.com",
-   "text": "I work here in kuwait at dental clinic",
-   "ts": 1796720719.712,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120809053619E18F6827D2BA2CCFE8",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "🤪🤪🤪",
-   "ts": 1796720737.967,
-   "rank": "team"
   }
  ]
 }
