@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:23:52Z",
+ "generated_at": "2026-12-08T08:24:20Z",
  "clips": [
-  {
-   "id": "202612081615486586AAC1465CDDB4564A",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 of course! I am so happy to have a friend like you Julie! Thank u🥹🩵",
-   "rank": "plain",
-   "ts": 1796717749.449,
-   "url": "voice/202612081615486586AAC1465CDDB4564A.mp3"
-  },
   {
    "id": "2026120808160619D3C979C143C62D25DE",
    "name": "totalmess7 🥚🐥",
@@ -271,6 +262,15 @@
    "rank": "team",
    "ts": 1796718196.677,
    "url": "voice/20261208082316ECDDE0EE64CE1CDDCE88.mp3"
+  },
+  {
+   "id": "20261208082401D7B1403262C3DACB6307",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "New pic",
+   "rank": "plain",
+   "ts": 1796718242.011,
+   "url": "voice/20261208082401D7B1403262C3DACB6307.mp3"
   }
  ]
 }
