@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:39:11Z",
+ "generated_at": "2026-12-08T09:40:05Z",
  "clips": [
-  {
-   "id": "20261208092346F590AFB8C4B3CD42AC9B",
-   "name": "Babsy Mona",
-   "handle": "babsymona",
-   "text": "good morning",
-   "rank": "plain",
-   "ts": 1796721827.722,
-   "url": "voice/20261208092346F590AFB8C4B3CD42AC9B.mp3"
-  },
-  {
-   "id": "20261208092357E7FFFF00BA42D62FF880",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "she is attempting talking head",
-   "rank": "team",
-   "ts": 1796721837.382,
-   "url": "voice/20261208092357E7FFFF00BA42D62FF880.mp3"
-  },
   {
    "id": "2026120809241611BA603AB6BA94DF0C2F",
    "name": "Vixxen_Sixx",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796722705.58,
    "url": "voice/202612080938253C299E90A91437DEB43D.mp3"
+  },
+  {
+   "id": "20261208173948585ED80A59880ABCFC9E",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Love you",
+   "rank": "team",
+   "ts": 1796722789.345,
+   "url": "voice/20261208173948585ED80A59880ABCFC9E.mp3"
+  },
+  {
+   "id": "20261208093949E1BE3672A6376FE16895",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Ooo that’s it right there 😍",
+   "rank": "plain",
+   "ts": 1796722790.234,
+   "url": "voice/20261208093949E1BE3672A6376FE16895.mp3"
   }
  ]
 }
