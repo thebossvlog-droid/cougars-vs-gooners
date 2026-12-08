@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:25:23Z",
+ "generated_at": "2026-12-08T08:25:46Z",
  "clips": [
-  {
-   "id": "20261208081659060A711FE4D9D0DCAA00",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "You’re hot Jacob!!",
-   "rank": "team",
-   "ts": 1796717819.758,
-   "url": "voice/20261208081659060A711FE4D9D0DCAA00.mp3"
-  },
   {
    "id": "202612080817106C3D498BA0B13ADD568C",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796718299.237,
    "url": "voice/2026120808245820C465CDE104DBDE051F.mp3"
+  },
+  {
+   "id": "2026120808253755205BBF5C8836E249E2",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 awe 🤭😬hi baby",
+   "rank": "team",
+   "ts": 1796718338.245,
+   "url": "voice/2026120808253755205BBF5C8836E249E2.mp3"
   }
  ]
 }
