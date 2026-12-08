@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:30:56Z",
+ "generated_at": "2026-12-08T08:31:23Z",
  "clips": [
-  {
-   "id": "202612080824551A5A3C9828519BDD10B4",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "It keeps requesting myself lol",
-   "rank": "team",
-   "ts": 1796718296.015,
-   "url": "voice/202612080824551A5A3C9828519BDD10B4.mp3"
-  },
   {
    "id": "2026120808245820C465CDE104DBDE051F",
    "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796718640.813,
    "url": "voice/20261208083040C21F59FC12CE24DD6CDB.mp3"
+  },
+  {
+   "id": "20261208163056E93D57D285BCE70AA05A",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Those profilers and girls begging for it is CONCERNING!",
+   "rank": "plain",
+   "ts": 1796718657.371,
+   "url": "voice/20261208163056E93D57D285BCE70AA05A.mp3"
   }
  ]
 }
