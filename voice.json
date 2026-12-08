@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:09:38Z",
+ "generated_at": "2026-12-08T09:10:35Z",
  "clips": [
-  {
-   "id": "202612081703049E832EE2D46C13BAE9BB",
-   "name": "annamarie.8873gmail.com",
-   "handle": "annamarie.8873gmail.com",
-   "text": "Im from kuwait",
-   "rank": "plain",
-   "ts": 1796720584.738,
-   "url": "voice/202612081703049E832EE2D46C13BAE9BB.mp3"
-  },
-  {
-   "id": "20261208090304725BA7208BE0A72D3BED",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "handle": "serenitynow__",
-   "text": "The CC.com is great! 😊 Great job",
-   "rank": "team",
-   "ts": 1796720585.344,
-   "url": "voice/20261208090304725BA7208BE0A72D3BED.mp3"
-  },
-  {
-   "id": "2026120817031896E5535097F62CB2EE36",
-   "name": "David Jazmine",
-   "handle": "agboblessing130",
-   "text": "I’m new here",
-   "rank": "plain",
-   "ts": 1796720598.798,
-   "url": "voice/2026120817031896E5535097F62CB2EE36.mp3"
-  },
-  {
-   "id": "20261208090319AE9E9C1A8CDA9C2EF99B",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "cougarcrusade.com",
-   "rank": "team",
-   "ts": 1796720599.402,
-   "url": "voice/20261208090319AE9E9C1A8CDA9C2EF99B.mp3"
-  },
-  {
-   "id": "2026120809032498F89496434CA8DFE568",
-   "name": "Gram Gram",
-   "handle": "dennise.halverson",
-   "text": "hello",
-   "rank": "plain",
-   "ts": 1796720604.33,
-   "url": "voice/2026120809032498F89496434CA8DFE568.mp3"
-  },
   {
    "id": "20261208090331F8A3B9F56B5952E2B807",
    "name": "Gram Gram",
@@ -271,6 +226,51 @@
    "rank": "team",
    "ts": 1796720956.338,
    "url": "voice/20261208090915586DA07288620F2DB853.mp3"
+  },
+  {
+   "id": "20261208090931B94F88F43A3950E0AC7D",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Hmmm lemme taste and make sure ur eating clean🤤🤤🤤 👅👅👅",
+   "rank": "plain",
+   "ts": 1796720971.342,
+   "url": "voice/20261208090931B94F88F43A3950E0AC7D.mp3"
+  },
+  {
+   "id": "20261208090947114CB3205E7FF134631E",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "No Tinder?",
+   "rank": "team",
+   "ts": 1796720988.547,
+   "url": "voice/20261208090947114CB3205E7FF134631E.mp3"
+  },
+  {
+   "id": "20261208090953B30CB0B4769DFCDFA9E3",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "it snowed here and it melted already",
+   "rank": "plain",
+   "ts": 1796720993.843,
+   "url": "voice/20261208090953B30CB0B4769DFCDFA9E3.mp3"
+  },
+  {
+   "id": "202612080909572ADBD08CA3F45980763A",
+   "name": "Michelle Stan",
+   "handle": "michelle.stan4",
+   "text": "whats wrong",
+   "rank": "plain",
+   "ts": 1796720998.336,
+   "url": "voice/202612080909572ADBD08CA3F45980763A.mp3"
+  },
+  {
+   "id": "20261208091010C5272B96652FFF2EF345",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "I do!!!",
+   "rank": "team",
+   "ts": 1796721010.506,
+   "url": "voice/20261208091010C5272B96652FFF2EF345.mp3"
   }
  ]
 }
