@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:00:46.936632+00:00",
- "count": 443,
+ "generated_at": "2026-12-08T09:02:14.178363+00:00",
+ "count": 446,
  "comments": [
-  {
-   "id": "202612080846535711EB8F77DF10DED4FF",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Geeeez 😫😫😫😫",
-   "ts": 1796719614.099,
-   "rank": "team"
-  },
-  {
-   "id": "202612080847122AF4942C7ECDBFE005D4",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "🤣🤣🤣🤣🤣",
-   "ts": 1796719633.175,
-   "rank": "team"
-  },
-  {
-   "id": "20261208084714217EBD03343A17630843",
-   "handle": "beckybsbnewton",
-   "name": "Beckyboo",
-   "text": "Hey gorgeous xx",
-   "ts": 1796719634.69,
-   "rank": "plain"
-  },
   {
    "id": "2026120816475955F36136CA8A62BF7614",
    "handle": "michele.young0",
@@ -322,6 +298,30 @@
    "name": "Vixxen_Sixx",
    "text": "🥰🥰🥰",
    "ts": 1796720444.331,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090056D106ED6F92B1BE2D8F2A",
+   "handle": "clyde.bear.dorothy26",
+   "name": "🐬DirtTrackRacingGirlForever🐬",
+   "text": "Ur welcome",
+   "ts": 1796720456.755,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208090132DDBF50380E4C94DD593C",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "I like the new voice she’s just a lil slow ☺️🤔",
+   "ts": 1796720492.431,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208170155A4BC8076DA762EC84CB5",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "lol",
+   "ts": 1796720515.948,
    "rank": "plain"
   }
  ]
