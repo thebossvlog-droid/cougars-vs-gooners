@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:17:43.478945+00:00",
- "count": 222,
+ "generated_at": "2026-12-08T08:18:19.995388+00:00",
+ "count": 224,
  "comments": [
-  {
-   "id": "2026120808101553C6D8B66745E52CA150",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "Oh",
-   "ts": 1796717415.804,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208081023A9EE52DB998D083008EB",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@a3a ⚰️",
-   "ts": 1796717424.44,
-   "rank": "team"
-  },
   {
    "id": "202612080810360487F9FAEA012D2E941D",
    "handle": "effinkr",
@@ -322,6 +306,22 @@
    "name": "totalmess7 🥚🐥",
    "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
    "ts": 1796717855.351,
+   "rank": "team"
+  },
+  {
+   "id": "202612081617455B2BD7F18EE4DDB9D8EC",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "hi Susanna",
+   "ts": 1796717865.829,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081800768ACB0136270EDEDC34",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@totalmess7 🥚🐥 you’re the bestest!!",
+   "ts": 1796717880.618,
    "rank": "team"
   }
  ]
