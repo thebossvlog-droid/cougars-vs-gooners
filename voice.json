@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:32:31Z",
+ "generated_at": "2026-12-08T08:33:06Z",
  "clips": [
-  {
-   "id": "20261208162652620B32A05E02B0068C8A",
-   "name": "Theresa",
-   "handle": "theresabkaline",
-   "text": "yes i messaged back",
-   "rank": "plain",
-   "ts": 1796718412.992,
-   "url": "voice/20261208162652620B32A05E02B0068C8A.mp3"
-  },
-  {
-   "id": "20261208082656DD7FC7325FA028DE4DE8",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 aww hey cool!!!",
-   "rank": "team",
-   "ts": 1796718416.839,
-   "url": "voice/20261208082656DD7FC7325FA028DE4DE8.mp3"
-  },
-  {
-   "id": "2026120808270369E25410B554E1DE8D17",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Hahaha",
-   "rank": "team",
-   "ts": 1796718424.456,
-   "url": "voice/2026120808270369E25410B554E1DE8D17.mp3"
-  },
-  {
-   "id": "202612081627166549A8073D3EB4038FDB",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 that's great",
-   "rank": "team",
-   "ts": 1796718437.272,
-   "url": "voice/202612081627166549A8073D3EB4038FDB.mp3"
-  },
   {
    "id": "202612080827231ED3DBEA491788DCE850",
    "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
@@ -271,6 +235,42 @@
    "rank": "plain",
    "ts": 1796718721.169,
    "url": "voice/202612080832004E0B4DB37E3D1FDFC9C5.mp3"
+  },
+  {
+   "id": "20261208163215D05B1225649637A18632",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Isnt that ridiculous?????",
+   "rank": "plain",
+   "ts": 1796718736.564,
+   "url": "voice/20261208163215D05B1225649637A18632.mp3"
+  },
+  {
+   "id": "20261208083221B1218E9459E37ADEEF1D",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "I’ll always love you guys",
+   "rank": "plain",
+   "ts": 1796718741.805,
+   "url": "voice/20261208083221B1218E9459E37ADEEF1D.mp3"
+  },
+  {
+   "id": "202612081632443AA8FE64C8392010C6FB",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Jacob. Don’t mind me",
+   "rank": "plain",
+   "ts": 1796718765.318,
+   "url": "voice/202612081632443AA8FE64C8392010C6FB.mp3"
+  },
+  {
+   "id": "202612081632487E94EC1499AE92E8480F",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Lol",
+   "rank": "plain",
+   "ts": 1796718768.964,
+   "url": "voice/202612081632487E94EC1499AE92E8480F.mp3"
   }
  ]
 }
