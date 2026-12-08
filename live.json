@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:59:08.195577+00:00",
- "count": 441,
+ "generated_at": "2026-12-08T09:00:46.936632+00:00",
+ "count": 443,
  "comments": [
-  {
-   "id": "202612080846266B1B34EA388D96DDC88F",
-   "handle": "snavenire",
-   "name": "Erin⚡️Elizabeth",
-   "text": "I dont tho soooo",
-   "ts": 1796719587.255,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080846459BD0971AB298EEDD7DD4",
-   "handle": "snavenire",
-   "name": "Erin⚡️Elizabeth",
-   "text": "check in with me in a few days 😅",
-   "ts": 1796719605.779,
-   "rank": "plain"
-  },
   {
    "id": "202612080846535711EB8F77DF10DED4FF",
    "handle": "justmejulesxo",
@@ -322,6 +306,22 @@
    "name": "Vixxen_Sixx",
    "text": "I been working crazy hours trying to meet holiday deadline 😮‍💨",
    "ts": 1796720329.966,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808594169A6A2CAC5FF062E2E86",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "I did!! LOL",
+   "ts": 1796720382.886,
+   "rank": "team"
+  },
+  {
+   "id": "20261208090043F8C149443E9149E05501",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "🥰🥰🥰",
+   "ts": 1796720444.331,
    "rank": "plain"
   }
  ]
