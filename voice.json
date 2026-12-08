@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:09:36Z",
+ "generated_at": "2026-12-08T08:10:39Z",
  "clips": [
-  {
-   "id": "2026120808033086D3708740B5F9DF89C3",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Let’s gooooo",
-   "rank": "team",
-   "ts": 1796717010.541,
-   "url": "voice/2026120808033086D3708740B5F9DF89C3.mp3"
-  },
-  {
-   "id": "202612080803322D1FA7CD1DB54D290A18",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Theresa I was spelling gorgeous, lol",
-   "rank": "team",
-   "ts": 1796717013.111,
-   "url": "voice/202612080803322D1FA7CD1DB54D290A18.mp3"
-  },
-  {
-   "id": "202612080803414B1762D780CE97DE3B11",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "I yeahhhh",
-   "rank": "team",
-   "ts": 1796717021.991,
-   "url": "voice/202612080803414B1762D780CE97DE3B11.mp3"
-  },
-  {
-   "id": "20261208080356C772C54D3028BE2EA053",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "ok brb",
-   "rank": "team",
-   "ts": 1796717037.516,
-   "url": "voice/20261208080356C772C54D3028BE2EA053.mp3"
-  },
-  {
-   "id": "20261208160357259A76200C99C4BA7BA6",
-   "name": "Theresa",
-   "handle": "theresabkaline",
-   "text": "@totalmess7 🥚🐥 oh lol, i just saw the o r g 🤣",
-   "rank": "plain",
-   "ts": 1796717037.606,
-   "url": "voice/20261208160357259A76200C99C4BA7BA6.mp3"
-  },
   {
    "id": "202612081604204FA77F1AC16F91589F51",
    "name": "sherry Pera Javar",
@@ -271,6 +226,51 @@
    "rank": "team",
    "ts": 1796717353.977,
    "url": "voice/202612080809135B3F7C6C6010EC2D88C1.mp3"
+  },
+  {
+   "id": "2026120808094391757419CB4D372C6F5C",
+   "name": "a3a",
+   "handle": "x___a3a___x",
+   "text": "All love here",
+   "rank": "plain",
+   "ts": 1796717383.966,
+   "url": "voice/2026120808094391757419CB4D372C6F5C.mp3"
+  },
+  {
+   "id": "20261208160943814E1FD9765D3A07E4C0",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "@totalmess7 🥚🐥 love you Messy.",
+   "rank": "team",
+   "ts": 1796717384.398,
+   "url": "voice/20261208160943814E1FD9765D3A07E4C0.mp3"
+  },
+  {
+   "id": "2026120808095276FD73286FFBF82F10F6",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@a3a my favorite when I was talking to you trying to navigate",
+   "rank": "team",
+   "ts": 1796717393.257,
+   "url": "voice/2026120808095276FD73286FFBF82F10F6.mp3"
+  },
+  {
+   "id": "20261208081004A4A99659FAA11C32CFA9",
+   "name": "a3a",
+   "handle": "x___a3a___x",
+   "text": "I’ve been on a social media break",
+   "rank": "plain",
+   "ts": 1796717404.449,
+   "url": "voice/20261208081004A4A99659FAA11C32CFA9.mp3"
+  },
+  {
+   "id": "2026120808101553C6D8B66745E52CA150",
+   "name": "a3a",
+   "handle": "x___a3a___x",
+   "text": "Oh",
+   "rank": "plain",
+   "ts": 1796717415.804,
+   "url": "voice/2026120808101553C6D8B66745E52CA150.mp3"
   }
  ]
 }
