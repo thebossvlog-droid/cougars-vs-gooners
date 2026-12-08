@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:38:04.706856+00:00",
- "count": 571,
+ "generated_at": "2026-12-08T09:39:16.373616+00:00",
+ "count": 573,
  "comments": [
-  {
-   "id": "202612080921168D553A43DF72A6E01658",
-   "handle": "annielasley_ohbs68",
-   "name": "annielasley_ohbs68",
-   "text": "They go in your mouth 👄",
-   "ts": 1796721676.396,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208092140E7B06C59174999DD6292",
-   "handle": "annielasley_ohbs68",
-   "name": "annielasley_ohbs68",
-   "text": "Balls",
-   "ts": 1796721701.018,
-   "rank": "plain"
-  },
   {
    "id": "20261208092144C232E67A7016A0DD5999",
    "handle": "plumbear420",
@@ -323,6 +307,22 @@
    "text": "your doing great man",
    "ts": 1796722660.588,
    "rank": "plain"
+  },
+  {
+   "id": "202612080938253C299E90A91437DEB43D",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Cute 😇😇",
+   "ts": 1796722705.58,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120817390847E21687781B710E3573",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "❤️❤️",
+   "ts": 1796722748.95,
+   "rank": "team"
   }
  ]
 }
