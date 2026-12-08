@@ -1,6 +1,6 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:28:41Z",
+ "generated_at": "2026-12-08T08:28:47Z",
  "clips": [
   {
    "id": "20261208082213F9E14F05FE04F1E0669B",
@@ -237,15 +237,6 @@
    "url": "voice/20261208082744701F7FDDC57B4BDBD77C.mp3"
   },
   {
-   "id": "202612080827498AC6BBBCF8873BDC6207",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "No",
-   "rank": "plain",
-   "ts": 1796718470.451,
-   "url": "voice/202612080827498AC6BBBCF8873BDC6207.mp3"
-  },
-  {
    "id": "2026120808275635B42D50009B82DD0632",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "handle": "justmejulesxo",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796718501.11,
    "url": "voice/20261208082820D7B1403262C3DACB7683.mp3"
+  },
+  {
+   "id": "202612080828264DF12B30D27CAC2CD1AF",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@Theresa glad to have you here！",
+   "rank": "team",
+   "ts": 1796718507.245,
+   "url": "voice/202612080828264DF12B30D27CAC2CD1AF.mp3"
   }
  ]
 }
