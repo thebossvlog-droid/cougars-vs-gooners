@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:18:28Z",
+ "generated_at": "2026-12-08T08:19:07Z",
  "clips": [
-  {
-   "id": "2026120808114217035684A88D4A29A6B5",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "I see the locket!!",
-   "rank": "team",
-   "ts": 1796717502.89,
-   "url": "voice/2026120808114217035684A88D4A29A6B5.mp3"
-  },
-  {
-   "id": "2026120816115270C7A909F26A0BAEDF74",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 time sucks but it will come a time to be in his arms again soon.❤️🫶🏼✨",
-   "rank": "plain",
-   "ts": 1796717513.157,
-   "url": "voice/2026120816115270C7A909F26A0BAEDF74.mp3"
-  },
-  {
-   "id": "20261208081156CF6966D07E6C2DE2CE67",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "We all need a group hug 🫂 Im feeling bluer than usual too. I hate this time change",
-   "rank": "team",
-   "ts": 1796717516.558,
-   "url": "voice/20261208081156CF6966D07E6C2DE2CE67.mp3"
-  },
-  {
-   "id": "202612080812028805AA99447E2E2DA2CF",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "BOSS BOT, UPDATE THE ADDRESS!!",
-   "rank": "team",
-   "ts": 1796717522.98,
-   "url": "voice/202612080812028805AA99447E2E2DA2CF.mp3"
-  },
   {
    "id": "202612080812207A60A82EF42BCB2EB42C",
    "name": "Mariposa",
@@ -271,6 +235,42 @@
    "rank": "team",
    "ts": 1796717880.618,
    "url": "voice/20261208081800768ACB0136270EDEDC34.mp3"
+  },
+  {
+   "id": "20261208081822ED04ECE3562523326D6A",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 no, you guys are!",
+   "rank": "team",
+   "ts": 1796717903.27,
+   "url": "voice/20261208081822ED04ECE3562523326D6A.mp3"
+  },
+  {
+   "id": "20261208081838494ABB8964D00ADD7E00",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Biobreak",
+   "rank": "team",
+   "ts": 1796717918.707,
+   "url": "voice/20261208081838494ABB8964D00ADD7E00.mp3"
+  },
+  {
+   "id": "2026120808183838144CFD40205A2C954B",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "bio break",
+   "rank": "team",
+   "ts": 1796717919.123,
+   "url": "voice/2026120808183838144CFD40205A2C954B.mp3"
+  },
+  {
+   "id": "202612080818511A5A3C9828519BDCF117",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Can I follow you to the bathroom ?!🤣🤣🤣",
+   "rank": "team",
+   "ts": 1796717931.755,
+   "url": "voice/202612080818511A5A3C9828519BDCF117.mp3"
   }
  ]
 }
