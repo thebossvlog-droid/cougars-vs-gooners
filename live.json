@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:19:43.425296+00:00",
- "count": 525,
+ "generated_at": "2026-12-08T09:20:54.766563+00:00",
+ "count": 528,
  "comments": [
-  {
-   "id": "20261208090953B30CB0B4769DFCDFA9E3",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "it snowed here and it melted already",
-   "ts": 1796720993.843,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080909572ADBD08CA3F45980763A",
-   "handle": "michelle.stan4",
-   "name": "Michelle Stan",
-   "text": "whats wrong",
-   "ts": 1796720998.336,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208091010C5272B96652FFF2EF345",
-   "handle": "serenitynow__",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "text": "I do!!!",
-   "ts": 1796721010.506,
-   "rank": "team"
-  },
   {
    "id": "2026120809103934C5B11FD2B61ADD902E",
    "handle": "dennise.halverson",
@@ -322,6 +298,30 @@
    "name": "Michelle Stan",
    "text": "got to go bye for now sweet cheeks",
    "ts": 1796721568.586,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092002813140D5605CD72E0DF4",
+   "handle": "l8_n_later",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "text": "I'm so sick. 😢",
+   "ts": 1796721602.442,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208092028CFF55760F05037F6F761",
+   "handle": "annielasley_ohbs68",
+   "name": "annielasley_ohbs68",
+   "text": "#nohands😮😮🤤",
+   "ts": 1796721628.741,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120809204403451B60A6532A343A37",
+   "handle": "l8_n_later",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "text": "That's such a great idea!",
+   "ts": 1796721644.52,
    "rank": "plain"
   }
  ]
