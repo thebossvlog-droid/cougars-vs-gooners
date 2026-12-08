@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:35:23Z",
+ "generated_at": "2026-12-08T08:36:02Z",
  "clips": [
-  {
-   "id": "2026120816311174EC0DE4B3AAE5EDA4BB",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Im anti rate yoir profile giys",
-   "rank": "plain",
-   "ts": 1796718671.477,
-   "url": "voice/2026120816311174EC0DE4B3AAE5EDA4BB.mp3"
-  },
-  {
-   "id": "2026120816313546C13C192D9ECBBBF5F7",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Who wants to figt them.",
-   "rank": "plain",
-   "ts": 1796718696.32,
-   "url": "voice/2026120816313546C13C192D9ECBBBF5F7.mp3"
-  },
-  {
-   "id": "202612081631537D3C91F52364C5A7D4A8",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Jacob. Youre alright",
-   "rank": "plain",
-   "ts": 1796718713.771,
-   "url": "voice/202612081631537D3C91F52364C5A7D4A8.mp3"
-  },
-  {
-   "id": "2026120808315881E43849F22E1BE0B33B",
-   "name": "Autumn 🍂 boss b!tch",
-   "handle": "autumnrjordan",
-   "text": "I checked out the website too, it looks good ❤️",
-   "rank": "plain",
-   "ts": 1796718718.978,
-   "url": "voice/2026120808315881E43849F22E1BE0B33B.mp3"
-  },
-  {
-   "id": "202612080832004E0B4DB37E3D1FDFC9C5",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "You know it",
-   "rank": "plain",
-   "ts": 1796718721.169,
-   "url": "voice/202612080832004E0B4DB37E3D1FDFC9C5.mp3"
-  },
-  {
-   "id": "20261208163215D05B1225649637A18632",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Isnt that ridiculous?????",
-   "rank": "plain",
-   "ts": 1796718736.564,
-   "url": "voice/20261208163215D05B1225649637A18632.mp3"
-  },
   {
    "id": "20261208083221B1218E9459E37ADEEF1D",
    "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
@@ -271,6 +217,60 @@
    "rank": "team",
    "ts": 1796718905.373,
    "url": "voice/20261208083504F7F3E38BACB5E62D65F2.mp3"
+  },
+  {
+   "id": "202612081635096529C76A14F5F2CDCEED",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "Yeah the sign in makes you think you’re signing in but you subscribe",
+   "rank": "plain",
+   "ts": 1796718910.188,
+   "url": "voice/202612081635096529C76A14F5F2CDCEED.mp3"
+  },
+  {
+   "id": "2026120816351020ECFF27528318A94452",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Come",
+   "rank": "plain",
+   "ts": 1796718910.902,
+   "url": "voice/2026120816351020ECFF27528318A94452.mp3"
+  },
+  {
+   "id": "20261208163516DD8EA9A35C3A950B5105",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Lmao",
+   "rank": "plain",
+   "ts": 1796718916.896,
+   "url": "voice/20261208163516DD8EA9A35C3A950B5105.mp3"
+  },
+  {
+   "id": "2026120816351996C40E83E648E4FEF6DC",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "I love you",
+   "rank": "plain",
+   "ts": 1796718920.373,
+   "url": "voice/2026120816351996C40E83E648E4FEF6DC.mp3"
+  },
+  {
+   "id": "20261208163529B2219F958C5430B7F624",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "You have to go through the menu and then you have to find the login/sign up button",
+   "rank": "plain",
+   "ts": 1796718929.647,
+   "url": "voice/20261208163529B2219F958C5430B7F624.mp3"
+  },
+  {
+   "id": "20261208083530016103E1AED38BDDF108",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Had to go for bio break lol",
+   "rank": "team",
+   "ts": 1796718931.134,
+   "url": "voice/20261208083530016103E1AED38BDDF108.mp3"
   }
  ]
 }
