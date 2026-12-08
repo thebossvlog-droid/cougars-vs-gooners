@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:33:17.159726+00:00",
- "count": 42,
+ "generated_at": "2026-12-08T07:34:52.796519+00:00",
+ "count": 43,
  "comments": [
-  {
-   "id": "2026120815253047AB94FE3519DCD3CE2E",
-   "handle": "theresabkaline",
-   "name": "Theresa",
-   "text": "hey 😊 no worries",
-   "ts": 1796714731.067,
-   "rank": "plain"
-  },
   {
    "id": "202612081525574E03D1F9DF6E9C0E3541",
    "handle": "lisag19830",
@@ -322,6 +314,14 @@
    "name": "Hadrum",
    "text": "hi",
    "ts": 1796715179.34,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073429A21B6D6164D4F0652E33",
+   "handle": "daynalou90",
+   "name": "Dayna 🖤",
+   "text": "🔥🔥",
+   "ts": 1796715270.186,
    "rank": "plain"
   }
  ]
