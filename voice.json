@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:28:47Z",
+ "generated_at": "2026-12-08T08:29:13Z",
  "clips": [
-  {
-   "id": "20261208082213F9E14F05FE04F1E0669B",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Hahaha that’s what my parents here use as their house song Green Acres 🎶🎵",
-   "rank": "team",
-   "ts": 1796718133.601,
-   "url": "voice/20261208082213F9E14F05FE04F1E0669B.mp3"
-  },
-  {
-   "id": "202612081622168E0B87A754B607B88B56",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "I love green acres",
-   "rank": "team",
-   "ts": 1796718136.992,
-   "url": "voice/202612081622168E0B87A754B607B88B56.mp3"
-  },
   {
    "id": "2026120808225145D90AC8CF4941DDF6BD",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -237,6 +219,15 @@
    "url": "voice/20261208082744701F7FDDC57B4BDBD77C.mp3"
   },
   {
+   "id": "202612080827498AC6BBBCF8873BDC6207",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "No",
+   "rank": "plain",
+   "ts": 1796718470.451,
+   "url": "voice/202612080827498AC6BBBCF8873BDC6207.mp3"
+  },
+  {
    "id": "2026120808275635B42D50009B82DD0632",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "handle": "justmejulesxo",
@@ -271,6 +262,15 @@
    "rank": "team",
    "ts": 1796718507.245,
    "url": "voice/202612080828264DF12B30D27CAC2CD1AF.mp3"
+  },
+  {
+   "id": "2026120808284757107417AD9339DE77F2",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I love that it calls me Jules",
+   "rank": "team",
+   "ts": 1796718528.446,
+   "url": "voice/2026120808284757107417AD9339DE77F2.mp3"
   }
  ]
 }
