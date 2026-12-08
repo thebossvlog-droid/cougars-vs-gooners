@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:14:31Z",
+ "generated_at": "2026-12-08T09:15:26Z",
  "clips": [
-  {
-   "id": "20261208090817E018FBC9CE2166E312A4",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "Bosssss getting so big and lean afffff 🥵🥵🥵",
-   "rank": "plain",
-   "ts": 1796720898.136,
-   "url": "voice/20261208090817E018FBC9CE2166E312A4.mp3"
-  },
-  {
-   "id": "20261208170834A99F3002507CB3C72C7C",
-   "name": "Ms BossQueen young",
-   "handle": "michele.young0",
-   "text": "ur arms r bigger I can swing on them now",
-   "rank": "plain",
-   "ts": 1796720914.751,
-   "url": "voice/20261208170834A99F3002507CB3C72C7C.mp3"
-  },
-  {
-   "id": "20261208090837CD78BAF672A297DE33BC",
-   "name": "Gram Gram",
-   "handle": "dennise.halverson",
-   "text": "very nice",
-   "rank": "plain",
-   "ts": 1796720917.532,
-   "url": "voice/20261208090837CD78BAF672A297DE33BC.mp3"
-  },
-  {
-   "id": "20261208090859744F88BC9602A1E02878",
-   "name": "Gram Gram",
-   "handle": "dennise.halverson",
-   "text": "nice to cuddle with",
-   "rank": "plain",
-   "ts": 1796720940.324,
-   "url": "voice/20261208090859744F88BC9602A1E02878.mp3"
-  },
-  {
-   "id": "202612080909102ADBD08CA3F45980634F",
-   "name": "Michelle Stan",
-   "handle": "michelle.stan4",
-   "text": "hi",
-   "rank": "plain",
-   "ts": 1796720951.31,
-   "url": "voice/202612080909102ADBD08CA3F45980634F.mp3"
-  },
-  {
-   "id": "20261208090915586DA07288620F2DB853",
-   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
-   "handle": "serenitynow__",
-   "text": "Continuing to get swole and staying hot",
-   "rank": "team",
-   "ts": 1796720956.338,
-   "url": "voice/20261208090915586DA07288620F2DB853.mp3"
-  },
   {
    "id": "20261208090931B94F88F43A3950E0AC7D",
    "name": "Vixxen_Sixx",
@@ -271,6 +217,60 @@
    "rank": "team",
    "ts": 1796721225.391,
    "url": "voice/202612080913443882979186F5152F3537.mp3"
+  },
+  {
+   "id": "20261208091426760A073643F5C1E17388",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Come hibernate with me 🥰🥰",
+   "rank": "plain",
+   "ts": 1796721266.469,
+   "url": "voice/20261208091426760A073643F5C1E17388.mp3"
+  },
+  {
+   "id": "202612080914402BD8AECCDF61182DECD2",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "Just shave the neck. You look so 🔥",
+   "rank": "team",
+   "ts": 1796721280.856,
+   "url": "voice/202612080914402BD8AECCDF61182DECD2.mp3"
+  },
+  {
+   "id": "202612080914562E8A0187FB5B212E04D4",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "handle": "l8_n_later",
+   "text": "I got the email, bos. xoxo ❤️",
+   "rank": "plain",
+   "ts": 1796721296.977,
+   "url": "voice/202612080914562E8A0187FB5B212E04D4.mp3"
+  },
+  {
+   "id": "20261208091501F7F9C585B109DE2EEE89",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "Nitey nite Messy 💋💋💋",
+   "rank": "team",
+   "ts": 1796721302.687,
+   "url": "voice/20261208091501F7F9C585B109DE2EEE89.mp3"
+  },
+  {
+   "id": "20261208091503E22731BFFC852CC9D333",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "im not one to share",
+   "rank": "plain",
+   "ts": 1796721303.982,
+   "url": "voice/20261208091503E22731BFFC852CC9D333.mp3"
+  },
+  {
+   "id": "20261208091505A69B3261DAC60CDEFC26",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Love potion #666 💋💋",
+   "rank": "plain",
+   "ts": 1796721306.02,
+   "url": "voice/20261208091505A69B3261DAC60CDEFC26.mp3"
   }
  ]
 }
