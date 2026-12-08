@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:24:54Z",
+ "generated_at": "2026-12-08T08:25:14Z",
  "clips": [
-  {
-   "id": "202612081616427D10E82925A1B1B96D8E",
-   "name": "Susanna Reid",
-   "handle": "reid1234567",
-   "text": "hi everyone 🥰",
-   "rank": "plain",
-   "ts": 1796717803.291,
-   "url": "voice/202612081616427D10E82925A1B1B96D8E.mp3"
-  },
-  {
-   "id": "20261208081654C9CC13E5A7B2422C75D1",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "and I refreshed browser and it still shows comments from before",
-   "rank": "team",
-   "ts": 1796717815.263,
-   "url": "voice/20261208081654C9CC13E5A7B2422C75D1.mp3"
-  },
   {
    "id": "20261208081659060A711FE4D9D0DCAA00",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796718271.704,
    "url": "voice/202612080824311A5A3C9828519BDD0EAF.mp3"
+  },
+  {
+   "id": "202612080824551A5A3C9828519BDD10B4",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "It keeps requesting myself lol",
+   "rank": "team",
+   "ts": 1796718296.015,
+   "url": "voice/202612080824551A5A3C9828519BDD10B4.mp3"
+  },
+  {
+   "id": "2026120808245820C465CDE104DBDE051F",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hi beautiful",
+   "rank": "plain",
+   "ts": 1796718299.237,
+   "url": "voice/2026120808245820C465CDE104DBDE051F.mp3"
   }
  ]
 }
