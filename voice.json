@@ -1,70 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:03:50Z",
+ "generated_at": "2026-12-08T09:04:51Z",
  "clips": [
-  {
-   "id": "2026120816540747680680A4457D0E68ED",
-   "name": "Ms BossQueen young",
-   "handle": "michele.young0",
-   "text": "new device is neat",
-   "rank": "plain",
-   "ts": 1796720047.494,
-   "url": "voice/2026120816540747680680A4457D0E68ED.mp3"
-  },
-  {
-   "id": "202612080854129FD2797C4B25A3E022F0",
-   "name": "🦋✨️🦋 HollyAnne 🦋✨️🦋",
-   "handle": "hollyanne69",
-   "text": "hello",
-   "rank": "plain",
-   "ts": 1796720052.38,
-   "url": "voice/202612080854129FD2797C4B25A3E022F0.mp3"
-  },
-  {
-   "id": "202612080854314EE4FB18F0FD59DD7CCC",
-   "name": "🦋✨️🦋 HollyAnne 🦋✨️🦋",
-   "handle": "hollyanne69",
-   "text": "how are you??",
-   "rank": "plain",
-   "ts": 1796720071.767,
-   "url": "voice/202612080854314EE4FB18F0FD59DD7CCC.mp3"
-  },
-  {
-   "id": "202612080854489C6C6E064585542E0BAB",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "cougarcrusade.com",
-   "rank": "team",
-   "ts": 1796720089.221,
-   "url": "voice/202612080854489C6C6E064585542E0BAB.mp3"
-  },
-  {
-   "id": "2026120808550108F097CEAEA2182E75C8",
-   "name": "Myth",
-   "handle": "redfoxmythos",
-   "text": "Hullo",
-   "rank": "plain",
-   "ts": 1796720102.188,
-   "url": "voice/2026120808550108F097CEAEA2182E75C8.mp3"
-  },
-  {
-   "id": "2026120808551616382F1E644F092E4859",
-   "name": "Myth",
-   "handle": "redfoxmythos",
-   "text": "Hru ?",
-   "rank": "plain",
-   "ts": 1796720116.544,
-   "url": "voice/2026120808551616382F1E644F092E4859.mp3"
-  },
-  {
-   "id": "202612080855291A04FA0ACC64D9300C69",
-   "name": "Myth",
-   "handle": "redfoxmythos",
-   "text": "I’m good",
-   "rank": "plain",
-   "ts": 1796720129.688,
-   "url": "voice/202612080855291A04FA0ACC64D9300C69.mp3"
-  },
   {
    "id": "20261208085532672F077732B58D2CBA04",
    "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
@@ -271,6 +208,69 @@
    "rank": "plain",
    "ts": 1796720611.516,
    "url": "voice/20261208090331F8A3B9F56B5952E2B807.mp3"
+  },
+  {
+   "id": "20261208170341CBA061A2CA5DABC508C6",
+   "name": "annamarie.8873gmail.com",
+   "handle": "annamarie.8873gmail.com",
+   "text": "Whats up here",
+   "rank": "plain",
+   "ts": 1796720622.02,
+   "url": "voice/20261208170341CBA061A2CA5DABC508C6.mp3"
+  },
+  {
+   "id": "202612080903414CCA8C5558E4CCE01085",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "how r you",
+   "rank": "plain",
+   "ts": 1796720622.022,
+   "url": "voice/202612080903414CCA8C5558E4CCE01085.mp3"
+  },
+  {
+   "id": "202612081703574490F77308C1BCB34655",
+   "name": "annamarie.8873gmail.com",
+   "handle": "annamarie.8873gmail.com",
+   "text": "Theres an echo",
+   "rank": "plain",
+   "ts": 1796720638.327,
+   "url": "voice/202612081703574490F77308C1BCB34655.mp3"
+  },
+  {
+   "id": "2026120809035983AD9FF403118ADD61A4",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "no im not a robot",
+   "rank": "plain",
+   "ts": 1796720639.344,
+   "url": "voice/2026120809035983AD9FF403118ADD61A4.mp3"
+  },
+  {
+   "id": "20261208090410C54A943D20AD72DFDB1E",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "im from Colorado",
+   "rank": "plain",
+   "ts": 1796720650.859,
+   "url": "voice/20261208090410C54A943D20AD72DFDB1E.mp3"
+  },
+  {
+   "id": "202612080904298E755E0B28EB18DE2C22",
+   "name": "Gram Gram",
+   "handle": "dennise.halverson",
+   "text": "go broncos",
+   "rank": "plain",
+   "ts": 1796720670.314,
+   "url": "voice/202612080904298E755E0B28EB18DE2C22.mp3"
+  },
+  {
+   "id": "2026120817043069114949A37747D39A5B",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "Jacob BOSS our tiktok BOSS BOMB 💣",
+   "rank": "plain",
+   "ts": 1796720670.88,
+   "url": "voice/2026120817043069114949A37747D39A5B.mp3"
   }
  ]
 }
