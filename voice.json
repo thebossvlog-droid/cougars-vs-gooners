@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:48:12Z",
+ "generated_at": "2026-12-08T08:49:05Z",
  "clips": [
-  {
-   "id": "202612080840389FE0D53FA21667DE74BF",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Ms BossQueen young ❤️❤️❤️❤️❤️❤️",
-   "rank": "team",
-   "ts": 1796719238.936,
-   "url": "voice/202612080840389FE0D53FA21667DE74BF.mp3"
-  },
-  {
-   "id": "20261208164053DAD80203F31C0DC5AD16",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "But you. In a second",
-   "rank": "plain",
-   "ts": 1796719254.111,
-   "url": "voice/20261208164053DAD80203F31C0DC5AD16.mp3"
-  },
-  {
-   "id": "202612081641021653C6612BD6F4B95597",
-   "name": "Ms BossQueen young",
-   "handle": "michele.young0",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 [heart][heart][heart][heart][heart]",
-   "rank": "plain",
-   "ts": 1796719263.031,
-   "url": "voice/202612081641021653C6612BD6F4B95597.mp3"
-  },
-  {
-   "id": "2026120816410838D986910E031DD0A455",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "Lol",
-   "rank": "plain",
-   "ts": 1796719268.843,
-   "url": "voice/2026120816410838D986910E031DD0A455.mp3"
-  },
   {
    "id": "2026120808411896251979B53823DF2290",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +235,42 @@
    "rank": "plain",
    "ts": 1796719634.69,
    "url": "voice/20261208084714217EBD03343A17630843.mp3"
+  },
+  {
+   "id": "2026120816475955F36136CA8A62BF7614",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "I got",
+   "rank": "plain",
+   "ts": 1796719680.426,
+   "url": "voice/2026120816475955F36136CA8A62BF7614.mp3"
+  },
+  {
+   "id": "202612080848025B104C22D444EADDD792",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "What you eatin tonight Jacob ?!",
+   "rank": "team",
+   "ts": 1796719683.31,
+   "url": "voice/202612080848025B104C22D444EADDD792.mp3"
+  },
+  {
+   "id": "202612080848325889CCF9B8B317DDD492",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I’ll be your avocado 🥑",
+   "rank": "team",
+   "ts": 1796719713.168,
+   "url": "voice/202612080848325889CCF9B8B317DDD492.mp3"
+  },
+  {
+   "id": "2026120808484713A4B87117831DDE931A",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Omnomnom",
+   "rank": "plain",
+   "ts": 1796719727.939,
+   "url": "voice/2026120808484713A4B87117831DDE931A.mp3"
   }
  ]
 }
