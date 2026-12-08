@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:45:18Z",
+ "generated_at": "2026-12-08T08:46:11Z",
  "clips": [
-  {
-   "id": "20261208163949D6C1033A16D358C8A46B",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "hey Beautiful Boss Queen 🧡🧡🧡",
-   "rank": "team",
-   "ts": 1796719190.051,
-   "url": "voice/20261208163949D6C1033A16D358C8A46B.mp3"
-  },
-  {
-   "id": "20261208083950B036591F0D6B73DD99D6",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Ms BossQueen young hey sweetness!! 😍😍😍",
-   "rank": "team",
-   "ts": 1796719191.264,
-   "url": "voice/20261208083950B036591F0D6B73DD99D6.mp3"
-  },
-  {
-   "id": "20261208163952DAD80203F31C0DC59963",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 do U GIYS SEE THIS ANSWER???",
-   "rank": "plain",
-   "ts": 1796719192.54,
-   "url": "voice/20261208163952DAD80203F31C0DC59963.mp3"
-  },
   {
    "id": "20261208164000671E1BE33F38C5BE498B",
    "name": "Ms BossQueen young",
@@ -271,6 +244,33 @@
    "rank": "team",
    "ts": 1796719485.494,
    "url": "voice/20261208084445095C7CE77370AEDE58F9.mp3"
+  },
+  {
+   "id": "202612080845139402856E60A1A2DDA2D6",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yesss go for it … sing baby",
+   "rank": "team",
+   "ts": 1796719514.276,
+   "url": "voice/202612080845139402856E60A1A2DDA2D6.mp3"
+  },
+  {
+   "id": "202612081645255D00E50D60F23C0AE737",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "It works on my phone you just have to give it a minute",
+   "rank": "plain",
+   "ts": 1796719525.601,
+   "url": "voice/202612081645255D00E50D60F23C0AE737.mp3"
+  },
+  {
+   "id": "20261208084531095C7CE77370AEDE5CA9",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Omgah that’s soooo my life",
+   "rank": "team",
+   "ts": 1796719531.582,
+   "url": "voice/20261208084531095C7CE77370AEDE5CA9.mp3"
   }
  ]
 }
