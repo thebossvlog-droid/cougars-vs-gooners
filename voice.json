@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:26:58Z",
+ "generated_at": "2026-12-08T08:27:30Z",
  "clips": [
-  {
-   "id": "202612081617455B2BD7F18EE4DDB9D8EC",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "hi Susanna",
-   "rank": "team",
-   "ts": 1796717865.829,
-   "url": "voice/202612081617455B2BD7F18EE4DDB9D8EC.mp3"
-  },
-  {
-   "id": "20261208081800768ACB0136270EDEDC34",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@totalmess7 🥚🐥 you’re the bestest!!",
-   "rank": "team",
-   "ts": 1796717880.618,
-   "url": "voice/20261208081800768ACB0136270EDEDC34.mp3"
-  },
-  {
-   "id": "20261208081822ED04ECE3562523326D6A",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 no, you guys are!",
-   "rank": "team",
-   "ts": 1796717903.27,
-   "url": "voice/20261208081822ED04ECE3562523326D6A.mp3"
-  },
   {
    "id": "20261208081838494ABB8964D00ADD7E00",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796718396.861,
    "url": "voice/2026120808263671EF61E1A8BC15E5D63E.mp3"
+  },
+  {
+   "id": "20261208162652620B32A05E02B0068C8A",
+   "name": "Theresa",
+   "handle": "theresabkaline",
+   "text": "yes i messaged back",
+   "rank": "plain",
+   "ts": 1796718412.992,
+   "url": "voice/20261208162652620B32A05E02B0068C8A.mp3"
+  },
+  {
+   "id": "20261208082656DD7FC7325FA028DE4DE8",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 aww hey cool!!!",
+   "rank": "team",
+   "ts": 1796718416.839,
+   "url": "voice/20261208082656DD7FC7325FA028DE4DE8.mp3"
+  },
+  {
+   "id": "2026120808270369E25410B554E1DE8D17",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Hahaha",
+   "rank": "team",
+   "ts": 1796718424.456,
+   "url": "voice/2026120808270369E25410B554E1DE8D17.mp3"
   }
  ]
 }
