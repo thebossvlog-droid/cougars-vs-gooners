@@ -1,81 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:45:06.911461+00:00",
- "count": 92,
+ "generated_at": "2026-12-08T07:46:45.450981+00:00",
+ "count": 101,
  "comments": [
-  {
-   "id": "202612081536280F86D6AE6D0B180D0AC6",
-   "handle": "alphasniperfx",
-   "name": "alphasniperfx",
-   "text": "NO QUISISTE VER PEPITA GRINGO",
-   "ts": 1796715389.257,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120807365617BA756EB6C475716B2F",
-   "handle": "daynalou90",
-   "name": "Dayna 🖤",
-   "text": "Just a quick one got morning rush todo 🥰🥰",
-   "ts": 1796715417.4,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073704558E2AD5EC3B832CF1B5",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@KariBuilt welcome to the team 🥳",
-   "ts": 1796715425.389,
-   "rank": "team"
-  },
-  {
-   "id": "202612080737159607F528C2C1FE2CB5BC",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "Jacob what does the Spanish comment say",
-   "ts": 1796715436.197,
-   "rank": "team"
-  },
-  {
-   "id": "202612080737399607F528C2C1FE2CB7CB",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Dayna 🖤 MVP.⭐️⭐️⭐️",
-   "ts": 1796715460.461,
-   "rank": "team"
-  },
-  {
-   "id": "202612080737599E6C00D6F6D40D2D6BFA",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "is denaro money, are we not allowed to say that",
-   "ts": 1796715480.259,
-   "rank": "team"
-  },
-  {
-   "id": "202612080738089607F528C2C1FE2CBA98",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "🤣🤣🤣",
-   "ts": 1796715489.126,
-   "rank": "team"
-  },
-  {
-   "id": "2026120807381215090F89761AEB2BFB05",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "What lol",
-   "ts": 1796715493.249,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208073820E6623093D0FB742E69D3",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "she ditched after u said it",
-   "ts": 1796715500.598,
-   "rank": "team"
-  },
   {
    "id": "20261208153830B4061A4F6B9AFDA52035",
    "handle": "theresabkaline",
@@ -322,6 +250,78 @@
    "name": "Febby Jito",
    "text": "Hi",
    "ts": 1796715903.011,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080745060B1DD142AA257B2CC34F",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Mariposa thank you",
+   "ts": 1796715907.367,
+   "rank": "team"
+  },
+  {
+   "id": "20261208074530F21249E6733432DD9D54",
+   "handle": "lokelley",
+   "name": "Lauren",
+   "text": "Hiii hello",
+   "ts": 1796715930.858,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080745532971646D4CDD08DE9654",
+   "handle": "lokelley",
+   "name": "Lauren",
+   "text": "I’m from Alabama 🫶🏼",
+   "ts": 1796715953.614,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074554D38007216C76792D17A3",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Lauren Alabama??",
+   "ts": 1796715955.208,
+   "rank": "team"
+  },
+  {
+   "id": "20261208074600100F779D7E86142CDD0D",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "@totalmess7 🥚🐥 always, my biggest crush is Jacob 😂",
+   "ts": 1796715960.648,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074611AFF73EBC4E726DDE70AD",
+   "handle": "lokelley",
+   "name": "Lauren",
+   "text": "Yesss Alabama!",
+   "ts": 1796715971.612,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208074616809B35A7889BE7DCC94E",
+   "handle": "lokelley",
+   "name": "Lauren",
+   "text": "Haha",
+   "ts": 1796715976.566,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120807462248040054A65B302D6263",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Mariposa you have joined the club!",
+   "ts": 1796715983.26,
+   "rank": "team"
+  },
+  {
+   "id": "202612080746413D6F25FEB05FAD2D11E0",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "@totalmess7 🥚🐥 woohoo!",
+   "ts": 1796716002.069,
    "rank": "plain"
   }
  ]
