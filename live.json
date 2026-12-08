@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:54:56.169351+00:00",
- "count": 429,
+ "generated_at": "2026-12-08T08:56:07.058429+00:00",
+ "count": 434,
  "comments": [
-  {
-   "id": "20261208084322C50AB024681CDFDE36C4",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Insanity",
-   "ts": 1796719402.64,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808433628F1B6F1CBD93EE0F4D8",
-   "handle": "kimhughes555",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "text": "@Ms BossQueen young Hi beautiful",
-   "ts": 1796719416.82,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208164343EFCF8F8AD911241112EB",
-   "handle": "phvendor1",
-   "name": "Mudoz Exclusive",
-   "text": "It my birthday 🎂 today",
-   "ts": 1796719424.206,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208084346037CB4511761E9DDD210",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Down to 200 people.. our team",
-   "ts": 1796719426.764,
-   "rank": "team"
-  },
-  {
-   "id": "20261208084437095C7CE77370AEDE5877",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "That’s what I saw too TM.. was goin off of what Jacob said lol 😝",
-   "ts": 1796719477.665,
-   "rank": "team"
-  },
   {
    "id": "20261208084445095C7CE77370AEDE58F9",
    "handle": "justmejulesxo",
@@ -322,6 +282,46 @@
    "name": "totalmess7 🥚🐥",
    "text": "cougarcrusade.com",
    "ts": 1796720089.221,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808550108F097CEAEA2182E75C8",
+   "handle": "redfoxmythos",
+   "name": "Myth",
+   "text": "Hullo",
+   "ts": 1796720102.188,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808551616382F1E644F092E4859",
+   "handle": "redfoxmythos",
+   "name": "Myth",
+   "text": "Hru ?",
+   "ts": 1796720116.544,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080855291A04FA0ACC64D9300C69",
+   "handle": "redfoxmythos",
+   "name": "Myth",
+   "text": "I’m good",
+   "ts": 1796720129.688,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208085532672F077732B58D2CBA04",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "Was I a bad girl? 😈",
+   "ts": 1796720132.754,
+   "rank": "team"
+  },
+  {
+   "id": "20261208085552AC52FC9DA73C642F6094",
+   "handle": "serenitynow__",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "text": "LOL!",
+   "ts": 1796720152.851,
    "rank": "team"
   }
  ]
