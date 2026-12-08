@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:29:44Z",
+ "generated_at": "2026-12-08T08:30:21Z",
  "clips": [
-  {
-   "id": "2026120816231138CF534B97FD714738E0",
-   "name": "Davita Gusmao 🇹🇱🇹🇱❤️❤️",
-   "handle": "aurita.pereira.gu",
-   "text": "where are you from Dear",
-   "rank": "plain",
-   "ts": 1796718192.443,
-   "url": "voice/2026120816231138CF534B97FD714738E0.mp3"
-  },
-  {
-   "id": "20261208082316ECDDE0EE64CE1CDDCE88",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Super cool!!!",
-   "rank": "team",
-   "ts": 1796718196.677,
-   "url": "voice/20261208082316ECDDE0EE64CE1CDDCE88.mp3"
-  },
   {
    "id": "20261208082401D7B1403262C3DACB6307",
    "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796718550.612,
    "url": "voice/202612081629103532402793F662CDFFA3.mp3"
+  },
+  {
+   "id": "202612081629578CD97D02E8EF64C365FF",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "I know",
+   "rank": "plain",
+   "ts": 1796718598.153,
+   "url": "voice/202612081629578CD97D02E8EF64C365FF.mp3"
+  },
+  {
+   "id": "202612081630069AEC628606D253BF449A",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "What I want my live to be about",
+   "rank": "plain",
+   "ts": 1796718606.632,
+   "url": "voice/202612081630069AEC628606D253BF449A.mp3"
   }
  ]
 }
