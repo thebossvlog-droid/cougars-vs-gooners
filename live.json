@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:05:30.065051+00:00",
- "count": 142,
+ "generated_at": "2026-12-08T08:06:34.637325+00:00",
+ "count": 148,
  "comments": [
-  {
-   "id": "202612080746551E8CF91717E4722FAB40",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "love lift me up where we belong 🎵🎵🎵",
-   "ts": 1796716016.389,
-   "rank": "team"
-  },
-  {
-   "id": "202612080747091E8CF91717E4722FABF8",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Lauren welcome to our team 🥳🥳🥳",
-   "ts": 1796716030.058,
-   "rank": "team"
-  },
-  {
-   "id": "2026120807471215C1C3F5ADF8C9DE0812",
-   "handle": "andrea.powell841",
-   "name": "Andrea",
-   "text": "hey you",
-   "ts": 1796716033.441,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208074716E83894FEB1B39B2E8BA6",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "young rich men",
-   "ts": 1796716036.446,
-   "rank": "team"
-  },
-  {
-   "id": "20261208074723B2B4063FFE4500DC2100",
-   "handle": "lokelley",
-   "name": "Lauren",
-   "text": "Oh how lovely thank you!",
-   "ts": 1796716043.663,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080747291149D4DFE9AC8328DEE5",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "I'm looking for a man in finance 🎵🎵🎵",
-   "ts": 1796716050.07,
-   "rank": "team"
-  },
   {
    "id": "202612080747512B418DC19B91AC2D82CC",
    "handle": "beautifulthingsin",
@@ -322,6 +274,54 @@
    "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
    "text": "I am gonna keep going. I need some form of income",
    "ts": 1796717127.465,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208080540390C4AA53E6929DD8C26",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@Mariposa hi sweetie how are you?",
+   "ts": 1796717140.557,
+   "rank": "team"
+  },
+  {
+   "id": "2026120816054190827E67042F4ABA2D89",
+   "handle": "bingdelcastillo",
+   "name": "Bing Del Castillo",
+   "text": "Watching from Saudi Arabia 🇸🇦",
+   "ts": 1796717142.121,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208160544B84727952C35D6B38813",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "I’ve been needing to talk to you and messy but haven’t aligned time",
+   "ts": 1796717145.492,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808055131CD5E6CB23168DE6F26",
+   "handle": "penniethompson797",
+   "name": "Penske 🐬",
+   "text": "born and raised in Florida",
+   "ts": 1796717151.392,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808060029A939F7A00A0F2C68AB",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Jennifer Boler woo hoo",
+   "ts": 1796717161.13,
+   "rank": "team"
+  },
+  {
+   "id": "20261208080619CF0583378F20C22DC297",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I'm good, but it's been a very rough night. how are you??",
+   "ts": 1796717179.656,
    "rank": "plain"
   }
  ]
