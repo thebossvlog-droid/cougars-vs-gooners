@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:26:19.255725+00:00",
- "count": 257,
+ "generated_at": "2026-12-08T08:26:52.303527+00:00",
+ "count": 259,
  "comments": [
-  {
-   "id": "202612080817106C3D498BA0B13ADD568C",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@totalmess7 🥚🐥 🙃🙃🙃🙃",
-   "ts": 1796717830.769,
-   "rank": "team"
-  },
-  {
-   "id": "202612081617266DF8DEB485E3FC0A4B4A",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "yes Jacob is hot🔥",
-   "ts": 1796717846.665,
-   "rank": "team"
-  },
   {
    "id": "20261208081727ED04ECE356252332686F",
    "handle": "totalmess7",
@@ -322,6 +306,22 @@
    "name": "Theresa",
    "text": "lol it was funny",
    "ts": 1796718367.967,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208162618368B8B0B3758F7103F75",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "I didn't see the g at the beginning",
+   "ts": 1796718379.173,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808263671EF61E1A8BC15E5D63E",
+   "handle": "kimhughes555",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "text": "Chuggs moved in with me her in Vegas",
+   "ts": 1796718396.861,
    "rank": "plain"
   }
  ]
