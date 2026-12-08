@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:29:13Z",
+ "generated_at": "2026-12-08T08:29:33Z",
  "clips": [
-  {
-   "id": "2026120808225145D90AC8CF4941DDF6BD",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "My maiden name is Green.. so yes Green Acres",
-   "rank": "team",
-   "ts": 1796718171.775,
-   "url": "voice/2026120808225145D90AC8CF4941DDF6BD.mp3"
-  },
-  {
-   "id": "202612080822568F7FFB90468B0DDD1A2B",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 yesssss",
-   "rank": "team",
-   "ts": 1796718177.126,
-   "url": "voice/202612080822568F7FFB90468B0DDD1A2B.mp3"
-  },
-  {
-   "id": "202612081622591A9488C53ECB1DC43A54",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "The emails are getting better babes",
-   "rank": "team",
-   "ts": 1796718179.647,
-   "url": "voice/202612081622591A9488C53ECB1DC43A54.mp3"
-  },
   {
    "id": "2026120816231138CF534B97FD714738E0",
    "name": "Davita Gusmao 🇹🇱🇹🇱❤️❤️",
@@ -271,6 +244,33 @@
    "rank": "team",
    "ts": 1796718528.446,
    "url": "voice/2026120808284757107417AD9339DE77F2.mp3"
+  },
+  {
+   "id": "2026120816290300F9F293DDBFAFBF8843",
+   "name": "The Jennie Report",
+   "handle": "thejenniereport",
+   "text": "There is a loop issue",
+   "rank": "plain",
+   "ts": 1796718544.505,
+   "url": "voice/2026120816290300F9F293DDBFAFBF8843.mp3"
+  },
+  {
+   "id": "2026120808290492108F7C1A03AEE07D18",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yessss",
+   "rank": "team",
+   "ts": 1796718544.791,
+   "url": "voice/2026120808290492108F7C1A03AEE07D18.mp3"
+  },
+  {
+   "id": "202612081629103532402793F662CDFFA3",
+   "name": "The Jennie Report",
+   "handle": "thejenniereport",
+   "text": "I can help",
+   "rank": "plain",
+   "ts": 1796718550.612,
+   "url": "voice/202612081629103532402793F662CDFFA3.mp3"
   }
  ]
 }
