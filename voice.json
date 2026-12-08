@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:57:30Z",
+ "generated_at": "2026-12-08T08:58:21Z",
  "clips": [
-  {
-   "id": "202612080846459BD0971AB298EEDD7DD4",
-   "name": "Erin⚡️Elizabeth",
-   "handle": "snavenire",
-   "text": "check in with me in a few days 😅",
-   "rank": "plain",
-   "ts": 1796719605.779,
-   "url": "voice/202612080846459BD0971AB298EEDD7DD4.mp3"
-  },
-  {
-   "id": "202612080846535711EB8F77DF10DED4FF",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Geeeez 😫😫😫😫",
-   "rank": "team",
-   "ts": 1796719614.099,
-   "url": "voice/202612080846535711EB8F77DF10DED4FF.mp3"
-  },
-  {
-   "id": "20261208084714217EBD03343A17630843",
-   "name": "Beckyboo",
-   "handle": "beckybsbnewton",
-   "text": "Hey gorgeous xx",
-   "rank": "plain",
-   "ts": 1796719634.69,
-   "url": "voice/20261208084714217EBD03343A17630843.mp3"
-  },
-  {
-   "id": "2026120816475955F36136CA8A62BF7614",
-   "name": "Ms BossQueen young",
-   "handle": "michele.young0",
-   "text": "I got",
-   "rank": "plain",
-   "ts": 1796719680.426,
-   "url": "voice/2026120816475955F36136CA8A62BF7614.mp3"
-  },
   {
    "id": "202612080848025B104C22D444EADDD792",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +235,42 @@
    "rank": "plain",
    "ts": 1796720184.367,
    "url": "voice/2026120816562388750C58DF71C5BBAC2E.mp3"
+  },
+  {
+   "id": "20261208085731126FC8CE356A60DDCBEB",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Broccoli down broccoli down 😫😫",
+   "rank": "plain",
+   "ts": 1796720251.951,
+   "url": "voice/20261208085731126FC8CE356A60DDCBEB.mp3"
+  },
+  {
+   "id": "2026120808574882B28175FE5EBADF6206",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "His",
+   "rank": "plain",
+   "ts": 1796720268.441,
+   "url": "voice/2026120808574882B28175FE5EBADF6206.mp3"
+  },
+  {
+   "id": "202612080858011E4DF23AF1F063E05093",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "My broccoli is just fine hehehe",
+   "rank": "plain",
+   "ts": 1796720281.9,
+   "url": "voice/202612080858011E4DF23AF1F063E05093.mp3"
+  },
+  {
+   "id": "202612080858042FAE5D5BC6E31FC90486",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "Cold 🥶",
+   "rank": "team",
+   "ts": 1796720285.459,
+   "url": "voice/202612080858042FAE5D5BC6E31FC90486.mp3"
   }
  ]
 }
