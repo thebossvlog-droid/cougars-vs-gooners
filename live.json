@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:26:47.918246+00:00",
- "count": 7,
+ "generated_at": "2026-12-08T07:27:52.272157+00:00",
+ "count": 10,
  "comments": [
   {
    "id": "2026120815242711E54F1B97C8AAA6AAA6",
@@ -58,6 +58,30 @@
    "name": "daisy",
    "text": "[heart]",
    "ts": 1796714804.72,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120815270758827CDE93FDD90826FE",
+   "handle": "lisag19830",
+   "name": "Barbie 🩷💋",
+   "text": "I already follow you, just a lurker lol",
+   "ts": 1796714827.944,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208152729E4697262D41051057C98",
+   "handle": "daisyherman07",
+   "name": "daisy",
+   "text": "I did",
+   "ts": 1796714849.436,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081527390E11B36638CD21B78306",
+   "handle": "daisyherman07",
+   "name": "daisy",
+   "text": "awhile ago",
+   "ts": 1796714859.734,
    "rank": "plain"
   }
  ]
