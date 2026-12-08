@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:23:19Z",
+ "generated_at": "2026-12-08T08:23:46Z",
  "clips": [
-  {
-   "id": "20261208081517EC470C386A9CB4DEBEA8",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@totalmess7 🥚🐥 ❤️❤️❤️❤️❤️❤️❤️❤️",
-   "rank": "team",
-   "ts": 1796717717.619,
-   "url": "voice/20261208081517EC470C386A9CB4DEBEA8.mp3"
-  },
-  {
-   "id": "20261208081543FDECCFE438856CDDC249",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Boss bot make Julie sound sassy and classy",
-   "rank": "team",
-   "ts": 1796717743.614,
-   "url": "voice/20261208081543FDECCFE438856CDDC249.mp3"
-  },
   {
    "id": "202612081615486586AAC1465CDDB4564A",
    "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796718179.647,
    "url": "voice/202612081622591A9488C53ECB1DC43A54.mp3"
+  },
+  {
+   "id": "2026120816231138CF534B97FD714738E0",
+   "name": "Davita Gusmao 🇹🇱🇹🇱❤️❤️",
+   "handle": "aurita.pereira.gu",
+   "text": "where are you from Dear",
+   "rank": "plain",
+   "ts": 1796718192.443,
+   "url": "voice/2026120816231138CF534B97FD714738E0.mp3"
+  },
+  {
+   "id": "20261208082316ECDDE0EE64CE1CDDCE88",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Super cool!!!",
+   "rank": "team",
+   "ts": 1796718196.677,
+   "url": "voice/20261208082316ECDDE0EE64CE1CDDCE88.mp3"
   }
  ]
 }
