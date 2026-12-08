@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:33:19Z",
+ "generated_at": "2026-12-08T08:33:37Z",
  "clips": [
-  {
-   "id": "20261208162737B6E2AB54C1C128C807AE",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "I would have never met all of you and Carisa she’s like my bff",
-   "rank": "plain",
-   "ts": 1796718457.72,
-   "url": "voice/20261208162737B6E2AB54C1C128C807AE.mp3"
-  },
   {
    "id": "20261208082737DD7FC7325FA028DE5114",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796718784.528,
    "url": "voice/202612081633043AFEE6D48F5442A51890.mp3"
+  },
+  {
+   "id": "20261208083306D7B1403262C3DACB8969",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "She went out on a Tender date last night",
+   "rank": "plain",
+   "ts": 1796718787.309,
+   "url": "voice/20261208083306D7B1403262C3DACB8969.mp3"
   }
  ]
 }
