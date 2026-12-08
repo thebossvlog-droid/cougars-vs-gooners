@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:11:59.361816+00:00",
- "count": 194,
+ "generated_at": "2026-12-08T08:13:04.531983+00:00",
+ "count": 199,
  "comments": [
-  {
-   "id": "20261208080720193F1F293E267F2D75C7",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 we missed you at Sunday meeting",
-   "ts": 1796717240.772,
-   "rank": "team"
-  },
-  {
-   "id": "2026120808072095BE7ED5FDDD972A1AC4",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "Jacob!!!",
-   "ts": 1796717240.916,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208080724B094E1DE921AFC29DC7B",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "ANDREA!!",
-   "ts": 1796717244.633,
-   "rank": "team"
-  },
-  {
-   "id": "202612081607254DDBFBD53759DC0C6CD3",
-   "handle": "exdemi",
-   "name": "Demitrus",
-   "text": "Spam?",
-   "ts": 1796717245.424,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208080734710112F993DF3A2D4C43",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 just a lot of crying but peeped up as soon as I got in here.",
-   "ts": 1796717254.994,
-   "rank": "plain"
-  },
   {
    "id": "202612080807441B030558DD19722E3F2B",
    "handle": "beautifulthingsin",
@@ -322,6 +282,46 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "We all need a group hug 🫂 Im feeling bluer than usual too. I hate this time change",
    "ts": 1796717516.558,
+   "rank": "team"
+  },
+  {
+   "id": "202612080812028805AA99447E2E2DA2CF",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "BOSS BOT, UPDATE THE ADDRESS!!",
+   "ts": 1796717522.98,
+   "rank": "team"
+  },
+  {
+   "id": "202612080812207A60A82EF42BCB2EB42C",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "I've gotten 4 hours of sleep in two days, i totally get it",
+   "ts": 1796717540.826,
+   "rank": "plain"
+  },
+  {
+   "id": "202612081612280A1D342A2CE3AA0290C4",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 we do need a group hug 🫂 beautiful",
+   "ts": 1796717548.798,
+   "rank": "team"
+  },
+  {
+   "id": "202612081612452F0C2910111DFAB48486",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "Taking a rong bip for you Jacobo🥦😮‍💨✨",
+   "ts": 1796717566.223,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808130004C914DDB1349EDE8217",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 he tells me this daily!! Gotta keep looking forward… positivity always",
+   "ts": 1796717580.832,
    "rank": "team"
   }
  ]
