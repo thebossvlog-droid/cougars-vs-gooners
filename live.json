@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:50:53.779268+00:00",
- "count": 415,
+ "generated_at": "2026-12-08T08:52:02.419846+00:00",
+ "count": 420,
  "comments": [
-  {
-   "id": "20261208164053DAD80203F31C0DC5AD16",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "But you. In a second",
-   "ts": 1796719254.111,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081641021653C6612BD6F4B95597",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 [heart][heart][heart][heart][heart]",
-   "ts": 1796719263.031,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120816410838D986910E031DD0A455",
-   "handle": "lil2525",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "text": "Lol",
-   "ts": 1796719268.843,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808411896251979B53823DF2290",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Haha yeppp that’s valid",
-   "ts": 1796719278.611,
-   "rank": "team"
-  },
-  {
-   "id": "20261208164131D743F536C13B22C1E24C",
-   "handle": "michele.young0",
-   "name": "Ms BossQueen young",
-   "text": "lol",
-   "ts": 1796719291.667,
-   "rank": "plain"
-  },
   {
    "id": "2026120808414290E81C0D2EABB8DFDB9F",
    "handle": "justmejulesxo",
@@ -323,6 +283,46 @@
    "text": "Soooo good",
    "ts": 1796719842.597,
    "rank": "team"
+  },
+  {
+   "id": "20261208085056E06A46896B14E8DDCA42",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "😂 🤣🤣🤣🤣🤣🤣",
+   "ts": 1796719856.615,
+   "rank": "team"
+  },
+  {
+   "id": "20261208165111C80E4BE2128572A7D2B2",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "love it",
+   "ts": 1796719872.221,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120808512302E6A33C06353CE13383",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Yeppppp",
+   "ts": 1796719883.604,
+   "rank": "team"
+  },
+  {
+   "id": "2026120816514424C3E70FECE202B9B4FA",
+   "handle": "michele.young0",
+   "name": "Ms BossQueen young",
+   "text": "yuppers",
+   "ts": 1796719905.189,
+   "rank": "plain"
+  },
+  {
+   "id": "2026120816515142D03CFD56DC23C1064E",
+   "handle": "aro_uv_po",
+   "name": "ArarsoT",
+   "text": "yummy yummy",
+   "ts": 1796719911.72,
+   "rank": "plain"
   }
  ]
 }
