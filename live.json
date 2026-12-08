@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:31:16.599952+00:00",
- "count": 551,
+ "generated_at": "2026-12-08T09:33:21.516320+00:00",
+ "count": 553,
  "comments": [
-  {
-   "id": "20261208091503E22731BFFC852CC9D333",
-   "handle": "dennise.halverson",
-   "name": "Gram Gram",
-   "text": "im not one to share",
-   "ts": 1796721303.982,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208091505A69B3261DAC60CDEFC26",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "Love potion #666 💋💋",
-   "ts": 1796721306.02,
-   "rank": "plain"
-  },
   {
    "id": "202612080915216F7063A6DEB5292D72C2",
    "handle": "l8_n_later",
@@ -322,6 +306,22 @@
    "name": "JennyBabyGirl 🥚🐥",
    "text": "I've been good.",
    "ts": 1796722270.639,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208093133E31F2DB4ECF97BDEF77E",
+   "handle": "1bossy_bee",
+   "name": "1Bossy_Bee🐝🐥",
+   "text": "xoxoxo 💕",
+   "ts": 1796722293.344,
+   "rank": "plain"
+  },
+  {
+   "id": "202612080933188C22E5CC9E20E0DE8270",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "🥰🥰🥰🥰🥰",
+   "ts": 1796722399.058,
    "rank": "plain"
   }
  ]
