@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:31:23Z",
+ "generated_at": "2026-12-08T08:31:32Z",
  "clips": [
-  {
-   "id": "2026120808245820C465CDE104DBDE051F",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hi beautiful",
-   "rank": "plain",
-   "ts": 1796718299.237,
-   "url": "voice/2026120808245820C465CDE104DBDE051F.mp3"
-  },
-  {
-   "id": "2026120808253755205BBF5C8836E249E2",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 awe 🤭😬hi baby",
-   "rank": "team",
-   "ts": 1796718338.245,
-   "url": "voice/2026120808253755205BBF5C8836E249E2.mp3"
-  },
   {
    "id": "202612080826052FB3AAD225B2CACC6C37",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796718657.371,
    "url": "voice/20261208163056E93D57D285BCE70AA05A.mp3"
+  },
+  {
+   "id": "20261208083108116A81477188AADD26A3",
+   "name": "Autumn 🍂 boss b!tch",
+   "handle": "autumnrjordan",
+   "text": "I got it",
+   "rank": "plain",
+   "ts": 1796718668.726,
+   "url": "voice/20261208083108116A81477188AADD26A3.mp3"
+  },
+  {
+   "id": "2026120816311174EC0DE4B3AAE5EDA4BB",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Im anti rate yoir profile giys",
+   "rank": "plain",
+   "ts": 1796718671.477,
+   "url": "voice/2026120816311174EC0DE4B3AAE5EDA4BB.mp3"
   }
  ]
 }
