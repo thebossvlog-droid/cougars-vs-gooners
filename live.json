@@ -1,9 +1,33 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:23:54.729014+00:00",
- "count": 247,
+ "generated_at": "2026-12-08T08:23:02.475706+00:00",
+ "count": 244,
  "comments": [
+  {
+   "id": "20261208081350DDE2164C1AF9542DA682",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "come faster",
+   "ts": 1796717630.407,
+   "rank": "team"
+  },
+  {
+   "id": "202612080814112BA43CA841A3622D41DD",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I'm on computer",
+   "ts": 1796717651.623,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081426F2052F6D2DE0BB2D2FE0",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I don't hear it",
+   "ts": 1796717667.197,
+   "rank": "team"
+  },
   {
    "id": "20261208081455244E8402547DAADE295B",
    "handle": "justmejulesxo",
@@ -298,30 +322,6 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "The emails are getting better babes",
    "ts": 1796718179.647,
-   "rank": "team"
-  },
-  {
-   "id": "2026120816231138CF534B97FD714738E0",
-   "handle": "aurita.pereira.gu",
-   "name": "Davita Gusmao 🇹🇱🇹🇱❤️❤️",
-   "text": "where are you from Dear",
-   "ts": 1796718192.443,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208082316ECDDE0EE64CE1CDDCE88",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Super cool!!!",
-   "ts": 1796718196.677,
-   "rank": "team"
-  },
-  {
-   "id": "20261208082348E3720D4D433538E2C931",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "🎶🎵🎶🎵🎶🎵🎶🎵",
-   "ts": 1796718228.857,
    "rank": "team"
   }
  ]
