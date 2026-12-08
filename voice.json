@@ -1,6 +1,6 @@
 {
  "live": true,
- "generated_at": "2026-12-08T07:48:47Z",
+ "generated_at": "2026-12-08T08:03:21Z",
  "clips": [
   {
    "id": "20261208074315030EF0D29CDE062E4F0A",
@@ -100,6 +100,33 @@
    "rank": "team",
    "ts": 1796716094.398,
    "url": "voice/20261208154813553E852962CA60B51B94.mp3"
+  },
+  {
+   "id": "202612080802042DEFBEAB47DEC5C861DB",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Tap the screen, share and repost",
+   "rank": "team",
+   "ts": 1796716925.096,
+   "url": "voice/202612080802042DEFBEAB47DEC5C861DB.mp3"
+  },
+  {
+   "id": "20261208080205E2BDE763CE7B1A2D5C5A",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "o",
+   "rank": "team",
+   "ts": 1796716926.016,
+   "url": "voice/20261208080205E2BDE763CE7B1A2D5C5A.mp3"
+  },
+  {
+   "id": "20261208080207FBDD9B41C4AF883389FB",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "r",
+   "rank": "team",
+   "ts": 1796716928.09,
+   "url": "voice/20261208080207FBDD9B41C4AF883389FB.mp3"
   }
  ]
 }
