@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:26:26Z",
+ "generated_at": "2026-12-08T08:26:58Z",
  "clips": [
-  {
-   "id": "2026120808172935422C64C608BEF689A4",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "I love your face either way!!",
-   "rank": "team",
-   "ts": 1796717850.039,
-   "url": "voice/2026120808172935422C64C608BEF689A4.mp3"
-  },
-  {
-   "id": "20261208081734038BAB539AEDAF2CC997",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
-   "rank": "team",
-   "ts": 1796717855.351,
-   "url": "voice/20261208081734038BAB539AEDAF2CC997.mp3"
-  },
   {
    "id": "202612081617455B2BD7F18EE4DDB9D8EC",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796718367.967,
    "url": "voice/202612081626077DBA2E527F9EC4139F42.mp3"
+  },
+  {
+   "id": "20261208162618368B8B0B3758F7103F75",
+   "name": "Theresa",
+   "handle": "theresabkaline",
+   "text": "I didn't see the g at the beginning",
+   "rank": "plain",
+   "ts": 1796718379.173,
+   "url": "voice/20261208162618368B8B0B3758F7103F75.mp3"
+  },
+  {
+   "id": "2026120808263671EF61E1A8BC15E5D63E",
+   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
+   "handle": "kimhughes555",
+   "text": "Chuggs moved in with me her in Vegas",
+   "rank": "plain",
+   "ts": 1796718396.861,
+   "url": "voice/2026120808263671EF61E1A8BC15E5D63E.mp3"
   }
  ]
 }
