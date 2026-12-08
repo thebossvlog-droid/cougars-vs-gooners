@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:24:23Z",
+ "generated_at": "2026-12-08T08:24:47Z",
  "clips": [
-  {
-   "id": "2026120808160619D3C979C143C62D25DE",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "I can't hear it on site",
-   "rank": "team",
-   "ts": 1796717766.749,
-   "url": "voice/2026120808160619D3C979C143C62D25DE.mp3"
-  },
   {
    "id": "20261208081630D9D924FE12A443E089E7",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796718242.011,
    "url": "voice/20261208082401D7B1403262C3DACB6307.mp3"
+  },
+  {
+   "id": "202612080824134BE13B89FFD2D3DEF80D",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yes I saw 👀",
+   "rank": "team",
+   "ts": 1796718253.426,
+   "url": "voice/202612080824134BE13B89FFD2D3DEF80D.mp3"
   }
  ]
 }
