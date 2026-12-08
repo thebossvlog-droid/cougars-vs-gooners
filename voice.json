@@ -1,79 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:39:05Z",
+ "generated_at": "2026-12-08T08:40:12Z",
  "clips": [
-  {
-   "id": "202612081635009BF01D8FAC29FE0E7B84",
-   "name": "The Jennie Report",
-   "handle": "thejenniereport",
-   "text": "Runs in a loop. But I finally got it. Sign in.",
-   "rank": "plain",
-   "ts": 1796718901.27,
-   "url": "voice/202612081635009BF01D8FAC29FE0E7B84.mp3"
-  },
-  {
-   "id": "202612081635027F0B77B0CA12CBA99807",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "He wants to fight me",
-   "rank": "plain",
-   "ts": 1796718902.624,
-   "url": "voice/202612081635027F0B77B0CA12CBA99807.mp3"
-  },
-  {
-   "id": "20261208083504F7F3E38BACB5E62D65F2",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "cougarcrusade.com",
-   "rank": "team",
-   "ts": 1796718905.373,
-   "url": "voice/20261208083504F7F3E38BACB5E62D65F2.mp3"
-  },
-  {
-   "id": "2026120816351996C40E83E648E4FEF6DC",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "I love you",
-   "rank": "plain",
-   "ts": 1796718920.373,
-   "url": "voice/2026120816351996C40E83E648E4FEF6DC.mp3"
-  },
-  {
-   "id": "20261208163529B2219F958C5430B7F624",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "You have to go through the menu and then you have to find the login/sign up button",
-   "rank": "plain",
-   "ts": 1796718929.647,
-   "url": "voice/20261208163529B2219F958C5430B7F624.mp3"
-  },
-  {
-   "id": "20261208083530016103E1AED38BDDF108",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Had to go for bio break lol",
-   "rank": "team",
-   "ts": 1796718931.134,
-   "url": "voice/20261208083530016103E1AED38BDDF108.mp3"
-  },
-  {
-   "id": "202612080835432B6D5948D02AA5DE77BC",
-   "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
-   "handle": "kimhughes555",
-   "text": "He was expecting a blond Barbie doll. Young looking fake boobs etc.The norn here",
-   "rank": "plain",
-   "ts": 1796718943.548,
-   "url": "voice/202612080835432B6D5948D02AA5DE77BC.mp3"
-  },
-  {
-   "id": "2026120816354996F7B90D05639DB51032",
-   "name": "Lily 🇨🇦 🇲🇰",
-   "handle": "lil2525",
-   "text": "U need to shave",
-   "rank": "plain",
-   "ts": 1796718950.515,
-   "url": "voice/2026120816354996F7B90D05639DB51032.mp3"
-  },
   {
    "id": "20261208083601315055AB5C5602E43898",
    "name": "👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰",
@@ -271,6 +199,78 @@
    "rank": "plain",
    "ts": 1796719112.481,
    "url": "voice/20261208083832BF0677C5B0E436E04A44.mp3"
+  },
+  {
+   "id": "20261208083908C29A501DADBC73E15D5A",
+   "name": "Jennifer Boler",
+   "handle": "jenniferboler5",
+   "text": "I show your following messy",
+   "rank": "plain",
+   "ts": 1796719149.083,
+   "url": "voice/20261208083908C29A501DADBC73E15D5A.mp3"
+  },
+  {
+   "id": "20261208163909D7720BD373C3E0BC09D8",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "Oh and yo welcome",
+   "rank": "plain",
+   "ts": 1796719149.423,
+   "url": "voice/20261208163909D7720BD373C3E0BC09D8.mp3"
+  },
+  {
+   "id": "202612081639268F6D934A1354D1C9F122",
+   "name": "Ms BossQueen young",
+   "handle": "michele.young0",
+   "text": "morning BOSS and ladies",
+   "rank": "plain",
+   "ts": 1796719167.144,
+   "url": "voice/202612081639268F6D934A1354D1C9F122.mp3"
+  },
+  {
+   "id": "202612080839317C7A4982679BD6DF7084",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Lily 🇨🇦 🇲🇰 haha guess that depends ..Id like to say you",
+   "rank": "team",
+   "ts": 1796719171.499,
+   "url": "voice/202612080839317C7A4982679BD6DF7084.mp3"
+  },
+  {
+   "id": "202612081639312A468D282C35B30C42B0",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "U clearly dont!",
+   "rank": "plain",
+   "ts": 1796719171.582,
+   "url": "voice/202612081639312A468D282C35B30C42B0.mp3"
+  },
+  {
+   "id": "20261208163949D6C1033A16D358C8A46B",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "hey Beautiful Boss Queen 🧡🧡🧡",
+   "rank": "team",
+   "ts": 1796719190.051,
+   "url": "voice/20261208163949D6C1033A16D358C8A46B.mp3"
+  },
+  {
+   "id": "20261208083950B036591F0D6B73DD99D6",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Ms BossQueen young hey sweetness!! 😍😍😍",
+   "rank": "team",
+   "ts": 1796719191.264,
+   "url": "voice/20261208083950B036591F0D6B73DD99D6.mp3"
+  },
+  {
+   "id": "20261208163952DAD80203F31C0DC59963",
+   "name": "Lily 🇨🇦 🇲🇰",
+   "handle": "lil2525",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 do U GIYS SEE THIS ANSWER???",
+   "rank": "plain",
+   "ts": 1796719192.54,
+   "url": "voice/20261208163952DAD80203F31C0DC59963.mp3"
   }
  ]
 }
