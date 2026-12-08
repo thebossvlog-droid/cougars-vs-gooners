@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:14:00Z",
+ "generated_at": "2026-12-08T08:14:29Z",
  "clips": [
-  {
-   "id": "202612081607254DDBFBD53759DC0C6CD3",
-   "name": "Demitrus",
-   "handle": "exdemi",
-   "text": "Spam?",
-   "rank": "plain",
-   "ts": 1796717245.424,
-   "url": "voice/202612081607254DDBFBD53759DC0C6CD3.mp3"
-  },
-  {
-   "id": "20261208080734710112F993DF3A2D4C43",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 just a lot of crying but peeped up as soon as I got in here.",
-   "rank": "plain",
-   "ts": 1796717254.994,
-   "url": "voice/20261208080734710112F993DF3A2D4C43.mp3"
-  },
   {
    "id": "20261208160754C60C3882255FFEB77A63",
    "name": "Bing Del Castillo",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796717610.544,
    "url": "voice/20261208081329B79C85AFDEBAF32D2190.mp3"
+  },
+  {
+   "id": "20261208161339C354B436FC3009BCAFEE",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 yes! Stay strong and press forward! It’s gotta be soon that u see him",
+   "rank": "plain",
+   "ts": 1796717620.343,
+   "url": "voice/20261208161339C354B436FC3009BCAFEE.mp3"
+  },
+  {
+   "id": "20261208081350DDE2164C1AF9542DA682",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "come faster",
+   "rank": "team",
+   "ts": 1796717630.407,
+   "url": "voice/20261208081350DDE2164C1AF9542DA682.mp3"
   }
  ]
 }
