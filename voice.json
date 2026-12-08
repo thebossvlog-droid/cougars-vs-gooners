@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:56:36Z",
+ "generated_at": "2026-12-08T08:57:30Z",
  "clips": [
-  {
-   "id": "202612080846266B1B34EA388D96DDC88F",
-   "name": "Erin⚡️Elizabeth",
-   "handle": "snavenire",
-   "text": "I dont tho soooo",
-   "rank": "plain",
-   "ts": 1796719587.255,
-   "url": "voice/202612080846266B1B34EA388D96DDC88F.mp3"
-  },
   {
    "id": "202612080846459BD0971AB298EEDD7DD4",
    "name": "Erin⚡️Elizabeth",
@@ -271,6 +262,15 @@
    "rank": "team",
    "ts": 1796720166.533,
    "url": "voice/2026120808560658FDB61C587A00298A1E.mp3"
+  },
+  {
+   "id": "2026120816562388750C58DF71C5BBAC2E",
+   "name": "Lisa Anders",
+   "handle": "lisajanders",
+   "text": "I sure have",
+   "rank": "plain",
+   "ts": 1796720184.367,
+   "url": "voice/2026120816562388750C58DF71C5BBAC2E.mp3"
   }
  ]
 }
