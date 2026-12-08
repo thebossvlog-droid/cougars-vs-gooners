@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T08:52:55Z",
+ "generated_at": "2026-12-08T08:53:51Z",
  "clips": [
-  {
-   "id": "20261208164303D743F536C13B22C1FE7F",
-   "name": "Ms BossQueen young",
-   "handle": "michele.young0",
-   "text": "@👌❤️👌💥🇺🇸💥👏❤️Kimmy🇺🇸🥰 hey gal",
-   "rank": "plain",
-   "ts": 1796719384.388,
-   "url": "voice/20261208164303D743F536C13B22C1FE7F.mp3"
-  },
   {
    "id": "20261208084322C50AB024681CDFDE36C4",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -271,6 +262,15 @@
    "rank": "plain",
    "ts": 1796719911.72,
    "url": "voice/2026120816515142D03CFD56DC23C1064E.mp3"
+  },
+  {
+   "id": "2026120808532624DCEE0E2239772DAAFD",
+   "name": "SerenityNow ⋆｡‧˚ʚɞ˚‧｡⋆",
+   "handle": "serenitynow__",
+   "text": "Hey!!! 👋🏼",
+   "rank": "team",
+   "ts": 1796720007.518,
+   "url": "voice/2026120808532624DCEE0E2239772DAAFD.mp3"
   }
  ]
 }
