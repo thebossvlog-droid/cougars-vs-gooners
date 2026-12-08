@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:17:08.230968+00:00",
- "count": 217,
+ "generated_at": "2026-12-08T08:17:43.478945+00:00",
+ "count": 222,
  "comments": [
-  {
-   "id": "2026120808094391757419CB4D372C6F5C",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "All love here",
-   "ts": 1796717383.966,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208160943814E1FD9765D3A07E4C0",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "@totalmess7 🥚🐥 love you Messy.",
-   "ts": 1796717384.398,
-   "rank": "team"
-  },
-  {
-   "id": "20261208160944C3180FECC5650C13EF42",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "@totalmess7 🥚🐥 okay sounds good!",
-   "ts": 1796717384.651,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808095276FD73286FFBF82F10F6",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@a3a my favorite when I was talking to you trying to navigate",
-   "ts": 1796717393.257,
-   "rank": "team"
-  },
-  {
-   "id": "20261208081004A4A99659FAA11C32CFA9",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "I’ve been on a social media break",
-   "ts": 1796717404.449,
-   "rank": "plain"
-  },
   {
    "id": "2026120808101553C6D8B66745E52CA150",
    "handle": "x___a3a___x",
@@ -322,6 +282,46 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "You’re hot Jacob!!",
    "ts": 1796717819.758,
+   "rank": "team"
+  },
+  {
+   "id": "202612080817106C3D498BA0B13ADD568C",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@totalmess7 🥚🐥 🙃🙃🙃🙃",
+   "ts": 1796717830.769,
+   "rank": "team"
+  },
+  {
+   "id": "202612081617266DF8DEB485E3FC0A4B4A",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "yes Jacob is hot🔥",
+   "ts": 1796717846.665,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081727ED04ECE356252332686F",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "the bot is slow todd",
+   "ts": 1796717847.685,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808172935422C64C608BEF689A4",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I love your face either way!!",
+   "ts": 1796717850.039,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081734038BAB539AEDAF2CC997",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
+   "ts": 1796717855.351,
    "rank": "team"
   }
  ]
