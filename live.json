@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T07:38:06.648610+00:00",
- "count": 58,
+ "generated_at": "2026-12-08T07:38:39.202349+00:00",
+ "count": 63,
  "comments": [
-  {
-   "id": "20261208072937BC93F430802BEF2D1E62",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "came right here",
-   "ts": 1796714977.705,
-   "rank": "team"
-  },
-  {
-   "id": "2026120807295412A084F6159670315BE8",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "yes, I heard my phone buzz",
-   "ts": 1796714995.25,
-   "rank": "team"
-  },
-  {
-   "id": "2026120815295951FE838E10D80FDCD543",
-   "handle": "chonacuntapay1",
-   "name": "chonacuntapay0",
-   "text": "Yes",
-   "ts": 1796714999.824,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080730108F21F99D7025EC2D9E73",
-   "handle": "karibuilt",
-   "name": "KariBuilt",
-   "text": "Hi",
-   "ts": 1796715011.585,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081530202BB8B9CF688FD7AD97DF",
-   "handle": "miss.prudence12",
-   "name": "Miss Prudence",
-   "text": "Hi",
-   "ts": 1796715020.51,
-   "rank": "plain"
-  },
   {
    "id": "20261208073021C14ADAEE4B275AE504EF",
    "handle": "chara_rose21",
@@ -322,6 +282,46 @@
    "name": "totalmess7 🥚🐥",
    "text": "is denaro money, are we not allowed to say that",
    "ts": 1796715480.259,
+   "rank": "team"
+  },
+  {
+   "id": "202612080738089607F528C2C1FE2CBA98",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "🤣🤣🤣",
+   "ts": 1796715489.126,
+   "rank": "team"
+  },
+  {
+   "id": "2026120807381215090F89761AEB2BFB05",
+   "handle": "karibuilt",
+   "name": "KariBuilt",
+   "text": "What lol",
+   "ts": 1796715493.249,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073820E6623093D0FB742E69D3",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "she ditched after u said it",
+   "ts": 1796715500.598,
+   "rank": "team"
+  },
+  {
+   "id": "20261208153830B4061A4F6B9AFDA52035",
+   "handle": "theresabkaline",
+   "name": "Theresa",
+   "text": "it won't translate",
+   "ts": 1796715510.849,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208073834F4CB2D33B586E42C9BDD",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "🤣🤣🤣",
+   "ts": 1796715514.825,
    "rank": "team"
   }
  ]
