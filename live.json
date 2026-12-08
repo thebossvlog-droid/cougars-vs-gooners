@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:28:43.458250+00:00",
- "count": 273,
+ "generated_at": "2026-12-08T08:29:16.539122+00:00",
+ "count": 274,
  "comments": [
-  {
-   "id": "202612080821021A5A3C9828519BDCFE97",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Hahaha",
-   "ts": 1796718062.695,
-   "rank": "team"
-  },
   {
    "id": "20261208162110895C0C171E63EB094A98",
    "handle": "shereen_the_queen",
@@ -322,6 +314,14 @@
    "name": "totalmess7 🥚🐥",
    "text": "@Theresa glad to have you here！",
    "ts": 1796718507.245,
+   "rank": "team"
+  },
+  {
+   "id": "2026120808284757107417AD9339DE77F2",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I love that it calls me Jules",
+   "ts": 1796718528.446,
    "rank": "team"
   }
  ]
