@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:16:33.170674+00:00",
- "count": 214,
+ "generated_at": "2026-12-08T08:17:08.230968+00:00",
+ "count": 217,
  "comments": [
-  {
-   "id": "202612081609290CF5A8E1285B800A538D",
-   "handle": "herbalpriincess",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 Awh I’m so glad!🩵🙈 and I can imagine! I can’t imagine! Love you!!❤️❤️",
-   "ts": 1796717369.754,
-   "rank": "plain"
-  },
-  {
-   "id": "202612080809349F2556698BFD97C226E1",
-   "handle": "x___a3a___x",
-   "name": "a3a",
-   "text": "🥹",
-   "ts": 1796717374.616,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120808093779CEE84040CE9CE0B656",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Mariposa oh nooo, I cry to self soothe. Can’t help it. We’re so glad you’re here❤️",
-   "ts": 1796717378.113,
-   "rank": "team"
-  },
   {
    "id": "2026120808094391757419CB4D372C6F5C",
    "handle": "x___a3a___x",
@@ -322,6 +298,30 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 yesss meee toooo!!! You’re amazing 🤩 ❤️😁",
    "ts": 1796717790.869,
+   "rank": "team"
+  },
+  {
+   "id": "202612081616427D10E82925A1B1B96D8E",
+   "handle": "reid1234567",
+   "name": "Susanna Reid",
+   "text": "hi everyone 🥰",
+   "ts": 1796717803.291,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208081654C9CC13E5A7B2422C75D1",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "and I refreshed browser and it still shows comments from before",
+   "ts": 1796717815.263,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081659060A711FE4D9D0DCAA00",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "You’re hot Jacob!!",
+   "ts": 1796717819.758,
    "rank": "team"
   }
  ]
