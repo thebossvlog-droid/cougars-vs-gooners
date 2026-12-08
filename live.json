@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T08:14:29.520317+00:00",
- "count": 207,
+ "generated_at": "2026-12-08T08:15:06.156907+00:00",
+ "count": 208,
  "comments": [
-  {
-   "id": "202612080808268805AA99447E2E2D92D1",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@a3a 🧡💛💜💛🧡",
-   "ts": 1796717306.83,
-   "rank": "team"
-  },
   {
    "id": "20261208080845FD8A3D60ADF3462D1E44",
    "handle": "effinkr",
@@ -322,6 +314,14 @@
    "name": "totalmess7 🥚🐥",
    "text": "I don't hear it",
    "ts": 1796717667.197,
+   "rank": "team"
+  },
+  {
+   "id": "20261208081455244E8402547DAADE295B",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚 Gawd I hope soooo!! Thank you for always being here with me.. we need each other❤️",
+   "ts": 1796717695.869,
    "rank": "team"
   }
  ]
