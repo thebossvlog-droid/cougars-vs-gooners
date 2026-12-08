@@ -1,9 +1,65 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-08T09:36:03.567238+00:00",
- "count": 564,
+ "generated_at": "2026-12-08T09:34:52.631888+00:00",
+ "count": 557,
  "comments": [
+  {
+   "id": "20261208171634F76E69F47F60EDBAC8C7",
+   "handle": "eva_mato1",
+   "name": "evaa001",
+   "text": "hello",
+   "ts": 1796721394.819,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091714EAA4014366F57BDCFE66",
+   "handle": "annielasley_ohbs68",
+   "name": "annielasley_ohbs68",
+   "text": "Hello 👋",
+   "ts": 1796721435.144,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091732B415D772DB6A6DDF18D4",
+   "handle": "plumbear420",
+   "name": "Plum",
+   "text": "I made him fall in love #skullacougar",
+   "ts": 1796721452.88,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091816A74254CD83211ADCD4F3",
+   "handle": "sherry.king593",
+   "name": "🦋Blue",
+   "text": "good morning",
+   "ts": 1796721497.111,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091835358B16C6017F45DF1C18",
+   "handle": "plumbear420",
+   "name": "Plum",
+   "text": "It’s the gagging sounds and don’t miss a drop",
+   "ts": 1796721516.175,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091903D632DAD04349E9CB72FF",
+   "handle": "annielasley_ohbs68",
+   "name": "annielasley_ohbs68",
+   "text": "It’s being on my knees with no hands 🙌🏼",
+   "ts": 1796721543.827,
+   "rank": "plain"
+  },
+  {
+   "id": "20261208091908BF358D8A53DE5EBF308E",
+   "handle": "l8_n_later",
+   "name": "🐝L8_n_later🐝🌟🐣",
+   "text": "Singing is good! ❤️Naughty is fun. 🎉 And funny! 🤣 xoxo",
+   "ts": 1796721548.511,
+   "rank": "plain"
+  },
   {
    "id": "20261208091928784C8D288D2C5F787129",
    "handle": "michelle.stan4",
@@ -266,62 +322,6 @@
    "name": "queen❤️alpha🌹1985",
    "text": "how are you",
    "ts": 1796722487.88,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120817350095BC6D8A60FB1DEA7993",
-   "handle": "queenalpha1985",
-   "name": "queen❤️alpha🌹1985",
-   "text": "I'm fine",
-   "ts": 1796722501.537,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208173501E8B23F1DCE4E8DA232CF",
-   "handle": "am.foundation",
-   "name": "AM Foundation",
-   "text": "some instruments sound",
-   "ts": 1796722501.817,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120817351069A97123065F37019C89",
-   "handle": "queenalpha1985",
-   "name": "queen❤️alpha🌹1985",
-   "text": "don't be sas",
-   "ts": 1796722511.247,
-   "rank": "plain"
-  },
-  {
-   "id": "20261208173514E0A19BC3F5889407B473",
-   "handle": "queenalpha1985",
-   "name": "queen❤️alpha🌹1985",
-   "text": "sad",
-   "ts": 1796722515.001,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081735251931F5360AEB6A2EDA31",
-   "handle": "queenalpha1985",
-   "name": "queen❤️alpha🌹1985",
-   "text": "Philippines",
-   "ts": 1796722526.179,
-   "rank": "plain"
-  },
-  {
-   "id": "202612081735356181A2D44D25B5B14E4D",
-   "handle": "tovinia.sammie",
-   "name": "N!@",
-   "text": "Watching all way from Solomon island 🇸🇧",
-   "ts": 1796722536.751,
-   "rank": "plain"
-  },
-  {
-   "id": "2026120817355392182000FDDC553CDD79",
-   "handle": "queenalpha1985",
-   "name": "queen❤️alpha🌹1985",
-   "text": "but I'm living Dubai",
-   "ts": 1796722554.051,
    "rank": "plain"
   }
  ]
