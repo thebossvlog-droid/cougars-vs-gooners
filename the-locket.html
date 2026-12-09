@@ -783,48 +783,135 @@
   /* ---------- her real voice: spoken clips made on Boss Bot's side ----------
      voice.json lists mp3 clips of the room's comments, made as real sound.
      The page just plays the files, so any phone or browser can hear her. */
-  var voiceMode = false, voicePrimed = false, voiceSeen = {}, voiceTimer = null;
-  var audioQ = [], audioPlaying = false, audioEl = null;
-  function playNextAudio(){
-    if(audioPlaying || !audioQ.length) return;
-    var clip = audioQ.shift();
-    audioPlaying = true;
-    try {
-      if(!audioEl) audioEl = new Audio();
-      audioEl.onended = function(){ audioPlaying = false; playNextAudio(); };
-      audioEl.onerror = function(){ audioPlaying = false; playNextAudio(); };
-      audioEl.src = clip.url + "?t=" + Date.now();
-      var pr = audioEl.play();
-      if(pr && pr.catch) pr.catch(function(){ audioPlaying = false; setTimeout(playNextAudio, 1500); });
-    } catch(e){ audioPlaying = false; }
+var VOICE_FRESH_MS = 90 * 1000;     // voice.json older than this = not trusted
+var CLIP_MAX_MS    = 20 * 1000;     // no clip may hold the line longer than this
+var QUEUE_MAX      = 6;
+
+var voiceMode = false, voicePrimed = false, voiceSeen = {}, voiceTimer = null;
+var audioQ = [], audioPlaying = false, audioEl = null, clipWatch = null;
+var needTap = false, tapBar = null;
+
+function getAudioEl(){
+  if(!audioEl){
+    audioEl = new Audio();
+    audioEl.setAttribute("playsinline", "");
+    audioEl.preload = "auto";
   }
-  function unlockAudio(){
-    /* The tap itself wakes the sound: one unlocked player, reused all night,
-       so the phone cannot refuse the clips that arrive later. */
-    try {
-      if(!audioEl) audioEl = new Audio();
-      audioEl.src = "voice/unlock.mp3";
-      var pr = audioEl.play();
-      if(pr && pr.catch) pr.catch(function(){});
-    } catch(e){}
-    if("speechSynthesis" in window){
-      try { speechSynthesis.speak(new SpeechSynthesisUtterance(" ")); } catch(e){}
+  return audioEl;
+}
+
+function showTapBar(show){
+  needTap = show;
+  if(!tapBar){
+    tapBar = document.createElement("button");
+    tapBar.type = "button";
+    tapBar.textContent = "Tap to hear her — your phone paused the sound";
+    tapBar.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;" +
+      "padding:18px;font-size:18px;border-radius:14px;border:2px solid #d4af37;" +
+      "background:#1a1208;color:#f5e6b8;display:none";
+    tapBar.addEventListener("click", function(){
+      unlockAudio();                 // runs inside the tap, so the phone allows it
+      showTapBar(false);
+      audioPlaying = false;
+      playNextAudio();
+    });
+    document.body.appendChild(tapBar);
+  }
+  tapBar.style.display = show ? "block" : "none";
+}
+
+function finishClip(){
+  clearTimeout(clipWatch);
+  audioPlaying = false;
+  playNextAudio();
+}
+
+function playNextAudio(){
+  if(audioPlaying || needTap || !audioQ.length) return;
+  var clip = audioQ.shift();
+  audioPlaying = true;
+  var el = getAudioEl();
+  el.onended = finishClip;
+  el.onerror = finishClip;
+  el.onloadedmetadata = function(){
+    // re-arm the watchdog to the clip's real length plus a margin
+    if(isFinite(el.duration) && el.duration > 0){
+      clearTimeout(clipWatch);
+      clipWatch = setTimeout(finishClip, Math.min(CLIP_MAX_MS, el.duration * 1000 + 4000));
     }
+  };
+  clearTimeout(clipWatch);
+  clipWatch = setTimeout(finishClip, CLIP_MAX_MS);
+  try {
+    el.src = clip.url;               // clip files are unique by id; no cache-buster needed
+    var pr = el.play();
+    if(pr && pr.catch) pr.catch(function(err){
+      clearTimeout(clipWatch);
+      audioPlaying = false;
+      if(err && err.name === "NotAllowedError"){
+        audioQ.unshift(clip);        // keep it, play it after the tap
+        showTapBar(true);
+      } else {
+        setTimeout(playNextAudio, 300);
+      }
+    });
+  } catch(e){ finishClip(); }
+  if("mediaSession" in navigator){
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: (clip.name || "The room") + ": " + (clip.text || ""),
+        artist: "The Locket — LIVE"
+      });
+    } catch(e){}
   }
-  function pollVoice(){
-    fetch("voice.json?t=" + Date.now(), { cache: "no-store" })
-      .then(function(r){ if(!r.ok) throw new Error("voice"); return r.json(); })
-      .then(function(v){
-        if(!v || !v.clips) return;
-        voiceMode = true;
-        var fresh = [];
-        v.clips.forEach(function(c){ if(c && c.id && !voiceSeen[c.id]){ voiceSeen[c.id] = 1; fresh.push(c); } });
-        if(!voicePrimed){ voicePrimed = true; return; } /* never play a backlog */
-        fresh.forEach(function(c){ if(audioQ.length < 4) audioQ.push(c); });
-        playNextAudio();
-      })
-      .catch(function(){});
+}
+
+function unlockAudio(){
+  /* Must be called directly inside a tap, before any await or fetch. */
+  try {
+    var el = getAudioEl();
+    el.src = "voice/unlock.mp3";
+    var pr = el.play();
+    if(pr && pr.catch) pr.catch(function(){});
+  } catch(e){}
+  if("speechSynthesis" in window){
+    try { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(" ")); } catch(e){}
   }
+  try { var c = audioCtx(); if(c && c.state === "suspended") c.resume(); } catch(e){}
+}
+
+function voiceIsFresh(v){
+  if(!v || !v.live || !v.generated_at) return false;
+  var t = Date.parse(v.generated_at);
+  return isFinite(t) && (Date.now() - t) < VOICE_FRESH_MS;
+}
+
+function pollVoice(){
+  fetch("voice.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function(r){ if(!r.ok) throw new Error("voice"); return r.json(); })
+    .then(function(v){
+      voiceMode = voiceIsFresh(v);   // stale clips no longer silence the fallback
+      if(!v || !v.clips) return;
+      var fresh = [];
+      v.clips.forEach(function(c){ if(c && c.id && !voiceSeen[c.id]){ voiceSeen[c.id] = 1; fresh.push(c); } });
+      if(!voicePrimed){ voicePrimed = true; return; }   // never play a backlog
+      if(!voiceMode) return;
+      fresh.forEach(function(c){
+        audioQ.push(c);
+        while(audioQ.length > QUEUE_MAX) audioQ.shift();  // drop oldest, stay current
+      });
+      playNextAudio();
+    })
+    .catch(function(){ voiceMode = false; });
+}
+
+document.addEventListener("visibilitychange", function(){
+  if(document.hidden || !liveOn) return;
+  poll(); pollVoice();
+  var el = getAudioEl();
+  if(audioPlaying && el.paused){ audioPlaying = false; }
+  if(audioQ.length && el.paused) playNextAudio();
+});
 
   /* ---------- the wall ---------- */
   function showComment(c){
@@ -875,11 +962,11 @@
       if(window._locketResume) clearInterval(window._locketResume);
       window._locketResume = setInterval(function(){ if("speechSynthesis" in window && speechSynthesis.paused) speechSynthesis.resume(); }, 4000);
       poll();
-      pollTimer = setInterval(function(){ if(!document.hidden) poll(); }, POLL_MS);
+      pollTimer = setInterval(poll, POLL_MS);
       voicePrimed = false; voiceSeen = {}; audioQ = []; audioPlaying = false;
       pollVoice();
       if(voiceTimer) clearInterval(voiceTimer);
-      voiceTimer = setInterval(function(){ if(!document.hidden) pollVoice(); }, 4000);
+      voiceTimer = setInterval(pollVoice, 3000);
     } else {
       liveBtn.textContent = "Listen LIVE \u2014 hear the room as it happens";
       liveNote.textContent = "When Jacob is live, tap and the room speaks here, in the moment. The Queens get their warm voices. A Gooner gets the voice he deserves.";
