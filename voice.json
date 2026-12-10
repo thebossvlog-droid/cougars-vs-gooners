@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T03:54:01Z",
+ "generated_at": "2026-12-10T04:35:45Z",
  "clips": [
-  {
-   "id": "2026120817424110F2A394A96B42A5FD05",
-   "name": "Nancy",
-   "handle": "___mrs.sam",
-   "text": "hi",
-   "rank": "plain",
-   "ts": 1796722961.703,
-   "url": "voice/2026120817424110F2A394A96B42A5FD05.mp3"
-  },
-  {
-   "id": "202612100333261F8A86172772E424E086",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "I'll open up my laptop give me a minute",
-   "rank": "team",
-   "ts": 1796873607.326,
-   "url": "voice/202612100333261F8A86172772E424E086.mp3"
-  },
-  {
-   "id": "202612100333370C79D553400CC228B9CD",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Amy 🌩️🩵 awww I love when you call me that",
-   "rank": "team",
-   "ts": 1796873617.639,
-   "url": "voice/202612100333370C79D553400CC228B9CD.mp3"
-  },
   {
    "id": "20261210033339FD26B30A3E38E72AF98B",
    "name": "Jennifer Armstrong❌️",
@@ -271,6 +244,33 @@
    "rank": "team",
    "ts": 1796874816.436,
    "url": "voice/20261210115335C1A13C4508B5F65E760E.mp3"
+  },
+  {
+   "id": "2026121004342454200B71E3C16128587D",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "I'm just letting you know",
+   "rank": "team",
+   "ts": 1796877264.926,
+   "url": "voice/2026121004342454200B71E3C16128587D.mp3"
+  },
+  {
+   "id": "20261210043433481B5B6B9275F12899FA",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "the count starts over",
+   "rank": "team",
+   "ts": 1796877274.559,
+   "url": "voice/20261210043433481B5B6B9275F12899FA.mp3"
+  },
+  {
+   "id": "20261210043444ECD69B47821F8D28A8C5",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "now it's back to zero",
+   "rank": "team",
+   "ts": 1796877285.154,
+   "url": "voice/20261210043444ECD69B47821F8D28A8C5.mp3"
   }
  ]
 }
