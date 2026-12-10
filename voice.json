@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T03:50:09Z",
+ "generated_at": "2026-12-10T03:51:05Z",
  "clips": [
-  {
-   "id": "20261208173442456A631B34461CE95F69",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "hi",
-   "rank": "plain",
-   "ts": 1796722482.925,
-   "url": "voice/20261208173442456A631B34461CE95F69.mp3"
-  },
-  {
-   "id": "20261208173447A597D8459098E9EDCEEA",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "how are you",
-   "rank": "plain",
-   "ts": 1796722487.88,
-   "url": "voice/20261208173447A597D8459098E9EDCEEA.mp3"
-  },
-  {
-   "id": "2026120817350095BC6D8A60FB1DEA7993",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "I'm fine",
-   "rank": "plain",
-   "ts": 1796722501.537,
-   "url": "voice/2026120817350095BC6D8A60FB1DEA7993.mp3"
-  },
-  {
-   "id": "20261208173501E8B23F1DCE4E8DA232CF",
-   "name": "AM Foundation",
-   "handle": "am.foundation",
-   "text": "some instruments sound",
-   "rank": "plain",
-   "ts": 1796722501.817,
-   "url": "voice/20261208173501E8B23F1DCE4E8DA232CF.mp3"
-  },
-  {
-   "id": "2026120817351069A97123065F37019C89",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "don't be sas",
-   "rank": "plain",
-   "ts": 1796722511.247,
-   "url": "voice/2026120817351069A97123065F37019C89.mp3"
-  },
   {
    "id": "20261208173514E0A19BC3F5889407B473",
    "name": "queen❤️alpha🌹1985",
@@ -271,6 +226,51 @@
    "rank": "team",
    "ts": 1796874581.029,
    "url": "voice/20261210034940DD9B35EB5A11EB273387.mp3"
+  },
+  {
+   "id": "202612100349503EA623A1CA21212D1C2E",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "sassy",
+   "rank": "team",
+   "ts": 1796874591.019,
+   "url": "voice/202612100349503EA623A1CA21212D1C2E.mp3"
+  },
+  {
+   "id": "20261210035000DC815616F0173625FE45",
+   "name": "Sassygirl81",
+   "handle": "user7753813615531",
+   "text": "Still after those cougars. I did not have a stroke",
+   "rank": "plain",
+   "ts": 1796874602.162,
+   "url": "voice/20261210035000DC815616F0173625FE45.mp3"
+  },
+  {
+   "id": "20261210035006055E615C4EDE5625F360",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "its talking to me right now",
+   "rank": "team",
+   "ts": 1796874607.076,
+   "url": "voice/20261210035006055E615C4EDE5625F360.mp3"
+  },
+  {
+   "id": "20261210035010D84F5ACD78E9F9263AD9",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "now it stopped",
+   "rank": "team",
+   "ts": 1796874611.996,
+   "url": "voice/20261210035010D84F5ACD78E9F9263AD9.mp3"
+  },
+  {
+   "id": "2026121003502363A58ABB5BB6AC269660",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "yes",
+   "rank": "team",
+   "ts": 1796874624.814,
+   "url": "voice/2026121003502363A58ABB5BB6AC269660.mp3"
   }
  ]
 }
