@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T06:18:02.386472+00:00",
- "count": 107,
+ "generated_at": "2026-12-10T06:18:53.155212+00:00",
+ "count": 110,
  "comments": [
-  {
-   "id": "2026121006040698DB5BB248FB902C2037",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "TITLE GIFTER 🌟",
-   "ts": 1796882646.613,
-   "rank": "team"
-  },
-  {
-   "id": "20261210060416F8C0ABC509C28B284164",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@𝓙𝓸𝓼𝓮 𝓰𝓸𝓶𝓮𝔃 okay!  so good to see you 🧡",
-   "ts": 1796882657.361,
-   "rank": "team"
-  },
-  {
-   "id": "2026121014051082B75F294CC8D93BC9E1",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "that's the extra on you babes..",
-   "ts": 1796882710.624,
-   "rank": "team"
-  },
   {
    "id": "202612101405196CCEE5AB774C576A37A4",
    "handle": "shereen_the_queen",
@@ -322,6 +298,30 @@
    "name": "Vix 🇳🇿 🥚 🐴",
    "text": "You of course",
    "ts": 1796883452.092,
+   "rank": "team"
+  },
+  {
+   "id": "202612101418158356A4B2D9CB7E3EAA26",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Did you restart",
+   "ts": 1796883495.88,
+   "rank": "team"
+  },
+  {
+   "id": "2026121006182743762009C30D662BF86D",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Vix 🇳🇿 🥚 🐴 yes",
+   "ts": 1796883507.976,
+   "rank": "team"
+  },
+  {
+   "id": "2026121014183131FC55A7CCC449631E1B",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Damnnnnn",
+   "ts": 1796883512.309,
    "rank": "team"
   }
  ]
