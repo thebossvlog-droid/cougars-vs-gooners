@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T06:18:53.155212+00:00",
- "count": 110,
+ "generated_at": "2026-12-10T06:19:37.691435+00:00",
+ "count": 113,
  "comments": [
-  {
-   "id": "202612101405196CCEE5AB774C576A37A4",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "rebalance babes",
-   "ts": 1796882720.204,
-   "rank": "team"
-  },
-  {
-   "id": "20261210140547ECCC97D0C2AA86377C5D",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "YES",
-   "ts": 1796882748.026,
-   "rank": "team"
-  },
-  {
-   "id": "2026121006061760D0E83BC7B2782C55D5",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "mouth on mike",
-   "ts": 1796882777.548,
-   "rank": "team"
-  },
   {
    "id": "2026121014064362944FD178E7576AC0ED",
    "handle": "shereen_the_queen",
@@ -322,6 +298,30 @@
    "name": "Vix 🇳🇿 🥚 🐴",
    "text": "Damnnnnn",
    "ts": 1796883512.309,
+   "rank": "team"
+  },
+  {
+   "id": "20261210141911156FEC6F998EF23640FE",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Nah I’m not worried about that I was saying damn cos it treated you worse after",
+   "ts": 1796883551.746,
+   "rank": "team"
+  },
+  {
+   "id": "20261210061918353AB8F2F079C52C8E9B",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Vix 🇳🇿 🥚 🐴 shereen came in.",
+   "ts": 1796883558.917,
+   "rank": "team"
+  },
+  {
+   "id": "202612100619255F6F95528536212CBA84",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Vix 🇳🇿 🥚 🐴 we moved up to 68",
+   "ts": 1796883565.47,
    "rank": "team"
   }
  ]
