@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:33:35.634530+00:00",
- "count": 475,
+ "generated_at": "2026-12-10T07:34:21.177338+00:00",
+ "count": 476,
  "comments": [
-  {
-   "id": "20261210152524AAC19A00F0F3DC6D032F",
-   "handle": "jenniferaveryreid",
-   "name": "JennyBabyGirl 🥚🐥",
-   "text": "just there playing the games",
-   "ts": 1796887524.777,
-   "rank": "plain"
-  },
   {
    "id": "2026121007252740648C4C36200433DA39",
    "handle": "hotnana0385",
@@ -323,6 +315,14 @@
    "text": "Work tomorrow!",
    "ts": 1796888011.529,
    "rank": "plain"
+  },
+  {
+   "id": "2026121015341845DF4BB96B0D65411F5F",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "true",
+   "ts": 1796888059.254,
+   "rank": "team"
   }
  ]
 }
