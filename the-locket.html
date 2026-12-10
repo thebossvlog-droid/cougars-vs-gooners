@@ -783,7 +783,7 @@
   /* ---------- her real voice: spoken clips made on Boss Bot's side ----------
      voice.json lists mp3 clips of the room's comments, made as real sound.
      The page just plays the files, so any phone or browser can hear her. */
-var VOICE_FRESH_MS = 90 * 1000;     // voice.json older than this = not trusted
+var VOICE_FRESH_MS = 6 * 60 * 1000;     // voice.json older than this = not trusted
 var CLIP_MAX_MS    = 20 * 1000;     // no clip may hold the line longer than this
 var QUEUE_MAX      = 6;
 
@@ -880,30 +880,51 @@ function unlockAudio(){
   try { var c = audioCtx(); if(c && c.state === "suspended") c.resume(); } catch(e){}
 }
 
+function clipTime(c){ var t = Number(c && c.ts); return isFinite(t) ? (t > 1e12 ? t : t * 1000) : 0; }
 function voiceIsFresh(v){
-  if(!v || !v.live || !v.generated_at) return false;
-  var t = Date.parse(v.generated_at);
-  return isFinite(t) && (Date.now() - t) < VOICE_FRESH_MS;
+  /* GitHub Pages can lag a minute or two behind, so judge by the newest
+     clip OR the file time, with a wide window. */
+  if(!v || !v.live) return false;
+  var t = Date.parse(v.generated_at) || 0;
+  (v.clips || []).forEach(function(c){ t = Math.max(t, clipTime(c)); });
+  return (Date.now() - t) < VOICE_FRESH_MS;
 }
 
 function pollVoice(){
   fetch("voice.json?t=" + Date.now(), { cache: "no-store" })
     .then(function(r){ if(!r.ok) throw new Error("voice"); return r.json(); })
     .then(function(v){
-      voiceMode = voiceIsFresh(v);   // stale clips no longer silence the fallback
+      voiceMode = voiceIsFresh(v);
       if(!v || !v.clips) return;
       var fresh = [];
       v.clips.forEach(function(c){ if(c && c.id && !voiceSeen[c.id]){ voiceSeen[c.id] = 1; fresh.push(c); } });
       if(!voicePrimed){ voicePrimed = true; return; }   // never play a backlog
-      if(!voiceMode) return;
       fresh.forEach(function(c){
+        var age = Date.now() - clipTime(c);
+        if(clipTime(c) && age > VOICE_FRESH_MS) return;  // only skip truly old clips
         audioQ.push(c);
         while(audioQ.length > QUEUE_MAX) audioQ.shift();  // drop oldest, stay current
       });
       playNextAudio();
     })
-    .catch(function(){ voiceMode = false; });
+    .catch(function(){ /* one failed fetch is not a reason to go silent; try again in 3 s */ });
 }
+
+/* Keep the screen awake while listening: a locked phone stops the page. */
+var wakeLock = null;
+function keepAwake(){
+  if(!liveOn || document.hidden || !("wakeLock" in navigator)) return;
+  try { navigator.wakeLock.request("screen").then(function(w){ wakeLock = w; }).catch(function(){}); } catch(e){}
+}
+document.addEventListener("visibilitychange", keepAwake);
+
+/* Safety net: if the player ever gets stuck, kick it every 5 s. */
+setInterval(function(){
+  if(!liveOn) return;
+  var el = getAudioEl();
+  if(audioPlaying && el.paused && !needTap && el.readyState >= 2 && el.currentTime > 0){ finishClip(); }
+  if(!audioPlaying && audioQ.length) playNextAudio();
+}, 5000);
 
 document.addEventListener("visibilitychange", function(){
   if(document.hidden || !liveOn) return;
@@ -967,7 +988,9 @@ document.addEventListener("visibilitychange", function(){
       pollVoice();
       if(voiceTimer) clearInterval(voiceTimer);
       voiceTimer = setInterval(pollVoice, 3000);
+      keepAwake();
     } else {
+      if(wakeLock){ try { wakeLock.release(); } catch(e){} wakeLock = null; }
       liveBtn.textContent = "Listen LIVE \u2014 hear the room as it happens";
       liveNote.textContent = "When Jacob is live, tap and the room speaks here, in the moment. The Queens get their warm voices. A Gooner gets the voice he deserves.";
       if(pollTimer){ clearInterval(pollTimer); pollTimer = null; }
