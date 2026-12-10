@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T03:34:32Z",
+ "generated_at": "2026-12-10T03:40:24Z",
  "clips": [
-  {
-   "id": "20261208172643D8E281F2297D9DBEEC69",
-   "name": "sherlyn jan cena☆",
-   "handle": "jancena793",
-   "text": "mashallah",
-   "rank": "plain",
-   "ts": 1796722004.305,
-   "url": "voice/20261208172643D8E281F2297D9DBEEC69.mp3"
-  },
-  {
-   "id": "20261208172705A7EC9175234AFBEC7D76",
-   "name": "sherlyn jan cena☆",
-   "handle": "jancena793",
-   "text": "shout out idol",
-   "rank": "plain",
-   "ts": 1796722026.052,
-   "url": "voice/20261208172705A7EC9175234AFBEC7D76.mp3"
-  },
-  {
-   "id": "2026120809283786BB0FCB8BAA84DFA229",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "I’m 18 😇😇",
-   "rank": "plain",
-   "ts": 1796722117.496,
-   "url": "voice/2026120809283786BB0FCB8BAA84DFA229.mp3"
-  },
   {
    "id": "20261208172915B11D8D011986E5C2D2B7",
    "name": "KETRAH ♥️",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796873620.206,
    "url": "voice/20261210033339FD26B30A3E38E72AF98B.mp3"
+  },
+  {
+   "id": "202612101139094EA21D830D4983312D6E",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Spoil girl",
+   "rank": "team",
+   "ts": 1796873950.126,
+   "url": "voice/202612101139094EA21D830D4983312D6E.mp3"
+  },
+  {
+   "id": "20261210033935B6A5D74731904C29FEEF",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "noone cares Lil girl",
+   "rank": "team",
+   "ts": 1796873976.455,
+   "url": "voice/20261210033935B6A5D74731904C29FEEF.mp3"
+  },
+  {
+   "id": "202612100340049C0B6BF4D314662514A0",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "tt mutes me",
+   "rank": "team",
+   "ts": 1796874004.618,
+   "url": "voice/202612100340049C0B6BF4D314662514A0.mp3"
   }
  ]
 }
