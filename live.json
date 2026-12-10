@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:29:40.834185+00:00",
- "count": 462,
+ "generated_at": "2026-12-10T07:30:27.188913+00:00",
+ "count": 464,
  "comments": [
-  {
-   "id": "20261210072315FC31472EEF467633A2C1",
-   "handle": "hotnana0385",
-   "name": "HotNana0385",
-   "text": "julie.com I did it for the email",
-   "ts": 1796887396.524,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210152330EFEB4E4F38C2E06AA34F",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "mine needs to be more feminine",
-   "ts": 1796887410.656,
-   "rank": "team"
-  },
   {
    "id": "2026121007233511E84D472D5B203412A4",
    "handle": "hotnana0385",
@@ -322,6 +306,22 @@
    "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
    "text": "I don’t",
    "ts": 1796887773.376,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210072945D96459F27CA54C349A04",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "Hahah",
+   "ts": 1796887786.054,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210073002C083004EA22B4B358022",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "Weird stuff",
+   "ts": 1796887803.148,
    "rank": "plain"
   }
  ]
