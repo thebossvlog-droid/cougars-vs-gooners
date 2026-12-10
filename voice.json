@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:22:07Z",
+ "generated_at": "2026-12-10T07:23:01Z",
  "clips": [
-  {
-   "id": "20261210043433481B5B6B9275F12899FA",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "the count starts over",
-   "rank": "team",
-   "ts": 1796877274.559,
-   "url": "voice/20261210043433481B5B6B9275F12899FA.mp3"
-  },
-  {
-   "id": "20261210043444ECD69B47821F8D28A8C5",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "now it's back to zero",
-   "rank": "team",
-   "ts": 1796877285.154,
-   "url": "voice/20261210043444ECD69B47821F8D28A8C5.mp3"
-  },
-  {
-   "id": "202612100435084E117691CF322628EB8F",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "I didn't know it could be on a timer",
-   "rank": "team",
-   "ts": 1796877309.352,
-   "url": "voice/202612100435084E117691CF322628EB8F.mp3"
-  },
   {
    "id": "20261210043534F88E44CE8AE8F22D86FF",
    "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796887290.254,
    "url": "voice/2026121015212964DCBD5635F3DB4194E0.mp3"
+  },
+  {
+   "id": "2026121007214240F4C90D568B75349AFD",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Bougie not country bumpkin 🤣",
+   "rank": "team",
+   "ts": 1796887303.047,
+   "url": "voice/2026121007214240F4C90D568B75349AFD.mp3"
+  },
+  {
+   "id": "202612101521517D8310B6CFFC1638AA37",
+   "name": "Trix👩",
+   "handle": "trixieterrado7",
+   "text": "I hope you’re doing well today",
+   "rank": "plain",
+   "ts": 1796887311.833,
+   "url": "voice/202612101521517D8310B6CFFC1638AA37.mp3"
+  },
+  {
+   "id": "20261210152154A8D78614B1369540A298",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "I am but I don't have an ocher",
+   "rank": "team",
+   "ts": 1796887315.034,
+   "url": "voice/20261210152154A8D78614B1369540A298.mp3"
   }
  ]
 }
