@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:43:51.529787+00:00",
- "count": 517,
+ "generated_at": "2026-12-10T07:45:03.101455+00:00",
+ "count": 520,
  "comments": [
-  {
-   "id": "202612101534391812E16DDF52576B6A06",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "safe space",
-   "ts": 1796888079.536,
-   "rank": "team"
-  },
-  {
-   "id": "202612101534541A431EDA200D6B6E61FF",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "we i did",
-   "ts": 1796888094.902,
-   "rank": "team"
-  },
-  {
-   "id": "202612101535001A431EDA200D6B6E63A4",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "well i did",
-   "ts": 1796888101.276,
-   "rank": "team"
-  },
   {
    "id": "20261210153621ED927337B60AE26B7B9C",
    "handle": "shereen_the_queen",
@@ -322,6 +298,30 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "@❤️Shereen❤️ 🥚🇦🇺👠 yess 💋💋",
    "ts": 1796888621.802,
+   "rank": "team"
+  },
+  {
+   "id": "20261210154409247A6C60ABD9C96B541D",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "love love love Bos",
+   "ts": 1796888649.64,
+   "rank": "team"
+  },
+  {
+   "id": "202612101544239EA9AB2D90EDC9370B2F",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 lov love sis",
+   "ts": 1796888664.205,
+   "rank": "team"
+  },
+  {
+   "id": "2026121007443374D7E3D66F9D152F2125",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "cougarcrusade.com",
+   "ts": 1796888674.158,
    "rank": "team"
   }
  ]
