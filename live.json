@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:32:01.186678+00:00",
- "count": 467,
+ "generated_at": "2026-12-10T07:32:48.142241+00:00",
+ "count": 469,
  "comments": [
-  {
-   "id": "20261210072345535474FE3EE5E1346842",
-   "handle": "hotnana0385",
-   "name": "HotNana0385",
-   "text": "I'll look",
-   "ts": 1796887426.367,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101524048ED404E0C0734269D6E1",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "oh Messy",
-   "ts": 1796887445.334,
-   "rank": "team"
-  },
   {
    "id": "202612101524070EA0A7E28B6A646BFFC8",
    "handle": "shereen_the_queen",
@@ -323,6 +307,22 @@
    "text": "My house is on 66 but feels cold",
    "ts": 1796887897.342,
    "rank": "plain"
+  },
+  {
+   "id": "2026121015321146E6C94E7ED931425DDF",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "I love it",
+   "ts": 1796887932.306,
+   "rank": "team"
+  },
+  {
+   "id": "20261210153244F84358E9680BA86B06E8",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "I love it too",
+   "ts": 1796887965.262,
+   "rank": "team"
   }
  ]
 }
