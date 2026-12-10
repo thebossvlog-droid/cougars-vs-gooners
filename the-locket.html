@@ -622,7 +622,7 @@
      and she sits quiet, reading only the live chat. */
 
   var FEED_URL = "live.json";
-  var POLL_MS = 4000;
+  var POLL_MS = 2000;   /* LOCKET v3 (Dec 10, Jacob’s direct order): read ALL of the comments, ~2s polling and cadence, nothing dropped */
 
   var wallEl = document.getElementById("wall");
   var moreBtn = document.getElementById("moreBtn");
@@ -706,7 +706,7 @@
       .catch(function(){ applyGate("unknown"); });
   }
   watchFeed();
-  setInterval(function(){ if(!document.hidden) watchFeed(); }, 20000);
+  setInterval(function(){ if(!document.hidden) watchFeed(); }, 2000);
 
   /* ---------- voices by rank ---------- */
   var voices = [];
@@ -761,9 +761,9 @@
     var u = new SpeechSynthesisUtterance((item.name || item.handle) + " says: " + clean.slice(0, 220));
     var v = pickVoice(item.rank);
     if(v) u.voice = v;
-    if(item.rank === "team"){ u.pitch = 1.08; u.rate = 0.98; }
+    if(item.rank === "team"){ u.pitch = 1.08; u.rate = 1.06; }
     else if(item.rank === "gooner"){ u.pitch = 0.55; u.rate = 0.92; }
-    else { u.pitch = 1.0; u.rate = 1.0; }
+    else { u.pitch = 1.0; u.rate = 1.12; }
     speakingNow = true;
     clearTimeout(speakNext._t);
     speakNext._t = setTimeout(function(){ speakingNow = false; speakNext(); }, 25000);
@@ -774,7 +774,7 @@
   }
   function enqueueSpeak(c){
     if(!("speechSynthesis" in window)) return;
-    if(speechQ.length >= 3) return; /* too far behind: it still shows on the wall */
+    /* v3: every comment gets read; the speech queue is never trimmed */
     speechQ.push(c);
     speakNext();
   }
@@ -831,6 +831,7 @@ function playNextAudio(){
   var clip = audioQ.shift();
   audioPlaying = true;
   var el = getAudioEl();
+  el.playbackRate = audioQ.length >= 4 ? 1.25 : 1.0;   /* v3: a long backlog is worked through a touch faster, never skipped */
   el.onended = finishClip;
   el.onerror = finishClip;
   el.onloadedmetadata = function(){
@@ -852,7 +853,7 @@ function playNextAudio(){
         audioQ.unshift(clip);        // keep it, play it after the tap
         showTapBar(true);
       } else {
-        setTimeout(playNextAudio, 300);
+        setTimeout(playNextAudio, 50);
       }
     });
   } catch(e){ finishClip(); }
@@ -898,16 +899,16 @@ function pollVoice(){
       if(!v || !v.clips) return;
       var fresh = [];
       v.clips.forEach(function(c){ if(c && c.id && !voiceSeen[c.id]){ voiceSeen[c.id] = 1; fresh.push(c); } });
-      if(!voicePrimed){ voicePrimed = true; return; }   // never play a backlog
+      voicePrimed = true;   /* v3: even the clips already waiting get read, in order */
+      fresh.sort(function(a, b){ return clipTime(a) - clipTime(b); });
       fresh.forEach(function(c){
         var age = Date.now() - clipTime(c);
         if(clipTime(c) && age > VOICE_FRESH_MS) return;  // only skip truly old clips
-        audioQ.push(c);
-        while(audioQ.length > QUEUE_MAX) audioQ.shift();  // drop oldest, stay current
+        audioQ.push(c);   /* v3: nothing is dropped; the whole room gets read, in order */
       });
       playNextAudio();
     })
-    .catch(function(){ /* one failed fetch is not a reason to go silent; try again in 3 s */ });
+    .catch(function(){ /* one failed fetch is not a reason to go silent; try again in 2 s */ });
 }
 
 /* Keep the screen awake while listening: a locked phone stops the page. */
@@ -924,7 +925,7 @@ setInterval(function(){
   var el = getAudioEl();
   if(audioPlaying && el.paused && !needTap && el.readyState >= 2 && el.currentTime > 0){ finishClip(); }
   if(!audioPlaying && audioQ.length) playNextAudio();
-}, 5000);
+}, 2000);
 
 document.addEventListener("visibilitychange", function(){
   if(document.hidden || !liveOn) return;
@@ -959,7 +960,11 @@ document.addEventListener("visibilitychange", function(){
         });
         if(!primed){
           primed = true;
-          fresh.slice(-5).forEach(showComment); /* show the latest few, never speak a backlog */
+          fresh.slice(-5).forEach(showComment); /* the wall shows the latest few */
+          /* v3: if the clips are not carrying her voice, the phone voice reads
+             the waiting comments too, once it is clear the clips are stale */
+          var backlog = fresh.slice();
+          setTimeout(function(){ if(liveOn && !voiceMode) backlog.forEach(enqueueSpeak); }, 2500);
           return;
         }
         fresh.forEach(function(c){
@@ -987,7 +992,7 @@ document.addEventListener("visibilitychange", function(){
       voicePrimed = false; voiceSeen = {}; audioQ = []; audioPlaying = false;
       pollVoice();
       if(voiceTimer) clearInterval(voiceTimer);
-      voiceTimer = setInterval(pollVoice, 3000);
+      voiceTimer = setInterval(pollVoice, 2000);
       keepAwake();
     } else {
       if(wakeLock){ try { wakeLock.release(); } catch(e){} wakeLock = null; }
