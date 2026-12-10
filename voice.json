@@ -1,6 +1,6 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:40:58Z",
+ "generated_at": "2026-12-10T07:42:30Z",
  "clips": [
   {
    "id": "20261210043534F88E44CE8AE8F22D86FF",
@@ -973,6 +973,60 @@
    "rank": "team",
    "ts": 1796888429.549,
    "url": "voice/202612100740298F7564A0DC0FB2350EFA.mp3"
+  },
+  {
+   "id": "2026121015404845AED12BB37AB86D7A91",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "no you dont sound like that Vixy",
+   "rank": "team",
+   "ts": 1796888448.922,
+   "url": "voice/2026121015404845AED12BB37AB86D7A91.mp3"
+  },
+  {
+   "id": "202612101541011C2A760B3CCF46686A07",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "so much better",
+   "rank": "team",
+   "ts": 1796888462.146,
+   "url": "voice/202612101541011C2A760B3CCF46686A07.mp3"
+  },
+  {
+   "id": "20261210154112B79E23DD758D4A446635",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Load faster",
+   "rank": "team",
+   "ts": 1796888472.819,
+   "url": "voice/20261210154112B79E23DD758D4A446635.mp3"
+  },
+  {
+   "id": "20261210154112E4FC9B205D029969C46B",
+   "name": "🇨🇦Rachel🇨🇦",
+   "handle": "candadiangirlrachel",
+   "text": "Hey boss! How's your night.",
+   "rank": "plain",
+   "ts": 1796888473.678,
+   "url": "voice/20261210154112E4FC9B205D029969C46B.mp3"
+  },
+  {
+   "id": "202612101541521306913C0C600439F249",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "I love the boxes",
+   "rank": "team",
+   "ts": 1796888513.18,
+   "url": "voice/202612101541521306913C0C600439F249.mp3"
+  },
+  {
+   "id": "202612101541596BA7CCA53BFDEC41A2AB",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "lets do this more",
+   "rank": "team",
+   "ts": 1796888519.896,
+   "url": "voice/202612101541596BA7CCA53BFDEC41A2AB.mp3"
   }
  ]
 }
