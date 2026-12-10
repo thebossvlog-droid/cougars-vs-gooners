@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:20:54.065205+00:00",
- "count": 409,
+ "generated_at": "2026-12-10T07:21:40.934055+00:00",
+ "count": 415,
  "comments": [
-  {
-   "id": "2026121007135818B85646DB3A7632E552",
-   "handle": "josegomez._.06",
-   "name": "𝓙𝓸𝓼𝓮 𝓰𝓸𝓶𝓮𝔃",
-   "text": "Her phone died",
-   "ts": 1796886839.018,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100714088ADE1687327BF5341FDC",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Nice to see you guys",
-   "ts": 1796886849.018,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210151418345D0547671F92381403",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "🤣🤣🤣🤣",
-   "ts": 1796886858.811,
-   "rank": "team"
-  },
-  {
-   "id": "202612100714189FB4F4F03388BB33AEF9",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "lol",
-   "ts": 1796886859.295,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007143144193AB1079DB934387B",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I’m sleeping with Betty",
-   "ts": 1796886872.079,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210071445F55CA85A7B9B753271C6",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "She my Pomeranian",
-   "ts": 1796886886.635,
-   "rank": "plain"
-  },
   {
    "id": "202612101515022234150AF13EE4613F32",
    "handle": "nzvicki",
@@ -322,6 +274,54 @@
    "name": "Durrani",
    "text": "I need gf",
    "ts": 1796887247.437,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121015205730762B5E7D52F740B06D",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "me either",
+   "ts": 1796887258.334,
+   "rank": "team"
+  },
+  {
+   "id": "20261210072113957CEA00148D9E342AA8",
+   "handle": "hotnana0385",
+   "name": "HotNana0385",
+   "text": "hey",
+   "ts": 1796887274.31,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101521156724295161A17B6A1111",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "omg so Australian",
+   "ts": 1796887276.16,
+   "rank": "team"
+  },
+  {
+   "id": "2026121007212019196A2D9C30C0338230",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "And Julie’s voice needs to be more sassy",
+   "ts": 1796887280.934,
+   "rank": "team"
+  },
+  {
+   "id": "20261210152122D9CA648FA74B1E690163",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "🤣🤣🤣🤣🤣",
+   "ts": 1796887283.175,
+   "rank": "team"
+  },
+  {
+   "id": "2026121015212964DCBD5635F3DB4194E0",
+   "handle": "shahab.khan.durrani7",
+   "name": "Durrani",
+   "text": "I need gf anyone here",
+   "ts": 1796887290.254,
    "rank": "plain"
   }
  ]
