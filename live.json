@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:39:04.434760+00:00",
- "count": 495,
+ "generated_at": "2026-12-10T07:40:39.367516+00:00",
+ "count": 501,
  "comments": [
-  {
-   "id": "20261210072829B690CC2F98840A349090",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Vix 🇳🇿 🥚 🐴 haha right? I just got home.. wide awake",
-   "ts": 1796887710.346,
-   "rank": "team"
-  },
-  {
-   "id": "20261210072858C855DED131B6D0359580",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Someone told me Los is married. Is that true?",
-   "ts": 1796887739.343,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100728592F26D22423FB60338A7C",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Im jumpin in shower",
-   "ts": 1796887740.275,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007292211563758291EAE360EA5",
-   "handle": "charlotteladigole",
-   "name": "Charlotte Ladigo",
-   "text": "he'll",
-   "ts": 1796887762.682,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007292346319B461D1845322D0A",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "No",
-   "ts": 1796887763.473,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007293217AC91F4505132334694",
-   "handle": "charlotteladigole",
-   "name": "Charlotte Ladigo",
-   "text": "hello",
-   "ts": 1796887772.843,
-   "rank": "plain"
-  },
   {
    "id": "2026121007293258173FF3A05F9633FBCE",
    "handle": "stevieisme2",
@@ -323,6 +275,54 @@
    "text": "Cave City Arkansas where I live currently",
    "ts": 1796888337.453,
    "rank": "plain"
+  },
+  {
+   "id": "20261210153956C07E6D4CC793E86D0CA7",
+   "handle": "prosserlinds",
+   "name": "linds✨👎🏽",
+   "text": "Hii total",
+   "ts": 1796888397.363,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210154011B7B1F99AE7979741F841",
+   "handle": "prosserlinds",
+   "name": "linds✨👎🏽",
+   "text": "How u been",
+   "ts": 1796888411.829,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121007401143FB08DDB7D68E2EBE12",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@linds✨👎🏽 🧡💛💜",
+   "ts": 1796888412.126,
+   "rank": "team"
+  },
+  {
+   "id": "20261210154017A1CBC2C72C344961DBC1",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "🤣🤣🤣. Do I sound like that",
+   "ts": 1796888418.511,
+   "rank": "team"
+  },
+  {
+   "id": "2026121007402804A28B98507AF22DEBE1",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@linds✨👎🏽 busy,busy hru?",
+   "ts": 1796888428.65,
+   "rank": "team"
+  },
+  {
+   "id": "202612100740298F7564A0DC0FB2350EFA",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I love it!!",
+   "ts": 1796888429.549,
+   "rank": "team"
   }
  ]
 }
