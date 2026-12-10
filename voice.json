@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T03:51:05Z",
+ "generated_at": "2026-12-10T03:52:02Z",
  "clips": [
-  {
-   "id": "20261208173514E0A19BC3F5889407B473",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "sad",
-   "rank": "plain",
-   "ts": 1796722515.001,
-   "url": "voice/20261208173514E0A19BC3F5889407B473.mp3"
-  },
-  {
-   "id": "202612081735251931F5360AEB6A2EDA31",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "Philippines",
-   "rank": "plain",
-   "ts": 1796722526.179,
-   "url": "voice/202612081735251931F5360AEB6A2EDA31.mp3"
-  },
-  {
-   "id": "202612081735356181A2D44D25B5B14E4D",
-   "name": "N!@",
-   "handle": "tovinia.sammie",
-   "text": "Watching all way from Solomon island 🇸🇧",
-   "rank": "plain",
-   "ts": 1796722536.751,
-   "url": "voice/202612081735356181A2D44D25B5B14E4D.mp3"
-  },
   {
    "id": "2026120817355392182000FDDC553CDD79",
    "name": "queen❤️alpha🌹1985",
@@ -271,6 +244,33 @@
    "rank": "team",
    "ts": 1796874624.814,
    "url": "voice/2026121003502363A58ABB5BB6AC269660.mp3"
+  },
+  {
+   "id": "20261210035100693A76E49658F622E19D",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "its slow",
+   "rank": "team",
+   "ts": 1796874661.491,
+   "url": "voice/20261210035100693A76E49658F622E19D.mp3"
+  },
+  {
+   "id": "202612100351067A5D30DF3E41A32BA2DF",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "TM egg chick",
+   "rank": "team",
+   "ts": 1796874666.926,
+   "url": "voice/202612100351067A5D30DF3E41A32BA2DF.mp3"
+  },
+  {
+   "id": "20261210035110F7BF9CBE5A522A267656",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "and its calling me chicken",
+   "rank": "team",
+   "ts": 1796874670.931,
+   "url": "voice/20261210035110F7BF9CBE5A522A267656.mp3"
   }
  ]
 }
