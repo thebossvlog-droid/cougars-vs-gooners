@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:16:58.458432+00:00",
- "count": 390,
+ "generated_at": "2026-12-10T07:17:46.961523+00:00",
+ "count": 393,
  "comments": [
-  {
-   "id": "202612100708339C7EF95DE7F39C350025",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Haha",
-   "ts": 1796886513.588,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007084518C3A8F3313B7533FBDF",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I need a treadmill",
-   "ts": 1796886525.966,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101509080F6B8BB89C41146C7572",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "how do we grow",
-   "ts": 1796886548.669,
-   "rank": "team"
-  },
   {
    "id": "202612100709205B6EB8A0F257B33A5B5E",
    "handle": "stevieisme2",
@@ -322,6 +298,30 @@
    "name": "vallentine sanchez",
    "text": "I like uu",
    "ts": 1796887011.278,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121007170081EDC2EF9B2BFB2F1C3B",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Haha funny 🤪😱🤣🤣",
+   "ts": 1796887020.731,
+   "rank": "team"
+  },
+  {
+   "id": "202612100717326EBC75FC9EB459347E6B",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Im regretting alll the emoji’s in my name now 😒🤣",
+   "ts": 1796887053.244,
+   "rank": "team"
+  },
+  {
+   "id": "20261210071738FDB670B4D1C6A435E224",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "Chat gpt also gave me a numerical reading on my name and birthday",
+   "ts": 1796887058.473,
    "rank": "plain"
   }
  ]
