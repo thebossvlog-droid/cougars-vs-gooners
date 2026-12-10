@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:47:49.585416+00:00",
- "count": 539,
+ "generated_at": "2026-12-10T07:48:36.758325+00:00",
+ "count": 543,
  "comments": [
-  {
-   "id": "2026121007402804A28B98507AF22DEBE1",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@linds✨👎🏽 busy,busy hru?",
-   "ts": 1796888428.65,
-   "rank": "team"
-  },
-  {
-   "id": "202612100740298F7564A0DC0FB2350EFA",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "I love it!!",
-   "ts": 1796888429.549,
-   "rank": "team"
-  },
-  {
-   "id": "2026121015404845AED12BB37AB86D7A91",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "no you dont sound like that Vixy",
-   "ts": 1796888448.922,
-   "rank": "team"
-  },
-  {
-   "id": "202612101541011C2A760B3CCF46686A07",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "so much better",
-   "ts": 1796888462.146,
-   "rank": "team"
-  },
   {
    "id": "20261210154106E2EB665B65B61B40D056",
    "handle": "nzvicki",
@@ -323,6 +291,38 @@
    "text": "Suuureee",
    "ts": 1796888858.084,
    "rank": "plain"
+  },
+  {
+   "id": "202612101548016CED13192BFF186D3456",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "He did build it. We’ve been watching",
+   "ts": 1796888882.008,
+   "rank": "team"
+  },
+  {
+   "id": "2026121015480881984EB36BD6C26AA600",
+   "handle": "prosserlinds",
+   "name": "linds✨👎🏽",
+   "text": "I came here for totalmess",
+   "ts": 1796888888.722,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121015481801FB84392034FF3AA5D2",
+   "handle": "mom.shan17",
+   "name": "🇰🇪🇰🇪mom shan🇰🇪🇰🇪",
+   "text": "hello",
+   "ts": 1796888899.449,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210154825DAE8FF2CADE2093FC3FD",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Loves",
+   "ts": 1796888905.438,
+   "rank": "team"
   }
  ]
 }
