@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:24:10.263184+00:00",
- "count": 428,
+ "generated_at": "2026-12-10T07:24:51.118019+00:00",
+ "count": 434,
  "comments": [
-  {
-   "id": "20261210151634FBD85AA640E0113E863E",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "🤣🤣🤣🤣",
-   "ts": 1796886994.871,
-   "rank": "team"
-  },
-  {
-   "id": "20261210151650833CE8E28BF5EE2E3153",
-   "handle": "vallentine.sanchez",
-   "name": "vallentine sanchez",
-   "text": "I like uu",
-   "ts": 1796887011.278,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007170081EDC2EF9B2BFB2F1C3B",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Haha funny 🤪😱🤣🤣",
-   "ts": 1796887020.731,
-   "rank": "team"
-  },
-  {
-   "id": "202612100717326EBC75FC9EB459347E6B",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Im regretting alll the emoji’s in my name now 😒🤣",
-   "ts": 1796887053.244,
-   "rank": "team"
-  },
-  {
-   "id": "20261210071738FDB670B4D1C6A435E224",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Chat gpt also gave me a numerical reading on my name and birthday",
-   "ts": 1796887058.473,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100717529DA21EBC857CB632D318",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Yeah like 10-15 minutes behind",
-   "ts": 1796887073.109,
-   "rank": "team"
-  },
   {
    "id": "20261210071805F9B1EF796865F134D198",
    "handle": "stevieisme2",
@@ -323,6 +275,54 @@
    "text": "I'll look",
    "ts": 1796887426.367,
    "rank": "plain"
+  },
+  {
+   "id": "202612101524048ED404E0C0734269D6E1",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "oh Messy",
+   "ts": 1796887445.334,
+   "rank": "team"
+  },
+  {
+   "id": "202612101524070EA0A7E28B6A646BFFC8",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "lol",
+   "ts": 1796887447.79,
+   "rank": "team"
+  },
+  {
+   "id": "202612100724113188FAC48AAAA1334624",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "🌀",
+   "ts": 1796887452.165,
+   "rank": "plain"
+  },
+  {
+   "id": "202612100724200C1A187DC4B1DA358626",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Is everyone decorated for Christmas?",
+   "ts": 1796887461.608,
+   "rank": "team"
+  },
+  {
+   "id": "202612100724329A56B8301DF85F341066",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "But that may be too deep of a conversation for tonight",
+   "ts": 1796887473.638,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101524428F58BE535DD23F64FBCE",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I’m not :(",
+   "ts": 1796887482.913,
+   "rank": "team"
   }
  ]
 }
