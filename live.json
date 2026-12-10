@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T06:19:37.691435+00:00",
- "count": 113,
+ "generated_at": "2026-12-10T06:20:28.469223+00:00",
+ "count": 117,
  "comments": [
-  {
-   "id": "2026121014064362944FD178E7576AC0ED",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "you always sound great babes",
-   "ts": 1796882804.017,
-   "rank": "team"
-  },
-  {
-   "id": "202612101407458C280859B0CEDD660D25",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "just like you babes",
-   "ts": 1796882865.668,
-   "rank": "team"
-  },
-  {
-   "id": "202612100607480E45D420CF5B5A2BD62D",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "again",
-   "ts": 1796882869.271,
-   "rank": "team"
-  },
-  {
-   "id": "20261210060825534D5A2D502C0F2C89FA",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "hit me baby one more time 🎵🎵",
-   "ts": 1796882906.326,
-   "rank": "team"
-  },
   {
    "id": "20261210060831AABF259265D19F2B5946",
    "handle": "totalmess7",
@@ -322,6 +290,38 @@
    "name": "totalmess7 🥚🐥",
    "text": "@Vix 🇳🇿 🥚 🐴 we moved up to 68",
    "ts": 1796883565.47,
+   "rank": "team"
+  },
+  {
+   "id": "20261210141948BF88EC9F76DB8A688C3F",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@totalmess7 🥚🐥 awesome that we can now play",
+   "ts": 1796883588.523,
+   "rank": "team"
+  },
+  {
+   "id": "20261210142005F093725D61E71661AED0",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@totalmess7 🥚🐥 yay shereen ❤️ damn that I kissed her too",
+   "ts": 1796883605.515,
+   "rank": "team"
+  },
+  {
+   "id": "202612100620222BCF5793C81CAD2CF8BF",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Vix 🇳🇿 🥚 🐴 she went to a meeting. she will be back",
+   "ts": 1796883622.4,
+   "rank": "team"
+  },
+  {
+   "id": "20261210142022A1F449B2DE9A7B6B3E85",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Alice the camel has 2 humps",
+   "ts": 1796883623.235,
    "rank": "team"
   }
  ]
