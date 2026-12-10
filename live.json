@@ -1,97 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:15:49.008330+00:00",
- "count": 379,
+ "generated_at": "2026-12-10T07:16:58.458432+00:00",
+ "count": 390,
  "comments": [
-  {
-   "id": "20261210070619D2B4AF7B5A4AA138E425",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I use it to create a more efficient and productive work environment",
-   "ts": 1796886380.506,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100706447F8DE5242989F0345350",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 yesss!! So we don’t overtext and stay in our feminine",
-   "ts": 1796886405.561,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007064805E2F4DFB8F2A734FF52",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I can’t bang an AI",
-   "ts": 1796886409.346,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121015065006CC19935E9A223D280B",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "perfect",
-   "ts": 1796886410.476,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007070354FCD6D64F474F33A3F4",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "He just tells me where to put my desk",
-   "ts": 1796886424.35,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210070720FE040909AFA16F34C8E6",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Yep",
-   "ts": 1796886440.67,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007073690437CF4A3CFE9338820",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I love it",
-   "ts": 1796886457.368,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210070748FFCE669F6DF195344368",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "What time?",
-   "ts": 1796886468.749,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007075399D9A6E917134C34A8C5",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "We have a 30 min tele meeting",
-   "ts": 1796886474.384,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210070800FE040909AFA16F34CDCD",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "That once a month",
-   "ts": 1796886481.169,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210070813023680A7CBF6CA338699",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Ok so 7am my time",
-   "ts": 1796886493.806,
-   "rank": "team"
-  },
   {
    "id": "202612100708339C7EF95DE7F39C350025",
    "handle": "stevieisme2",
@@ -322,6 +234,94 @@
    "name": "Komu♥Ivi💍💍",
    "text": "hey guys",
    "ts": 1796886918.575,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210071522D8816D03F50B4E34358A",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "I’m so over that",
+   "ts": 1796886922.613,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210151534B1C434E7ED591560E971",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "🎉🎉🎉🎉🎉",
+   "ts": 1796886935.09,
+   "rank": "team"
+  },
+  {
+   "id": "20261210071547F1AF2F0DD3500A2EA3F7",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "I have 2 Yorkies as well",
+   "ts": 1796886947.654,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101516013E4A72908F43CB40EAB3",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "anytime Messy.",
+   "ts": 1796886961.949,
+   "rank": "team"
+  },
+  {
+   "id": "20261210151604AB1DF9EEE6E21F6300E7",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Pomeranians are they the little yappy ones",
+   "ts": 1796886964.743,
+   "rank": "team"
+  },
+  {
+   "id": "20261210071612B7020EDF3EE0AF3381DA",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "🤣🤣🤣",
+   "ts": 1796886972.661,
+   "rank": "team"
+  },
+  {
+   "id": "20261210071615BA8C4F41531C9233B1BF",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "No they’re quiet unless they want treats.",
+   "ts": 1796886975.688,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210071622BA8C4F41531C9233B273",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "They’re perfect",
+   "ts": 1796886982.726,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210151630D3D23FADFB83B869AB88",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "my time to go home",
+   "ts": 1796886990.735,
+   "rank": "team"
+  },
+  {
+   "id": "20261210151634FBD85AA640E0113E863E",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "🤣🤣🤣🤣",
+   "ts": 1796886994.871,
+   "rank": "team"
+  },
+  {
+   "id": "20261210151650833CE8E28BF5EE2E3153",
+   "handle": "vallentine.sanchez",
+   "name": "vallentine sanchez",
+   "text": "I like uu",
+   "ts": 1796887011.278,
    "rank": "plain"
   }
  ]
