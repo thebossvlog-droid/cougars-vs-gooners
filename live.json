@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:35:08.580617+00:00",
- "count": 480,
+ "generated_at": "2026-12-10T07:36:44.590666+00:00",
+ "count": 481,
  "comments": [
-  {
-   "id": "20261210152600BB20D92A48CC9A6E20E1",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ❤️❤️❤️",
-   "ts": 1796887561.379,
-   "rank": "team"
-  },
   {
    "id": "20261210072619CED786B1A1E98333ABE9",
    "handle": "stevieisme2",
@@ -322,6 +314,14 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "well i did",
    "ts": 1796888101.276,
+   "rank": "team"
+  },
+  {
+   "id": "20261210153621ED927337B60AE26B7B9C",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "well i came in",
+   "ts": 1796888181.716,
    "rank": "team"
   }
  ]
