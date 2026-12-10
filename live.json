@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:31:12.863951+00:00",
- "count": 465,
+ "generated_at": "2026-12-10T07:32:01.186678+00:00",
+ "count": 467,
  "comments": [
-  {
-   "id": "202612101523392F53FD7C6067266A0B4C",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "I love the emails!",
-   "ts": 1796887420.132,
-   "rank": "team"
-  },
-  {
-   "id": "202612100723421F98F8515E30E53335C4",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@HotNana0385 love your name",
-   "ts": 1796887423.107,
-   "rank": "team"
-  },
   {
    "id": "20261210072345535474FE3EE5E1346842",
    "handle": "hotnana0385",
@@ -323,6 +307,22 @@
    "text": "I got the nose tube in talkings not comfy :(",
    "ts": 1796887854.787,
    "rank": "team"
+  },
+  {
+   "id": "2026121015312626E98282686C8A6BEC98",
+   "handle": "user1021306494917",
+   "name": "Karen",
+   "text": "yw",
+   "ts": 1796887887.502,
+   "rank": "plain"
+  },
+  {
+   "id": "202612100731364B3D055F28276733F683",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "My house is on 66 but feels cold",
+   "ts": 1796887897.342,
+   "rank": "plain"
   }
  ]
 }
