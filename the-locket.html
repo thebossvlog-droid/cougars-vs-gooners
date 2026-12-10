@@ -951,7 +951,12 @@ document.addEventListener("visibilitychange", function(){
     var d = document.createElement("div");
     d.setAttribute("data-live", "1");
     d.className = "c" + (c.rank === "team" ? " c-team" : c.rank === "gooner" ? " c-gooner" : "");
-    var b = document.createElement("b"); b.textContent = c.handle;
+    var b = document.createElement("a");   /* v5: her name opens her TikTok */
+    var h = String(c.handle || "").replace(/^@/, "");
+    b.textContent = c.name || h;
+    b.href = "https://www.tiktok.com/@" + encodeURIComponent(h);
+    b.target = "_blank"; b.rel = "noopener";
+    b.style.cssText = "color:var(--gold-hi);font-weight:500;font-size:13.5px;text-decoration:underline;margin-right:8px";
     var s = document.createElement("span"); s.textContent = c.text;
     d.appendChild(b); d.appendChild(s);
     wallEl.appendChild(d);
