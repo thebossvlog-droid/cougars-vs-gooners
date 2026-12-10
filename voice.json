@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-08T09:42:52Z",
+ "generated_at": "2026-12-10T03:34:32Z",
  "clips": [
-  {
-   "id": "20261208092432043E03CBA8CF74E04F36",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "You’re doing what you need to do 🥰💋💋",
-   "rank": "plain",
-   "ts": 1796721872.94,
-   "url": "voice/20261208092432043E03CBA8CF74E04F36.mp3"
-  },
-  {
-   "id": "202612080924559164CD544C5A22DDD3E1",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "Paintresss pretty hair ☺️☺️",
-   "rank": "plain",
-   "ts": 1796721895.428,
-   "url": "voice/202612080924559164CD544C5A22DDD3E1.mp3"
-  },
-  {
-   "id": "20261208092558E45D2FA5F1C73A2DE865",
-   "name": "🐝L8_n_later🐝🌟🐣",
-   "handle": "l8_n_later",
-   "text": "naughty",
-   "rank": "plain",
-   "ts": 1796721959.159,
-   "url": "voice/20261208092558E45D2FA5F1C73A2DE865.mp3"
-  },
   {
    "id": "20261208172643D8E281F2297D9DBEEC69",
    "name": "sherlyn jan cena☆",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796722961.703,
    "url": "voice/2026120817424110F2A394A96B42A5FD05.mp3"
+  },
+  {
+   "id": "202612100333261F8A86172772E424E086",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "I'll open up my laptop give me a minute",
+   "rank": "team",
+   "ts": 1796873607.326,
+   "url": "voice/202612100333261F8A86172772E424E086.mp3"
+  },
+  {
+   "id": "202612100333370C79D553400CC228B9CD",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@Amy 🌩️🩵 awww I love when you call me that",
+   "rank": "team",
+   "ts": 1796873617.639,
+   "url": "voice/202612100333370C79D553400CC228B9CD.mp3"
+  },
+  {
+   "id": "20261210033339FD26B30A3E38E72AF98B",
+   "name": "Jennifer Armstrong❌️",
+   "handle": "jennyyysue",
+   "text": "What do you offer",
+   "rank": "plain",
+   "ts": 1796873620.206,
+   "url": "voice/20261210033339FD26B30A3E38E72AF98B.mp3"
   }
  ]
 }
