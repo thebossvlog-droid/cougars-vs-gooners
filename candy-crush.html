@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Candy Gooner Crush</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --ink: #141414;
+        --gold: #c99612;
+        --gold-bright: #f2b705;
+        --gold-soft: #fbeecd;
+        --paper: #fff5f7;
+        --card: #ffffff;
+        --board-bg: #1b1608;
+        --pink: #ef5da8;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        font-family: "Manrope", system-ui, sans-serif;
+        font-weight: 700;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 15% 0%, #ffe9f2 0, transparent 45%),
+          radial-gradient(circle at 90% 12%, var(--gold-soft) 0, transparent 42%),
+          var(--paper);
+        min-height: 100vh;
+        padding: 20px 14px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        padding-bottom: calc(28px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      button, a { font-family: inherit; }
+      .wrap { max-width: 480px; margin: 0 auto; }
+
+      header { text-align: center; margin-bottom: 6px; }
+      h1 {
+        font-size: clamp(2rem, 9vw, 2.9rem);
+        font-weight: 800;
+        line-height: 1.05;
+        margin: 6px 0 4px;
+        letter-spacing: -0.01em;
+      }
+      .title-rule {
+        width: 92px; height: 6px; border-radius: 3px;
+        background: linear-gradient(90deg, var(--gold), var(--gold-bright), var(--gold));
+        margin: 10px auto 12px;
+      }
+      .sub {
+        font-size: 1.02rem; line-height: 1.45; margin: 0 auto;
+        max-width: 38ch;
+      }
+
+      .praise {
+        margin: 16px auto 12px;
+        min-height: 3.1em;
+        display: flex; align-items: center; justify-content: center;
+        text-align: center;
+        font-size: 1.06rem; font-weight: 800; line-height: 1.35;
+        background: var(--card);
+        border: 2px solid var(--gold);
+        border-radius: 16px;
+        padding: 10px 16px;
+        box-shadow: 0 4px 14px rgba(201, 150, 18, 0.18);
+      }
+
+      .stats {
+        display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px;
+        margin-bottom: 14px;
+      }
+      .stat {
+        background: var(--card);
+        border: 2px solid var(--ink);
+        border-radius: 14px;
+        padding: 8px 4px 9px;
+        text-align: center;
+      }
+      .stat-num { display: block; font-size: 1.55rem; font-weight: 800; line-height: 1.1; }
+      .stat-label { display: block; font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
+      .stat.gooners { border-color: var(--gold); background: var(--gold-soft); }
+
+      .board-frame {
+        background: var(--board-bg);
+        border: 3px solid var(--gold);
+        border-radius: 20px;
+        padding: 8px;
+        box-shadow: 0 10px 28px rgba(20, 20, 20, 0.28);
+      }
+      .board {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+        border-radius: 12px;
+        touch-action: manipulation;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .piece {
+        position: absolute;
+        left: 0; top: 0;
+        padding: 0; margin: 0;
+        background: none; border: none;
+        cursor: pointer;
+        transition: transform 0.26s cubic-bezier(0.3, 0.9, 0.4, 1);
+        will-change: transform;
+      }
+      .piece-inner {
+        width: 100%; height: 100%;
+        padding: 7%;
+        display: block;
+        border-radius: 22%;
+      }
+      .piece-inner svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.35)); }
+      .piece.selected .piece-inner {
+        outline: 3px solid var(--gold-bright);
+        outline-offset: -1px;
+        background: rgba(242, 183, 5, 0.22);
+        animation: wiggle 0.5s ease-in-out infinite alternate;
+      }
+      @keyframes wiggle {
+        from { transform: scale(1.04) rotate(-2deg); }
+        to { transform: scale(1.12) rotate(2deg); }
+      }
+      .piece.popping .piece-inner { animation: pop 0.26s ease-in forwards; }
+      @keyframes pop {
+        0% { transform: scale(1); opacity: 1; }
+        40% { transform: scale(1.3) rotate(4deg); opacity: 1; }
+        100% { transform: scale(0.1) rotate(-8deg); opacity: 0; }
+      }
+      .piece.shuffling .piece-inner { animation: shuffleSpin 0.55s ease-in-out; }
+      @keyframes shuffleSpin {
+        0% { transform: rotate(0deg) scale(1); opacity: 1; }
+        50% { transform: rotate(180deg) scale(0.55); opacity: 0.4; }
+        100% { transform: rotate(360deg) scale(1); opacity: 1; }
+      }
+      .piece:focus-visible { outline: 3px solid var(--gold-bright); outline-offset: 2px; border-radius: 22%; }
+      @media (prefers-reduced-motion: reduce) {
+        .piece { transition: none; }
+        .piece.selected .piece-inner, .piece.shuffling .piece-inner { animation: none; }
+        .piece.popping .piece-inner { animation-duration: 0.05s; }
+      }
+
+      .how { margin: 20px auto 4px; max-width: 42ch; text-align: center; }
+      .how h2 { font-size: 1.25rem; font-weight: 800; margin: 0 0 6px; }
+      .how p { font-size: 0.98rem; line-height: 1.55; margin: 0; }
+
+      footer {
+        margin-top: 22px;
+        display: flex; flex-direction: column; gap: 10px; align-items: stretch;
+      }
+      footer a {
+        display: flex; align-items: center; justify-content: center;
+        min-height: 52px;
+        padding: 12px 16px;
+        border-radius: 999px;
+        font-size: 1rem; font-weight: 800;
+        color: var(--ink);
+        text-decoration: none;
+        text-align: center;
+      }
+      footer a.live { background: var(--gold-bright); border: 2px solid var(--ink); }
+      footer a.more { background: var(--card); border: 2px solid var(--gold); }
+
+      .endcard {
+        position: fixed; inset: 0;
+        background: rgba(20, 20, 20, 0.55);
+        display: flex; align-items: center; justify-content: center;
+        padding: 18px;
+        z-index: 20;
+      }
+      .endcard[hidden] { display: none; }
+      .endcard-box {
+        background: var(--card);
+        border: 3px solid var(--gold);
+        border-radius: 22px;
+        padding: 26px 22px 22px;
+        max-width: 400px; width: 100%;
+        text-align: center;
+        box-shadow: 0 18px 44px rgba(0,0,0,0.35);
+        animation: cardIn 0.35s ease-out;
+      }
+      @keyframes cardIn {
+        from { transform: scale(0.9) translateY(14px); opacity: 0; }
+        to { transform: scale(1) translateY(0); opacity: 1; }
+      }
+      .endcard-box h2 { font-size: 1.7rem; font-weight: 800; margin: 0 0 8px; line-height: 1.15; }
+      .endcard-box p { font-size: 1rem; line-height: 1.55; margin: 0 0 10px; }
+      .end-stats { display: flex; gap: 10px; justify-content: center; margin: 14px 0 18px; }
+      .end-stats .stat { flex: 1; }
+      #playAgain {
+        width: 100%;
+        min-height: 56px;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        background: var(--gold-bright);
+        color: var(--ink);
+        font-size: 1.1rem; font-weight: 800;
+        cursor: pointer;
+        padding: 12px 18px;
+      }
+      #playAgain:active { transform: scale(0.98); }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <h1>Candy Gooner Crush</h1>
+        <div class="title-rule" aria-hidden="true"></div>
+        <p class="sub">A little game I made just for you, beautiful. Settle in, breathe easy, and let us crush some Gooners together. I am right here with you the whole way.</p>
+      </header>
+
+      <p class="praise" id="praise" aria-live="polite">There you are, gorgeous. Pick a candy and let us begin.</p>
+
+      <section class="stats" aria-label="Your game">
+        <div class="stat"><span class="stat-num" id="scoreNum">0</span><span class="stat-label">Score</span></div>
+        <div class="stat"><span class="stat-num" id="movesNum">30</span><span class="stat-label">Moves left</span></div>
+        <div class="stat gooners"><span class="stat-num" id="crushedNum">0</span><span class="stat-label">Gooners crushed</span></div>
+      </section>
+
+      <div class="board-frame">
+        <div class="board" id="board" role="grid" aria-label="Candy board, eight by eight"></div>
+      </div>
+
+      <section class="how">
+        <h2>How we play</h2>
+        <p>Tap a candy, then tap the one right beside it to swap them. Line up three or more of a kind and they pop, sweet as can be. Line up those grey Gooner faces and crush them flat, that is my favourite part. You have 30 moves, gorgeous, and every single one of them is yours.</p>
+      </section>
+
+      <footer>
+        <a class="live" href="https://www.tiktok.com/@bossvloggerson/live" target="_blank" rel="noopener">Watch me live on TikTok</a>
+        <a class="more" href="https://www.cougarcrusade.com/games" target="_blank" rel="noopener">More games made for you</a>
+      </footer>
+    </main>
+
+    <div class="endcard" id="endcard" hidden>
+      <div class="endcard-box" role="dialog" aria-modal="true" aria-labelledby="endTitle">
+        <h2 id="endTitle">You were magnificent</h2>
+        <p id="endText">Look what you did, beautiful.</p>
+        <div class="end-stats">
+          <div class="stat"><span class="stat-num" id="endScore">0</span><span class="stat-label">Score</span></div>
+          <div class="stat gooners"><span class="stat-num" id="endCrushed">0</span><span class="stat-label">Gooners crushed</span></div>
+        </div>
+        <p>Every second of that was you being the alpha you are. I am so proud of you, and I loved every moment of watching you play.</p>
+        <button id="playAgain" type="button">Play again with me</button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        var COLS = 8, ROWS = 8, TYPES = 6, GOONER = 5, START_MOVES = 30;
+        var NAMES = ["gold drop", "black candy", "pink heart", "purple gem", "blue swirl", "Gooner"];
+
+        var boardEl = document.getElementById("board");
+        var praiseEl = document.getElementById("praise");
+        var scoreEl = document.getElementById("scoreNum");
+        var movesEl = document.getElementById("movesNum");
+        var crushedEl = document.getElementById("crushedNum");
+        var endcard = document.getElementById("endcard");
+        var endText = document.getElementById("endText");
+        var endScore = document.getElementById("endScore");
+        var endCrushed = document.getElementById("endCrushed");
+
+        var board = []; // board[r][c] = piece {id, type, r, c, el, inner}
+        var nextId = 1;
+        var score = 0, moves = START_MOVES, crushed = 0;
+        var selected = null, busy = false, over = false;
+        var cell = 40;
+
+        var PRAISE = [
+          "Look at you go, beautiful. Nobody plays like you.",
+          "That is my girl. Smooth, calm, and completely in charge.",
+          "Easy, love. You have got this, and I have got you.",
+          "You make it look effortless, Queen.",
+          "See that? That is the alpha in you, shining.",
+          "Every move you make is a pleasure to watch, gorgeous.",
+          "Settle in and shine, sweetheart. This board is yours."
+        ];
+        var GOONER_PRAISE = [
+          "Crushed him. That is what he gets for wandering into your world, beautiful.",
+          "Gone, just like that. He never stood a chance against you.",
+          "Another Gooner down, and you barely broke a sweat, gorgeous.",
+          "Flattened. You protect your peace like the Queen you are.",
+          "That is how an alpha handles a Gooner. I am so proud of you."
+        ];
+        var BIG_PRAISE = [
+          "Four in a row! You are unreal, Queen.",
+          "What a move, beautiful. The whole board felt that one.",
+          "Look at that line fall. Pure alpha energy, gorgeous."
+        ];
+
+        function svgFor(type) {
+          switch (type) {
+            case 0: // gold drop
+              return '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 C24 4 39 20 39 30 a15 15 0 1 1 -30 0 C9 20 24 4 24 4 Z" fill="#f2b705" stroke="#a87408" stroke-width="2.5"/><ellipse cx="18" cy="26" rx="4" ry="6" fill="#ffffff" opacity="0.45" transform="rotate(-18 18 26)"/></svg>';
+            case 1: // black candy with gold swirl
+              return '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="#1c1c1c" stroke="#000000" stroke-width="2.5"/><path d="M10 30 a15 15 0 0 1 28-6" fill="none" stroke="#f2b705" stroke-width="3.5" stroke-linecap="round"/><path d="M12 18 a15 15 0 0 0 24 8" fill="none" stroke="#f2b705" stroke-width="3.5" stroke-linecap="round" opacity="0.75"/><ellipse cx="17" cy="15" rx="4.5" ry="3" fill="#ffffff" opacity="0.35" transform="rotate(-25 17 15)"/></svg>';
+            case 2: // pink heart
+              return '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42 C10 31 5 22 5 15 a10 10 0 0 1 19-4 a10 10 0 0 1 19 4 c0 7-5 16-19 27 Z" fill="#ef5da8" stroke="#b92c78" stroke-width="2.5"/><ellipse cx="15" cy="15" rx="4" ry="3" fill="#ffffff" opacity="0.5" transform="rotate(-25 15 15)"/></svg>';
+            case 3: // purple gem
+              return '<svg viewBox="0 0 48 48" aria-hidden="true"><polygon points="24,4 42,18 24,44 6,18" fill="#8b5cf6" stroke="#5b21b6" stroke-width="2.5"/><polygon points="24,4 33,18 24,44 15,18" fill="#a78bfa" opacity="0.8"/><polyline points="6,18 42,18" fill="none" stroke="#ede9fe" stroke-width="2" opacity="0.7"/></svg>';
+            case 4: // blue swirl
+              return '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="#2f7fe0" stroke="#1756a9" stroke-width="2.5"/><path d="M24 24 m0-11 a11 11 0 1 1 -11 11 a8 8 0 1 0 8-8 a5 5 0 1 1 -5 5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.85"/></svg>';
+            default: // GOONER, grey grumpy face
+              return '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#a9a9a9" stroke="#5f5f5f" stroke-width="2.5"/><line x1="11" y1="14" x2="20" y2="19" stroke="#3d3d3d" stroke-width="3" stroke-linecap="round"/><line x1="37" y1="14" x2="28" y2="19" stroke="#3d3d3d" stroke-width="3" stroke-linecap="round"/><circle cx="16.5" cy="23" r="2.6" fill="#2b2b2b"/><circle cx="31.5" cy="23" r="2.6" fill="#2b2b2b"/><path d="M15 36 l4-3 4 3 4-3 4 3 3-2" fill="none" stroke="#3d3d3d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+          }
+        }
+
+        // ---------- sound ----------
+        var actx = null;
+        function pop(freq) {
+          try {
+            if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+            if (actx.state === "suspended") actx.resume();
+            var t = actx.currentTime;
+            var o = actx.createOscillator(), g = actx.createGain();
+            o.type = "sine";
+            o.frequency.setValueAtTime(freq, t);
+            o.frequency.exponentialRampToValueAtTime(Math.max(60, freq * 0.45), t + 0.13);
+            g.gain.setValueAtTime(0.12, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.16);
+            o.connect(g); g.connect(actx.destination);
+            o.start(t); o.stop(t + 0.18);
+          } catch (e) { /* silence is fine too */ }
+        }
+
+        // ---------- helpers ----------
+        function wait(ms) { return new Promise(function (res) { setTimeout(res, ms); }); }
+        function say(text) { praiseEl.textContent = text; }
+        function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+        function updateStats() {
+          scoreEl.textContent = score;
+          movesEl.textContent = moves;
+          crushedEl.textContent = crushed;
+        }
+        function measure() {
+          cell = boardEl.clientWidth / COLS;
+          for (var r = 0; r < ROWS; r++) for (var c = 0; c < COLS; c++) {
+            var p = board[r] && board[r][c];
+            if (p) place(p, false);
+          }
+        }
+        function place(p, animate) {
+          p.el.style.width = cell + "px";
+          p.el.style.height = cell + "px";
+          p.el.style.transform = "translate(" + (p.c * cell) + "px," + (p.r * cell) + "px)";
+          p.el.setAttribute("aria-label", NAMES[p.type] + ", row " + (p.r + 1) + ", column " + (p.c + 1));
+        }
+
+        function makePiece(type, r, c) {
+          var el = document.createElement("button");
+          el.type = "button";
+          el.className = "piece";
+          el.setAttribute("role", "gridcell");
+          var inner = document.createElement("span");
+          inner.className = "piece-inner";
+          inner.innerHTML = svgFor(type);
+          el.appendChild(inner);
+          var p = { id: nextId++, type: type, r: r, c: c, el: el, inner: inner };
+          el.setAttribute("aria-label", NAMES[type] + ", row " + (r + 1) + ", column " + (c + 1));
+          el.addEventListener("click", function () { onTap(p); });
+          return p;
+        }
+
+        function randomTypeAvoiding(r, c) {
+          var t;
+          do { t = Math.floor(Math.random() * TYPES); }
+          while (
+            (c >= 2 && board[r][c - 1] && board[r][c - 2] && board[r][c - 1].type === t && board[r][c - 2].type === t) ||
+            (r >= 2 && board[r - 1][c] && board[r - 2][c] && board[r - 1][c].type === t && board[r - 2][c].type === t)
+          );
+          return t;
+        }
+
+        function buildBoard() {
+          boardEl.innerHTML = "";
+          board = [];
+          for (var r = 0; r < ROWS; r++) {
+            board.push([]);
+            for (var c = 0; c < COLS; c++) {
+              var p = makePiece(0, r, c);
+              p.type = randomTypeAvoiding(r, c);
+              p.inner.innerHTML = svgFor(p.type);
+              p.el.setAttribute("aria-label", NAMES[p.type] + ", row " + (r + 1) + ", column " + (c + 1));
+              board[r].push(p);
+              boardEl.appendChild(p.el);
+            }
+          }
+          measure();
+        }
+
+        function findMatches() {
+          var matched = new Set();
+          var r, c, len, k;
+          for (r = 0; r < ROWS; r++) {
+            c = 0;
+            while (c < COLS) {
+              len = 1;
+              while (c + len < COLS && board[r][c + len] && board[r][c] && board[r][c + len].type === board[r][c].type) len++;
+              if (len >= 3 && board[r][c]) for (k = 0; k < len; k++) matched.add(board[r][c + k]);
+              c += len;
+            }
+          }
+          for (c = 0; c < COLS; c++) {
+            r = 0;
+            while (r < ROWS) {
+              len = 1;
+              while (r + len < ROWS && board[r + len][c] && board[r][c] && board[r + len][c].type === board[r][c].type) len++;
+              if (len >= 3 && board[r][c]) for (k = 0; k < len; k++) matched.add(board[r + k][c]);
+              r += len;
+            }
+          }
+          return matched;
+        }
+
+        function longestRun() {
+          var best = 0, r, c, len;
+          for (r = 0; r < ROWS; r++) { c = 0; while (c < COLS) { len = 1; while (c + len < COLS && board[r][c + len].type === board[r][c].type) len++; if (len > best) best = len; c += len; } }
+          for (c = 0; c < COLS; c++) { r = 0; while (r < ROWS) { len = 1; while (r + len < ROWS && board[r + len][c].type === board[r][c].type) len++; if (len > best) best = len; r += len; } }
+          return best;
+        }
+
+        function swapData(a, b) {
+          board[a.r][a.c] = b; board[b.r][b.c] = a;
+          var tr = a.r, tc = a.c; a.r = b.r; a.c = b.c; b.r = tr; b.c = tc;
+        }
+
+        function hasMove() {
+          var dirs = [[0, 1], [1, 0]];
+          for (var r = 0; r < ROWS; r++) for (var c = 0; c < COLS; c++) {
+            for (var d = 0; d < dirs.length; d++) {
+              var nr = r + dirs[d][0], nc = c + dirs[d][1];
+              if (nr >= ROWS || nc >= COLS) continue;
+              var a = board[r][c], b = board[nr][nc];
+              if (a.type === b.type) continue;
+              swapData(a, b);
+              var found = findMatches().size > 0;
+              swapData(a, b);
+              if (found) return true;
+            }
+          }
+          return false;
+        }
+
+        function select(p) {
+          if (selected) selected.el.classList.remove("selected");
+          selected = p;
+          if (p) p.el.classList.add("selected");
+        }
+
+        function onTap(p) {
+          if (busy || over) return;
+          pop(520);
+          if (!selected) { select(p); return; }
+          if (selected === p) { select(null); return; }
+          var adjacent = Math.abs(selected.r - p.r) + Math.abs(selected.c - p.c) === 1;
+          if (!adjacent) { select(p); return; }
+          var a = selected;
+          select(null);
+          attemptSwap(a, p);
+        }
+
+        async function attemptSwap(a, b) {
+          busy = true;
+          swapData(a, b); place(a, true); place(b, true);
+          await wait(240);
+          if (findMatches().size === 0) {
+            swapData(a, b); place(a, true); place(b, true);
+            await wait(240);
+            busy = false;
+            return;
+          }
+          moves--;
+          updateStats();
+          await resolveBoard();
+          busy = false;
+          if (moves <= 0) { endGame(); return; }
+          if (!hasMove()) await reshuffle();
+        }
+
+        async function resolveBoard() {
+          var chain = 0;
+          while (true) {
+            var matched = findMatches();
+            if (matched.size === 0) break;
+            chain++;
+            var run = longestRun();
+            var gooners = 0;
+            matched.forEach(function (p) { if (p.type === GOONER) gooners++; });
+            score += matched.size * 10 * chain;
+            if (gooners > 0) {
+              crushed += gooners;
+              say(pick(GOONER_PRAISE));
+            } else if (run >= 4) {
+              say(pick(BIG_PRAISE));
+            } else if (chain > 1) {
+              say("One pop after another, beautiful. You set that whole chain off yourself.");
+            } else {
+              say(pick(PRAISE));
+            }
+            updateStats();
+            pop(gooners > 0 ? 300 : 620 + chain * 60);
+            matched.forEach(function (p) { p.el.classList.add("popping"); });
+            await wait(270);
+            matched.forEach(function (p) {
+              board[p.r][p.c] = null;
+              p.el.remove();
+            });
+            collapse();
+            await wait(300);
+          }
+        }
+
+        function collapse() {
+          for (var c = 0; c < COLS; c++) {
+            var write = ROWS - 1;
+            for (var r = ROWS - 1; r >= 0; r--) {
+              var p = board[r][c];
+              if (p) {
+                if (write !== r) {
+                  board[write][c] = p; board[r][c] = null;
+                  p.r = write;
+                }
+                write--;
+              }
+            }
+            var missing = write + 1;
+            var fresh = [];
+            for (var i = 0; i < missing; i++) {
+              var np = makePiece(Math.floor(Math.random() * TYPES), i, c);
+              board[i][c] = np;
+              boardEl.appendChild(np.el);
+              // start above the board, then drop into place next frame
+              np.el.style.width = cell + "px";
+              np.el.style.height = cell + "px";
+              np.el.style.transform = "translate(" + (c * cell) + "px," + ((i - missing) * cell) + "px)";
+              fresh.push(np);
+            }
+            for (var r2 = 0; r2 < ROWS; r2++) {
+              var ep = board[r2][c];
+              if (ep && fresh.indexOf(ep) === -1) place(ep, true);
+            }
+            if (fresh.length) {
+              requestAnimationFrame(function (list) {
+                return function () { list.forEach(function (fp) { place(fp, true); }); };
+              }(fresh.slice()));
+            }
+          }
+        }
+
+        async function reshuffle() {
+          say("No moves left on this board, love, so I shuffled it fresh for you. Keep going, gorgeous.");
+          var types = [];
+          var r, c;
+          for (r = 0; r < ROWS; r++) for (c = 0; c < COLS; c++) types.push(board[r][c].type);
+          var tries = 0;
+          do {
+            tries++;
+            for (var i = types.length - 1; i > 0; i--) {
+              var j = Math.floor(Math.random() * (i + 1));
+              var tmp = types[i]; types[i] = types[j]; types[j] = tmp;
+            }
+            var idx = 0;
+            for (r = 0; r < ROWS; r++) for (c = 0; c < COLS; c++) board[r][c].type = types[idx++];
+          } while ((findMatches().size > 0 || !hasMove()) && tries < 300);
+          if (findMatches().size > 0 || !hasMove()) { buildBoard(); ensurePlayable(); return; }
+          for (r = 0; r < ROWS; r++) for (c = 0; c < COLS; c++) {
+            var p = board[r][c];
+            p.inner.innerHTML = svgFor(p.type);
+            p.el.setAttribute("aria-label", NAMES[p.type] + ", row " + (r + 1) + ", column " + (c + 1));
+            p.el.classList.add("shuffling");
+          }
+          pop(440);
+          await wait(580);
+          for (r = 0; r < ROWS; r++) for (c = 0; c < COLS; c++) board[r][c].el.classList.remove("shuffling");
+        }
+
+        function ensurePlayable() {
+          var guard = 0;
+          while ((findMatches().size > 0 || !hasMove()) && guard < 60) { buildBoard(); guard++; }
+        }
+
+        function endGame() {
+          over = true;
+          endScore.textContent = score;
+          endCrushed.textContent = crushed;
+          if (crushed === 0) {
+            endText.textContent = "Look what you did, beautiful. " + score + " points, and every Gooner on that board is still shaking. Come back and crush them with me anytime.";
+          } else if (crushed === 1) {
+            endText.textContent = "Look what you did, beautiful. " + score + " points and one Gooner crushed flat under your beautiful heel. That is a fine start, Queen.";
+          } else {
+            endText.textContent = "Look what you did, beautiful. " + score + " points and " + crushed + " Gooners crushed flat, every one of them by your hand. This is your world, and they just visit it.";
+          }
+          endcard.hidden = false;
+          document.getElementById("playAgain").focus();
+        }
+
+        function newGame() {
+          score = 0; moves = START_MOVES; crushed = 0;
+          selected = null; busy = false; over = false;
+          endcard.hidden = true;
+          buildBoard();
+          ensurePlayable();
+          updateStats();
+          say("There you are, gorgeous. Pick a candy and let us begin.");
+        }
+
+        document.getElementById("playAgain").addEventListener("click", function () { pop(520); newGame(); });
+        window.addEventListener("resize", measure);
+
+        newGame();
+      })();
+    </script>
+  </body>
+</html>
