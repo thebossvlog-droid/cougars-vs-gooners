@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:38:19.419185+00:00",
- "count": 491,
+ "generated_at": "2026-12-10T07:39:04.434760+00:00",
+ "count": 495,
  "comments": [
-  {
-   "id": "20261210072744D80BB8B38A0D9534742C",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "So you wantin to nap for 30 minutes JB ?",
-   "ts": 1796887665.379,
-   "rank": "team"
-  },
-  {
-   "id": "2026121015280050C6311DE8C9546A45D4",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Don’t nap ! I’m awake!",
-   "ts": 1796887680.663,
-   "rank": "team"
-  },
-  {
-   "id": "20261210152815D5DB0356EBC64E69C506",
-   "handle": "user1021306494917",
-   "name": "Karen",
-   "text": "im doing laundry",
-   "ts": 1796887696.409,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100728226DF16DD963FFA8344C35",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "People just let me be stupid",
-   "ts": 1796887703.372,
-   "rank": "plain"
-  },
   {
    "id": "20261210072829B690CC2F98840A349090",
    "handle": "justmejulesxo",
@@ -323,6 +291,38 @@
    "text": "With the heels and the lipsticks",
    "ts": 1796888284.201,
    "rank": "team"
+  },
+  {
+   "id": "20261210073816B58CAF1B27B18B359713",
+   "handle": "charlotteladigole",
+   "name": "Charlotte Ladigo",
+   "text": "how do I do this I just got on here I have no freaking clue",
+   "ts": 1796888297.14,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210153820B62EE6E96EE52E68C31E",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "🤣😂🤣",
+   "ts": 1796888301.236,
+   "rank": "team"
+  },
+  {
+   "id": "20261210073845CDE0A7CDB5C42C341C97",
+   "handle": "charlotteladigole",
+   "name": "Charlotte Ladigo",
+   "text": "I'm new to tiktok I really don't know how to do it I'll talk to you",
+   "ts": 1796888326.278,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210073857CDE0A7CDB5C42C341D8E",
+   "handle": "charlotteladigole",
+   "name": "Charlotte Ladigo",
+   "text": "Cave City Arkansas where I live currently",
+   "ts": 1796888337.453,
+   "rank": "plain"
   }
  ]
 }
