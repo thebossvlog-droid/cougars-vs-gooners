@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T03:52:02Z",
+ "generated_at": "2026-12-10T03:53:04Z",
  "clips": [
-  {
-   "id": "2026120817355392182000FDDC553CDD79",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "but I'm living Dubai",
-   "rank": "plain",
-   "ts": 1796722554.051,
-   "url": "voice/2026120817355392182000FDDC553CDD79.mp3"
-  },
-  {
-   "id": "20261208173623CA67CC3EE97CF6D8FB51",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "your nice guita",
-   "rank": "plain",
-   "ts": 1796722583.909,
-   "url": "voice/20261208173623CA67CC3EE97CF6D8FB51.mp3"
-  },
-  {
-   "id": "202612081736478EBCFB3F514AEEEA0A18",
-   "name": "queen❤️alpha🌹1985",
-   "handle": "queenalpha1985",
-   "text": "alright enjoy man",
-   "rank": "plain",
-   "ts": 1796722607.471,
-   "url": "voice/202612081736478EBCFB3F514AEEEA0A18.mp3"
-  },
-  {
-   "id": "202612081736494295BC2F4C8142B8C5E5",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Hi handsome",
-   "rank": "team",
-   "ts": 1796722609.631,
-   "url": "voice/202612081736494295BC2F4C8142B8C5E5.mp3"
-  },
-  {
-   "id": "202612080937224374A817C9608DE03647",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "I knew I could help you find it 🥰🥰",
-   "rank": "plain",
-   "ts": 1796722642.992,
-   "url": "voice/202612080937224374A817C9608DE03647.mp3"
-  },
-  {
-   "id": "20261208093732DA51F7165FD5E0DF42F9",
-   "name": "1Bossy_Bee🐝🐥",
-   "handle": "1bossy_bee",
-   "text": "No way, did she really?? 😮",
-   "rank": "plain",
-   "ts": 1796722652.871,
-   "url": "voice/20261208093732DA51F7165FD5E0DF42F9.mp3"
-  },
   {
    "id": "20261208173740A3EADDB491F769EC227D",
    "name": "queen❤️alpha🌹1985",
@@ -271,6 +217,60 @@
    "rank": "team",
    "ts": 1796874670.931,
    "url": "voice/20261210035110F7BF9CBE5A522A267656.mp3"
+  },
+  {
+   "id": "202612100351199E0D3E9599C36F271182",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 exactly lol",
+   "rank": "team",
+   "ts": 1796874679.846,
+   "url": "voice/202612100351199E0D3E9599C36F271182.mp3"
+  },
+  {
+   "id": "202612100351252B96F5954DF83D2BC677",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "no",
+   "rank": "team",
+   "ts": 1796874686.276,
+   "url": "voice/202612100351252B96F5954DF83D2BC677.mp3"
+  },
+  {
+   "id": "20261210035128763D6ACE63EEAC239874",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "BEELT WORKS",
+   "rank": "team",
+   "ts": 1796874689.558,
+   "url": "voice/20261210035128763D6ACE63EEAC239874.mp3"
+  },
+  {
+   "id": "2026121003514940B525FC1D83A62B834D",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "sassy is a creeper",
+   "rank": "team",
+   "ts": 1796874710.306,
+   "url": "voice/2026121003514940B525FC1D83A62B834D.mp3"
+  },
+  {
+   "id": "202612100352139E17EEA076C34D268404",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "just read like six comments",
+   "rank": "team",
+   "ts": 1796874734.297,
+   "url": "voice/202612100352139E17EEA076C34D268404.mp3"
+  },
+  {
+   "id": "20261210035250154BC529E5F1E2261371",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 now it said totalmess carrot",
+   "rank": "team",
+   "ts": 1796874772.107,
+   "url": "voice/20261210035250154BC529E5F1E2261371.mp3"
   }
  ]
 }
