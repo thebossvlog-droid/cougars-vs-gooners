@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:42:14.061776+00:00",
- "count": 508,
+ "generated_at": "2026-12-10T07:43:00.752809+00:00",
+ "count": 514,
  "comments": [
-  {
-   "id": "20261210153244F84358E9680BA86B06E8",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "I love it too",
-   "ts": 1796887965.262,
-   "rank": "team"
-  },
-  {
-   "id": "20261210073308F2278EBC8CFEEA34D887",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I’ll check it out. Night night",
-   "ts": 1796887989.388,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101533152B4836BEC920DA40AA5A",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "YAY",
-   "ts": 1796887995.95,
-   "rank": "team"
-  },
-  {
-   "id": "2026121015332098000A3F692B956B819A",
-   "handle": "karmalodge",
-   "name": "Karina",
-   "text": "hi",
-   "ts": 1796888001.097,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210153325FF551E62F71FAA6BACC9",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Topic talks",
-   "ts": 1796888006.169,
-   "rank": "team"
-  },
-  {
-   "id": "202612101533300DF057FF220DEB3F3432",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "great idea",
-   "ts": 1796888011.179,
-   "rank": "team"
-  },
   {
    "id": "2026121007333050DC7F60DECFB233759C",
    "handle": "stevieisme2",
@@ -322,6 +274,54 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "lets do this more",
    "ts": 1796888519.896,
+   "rank": "team"
+  },
+  {
+   "id": "20261210154226DCE797F27F3C6E6DF646",
+   "handle": "candadiangirlrachel",
+   "name": "🇨🇦Rachel🇨🇦",
+   "text": "I requested to lol",
+   "ts": 1796888546.797,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210154226BF40B600A10C4B29817E",
+   "handle": "user3524330578202",
+   "name": "jean",
+   "text": "Hello all",
+   "ts": 1796888547.021,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101542281306913C0C600439F87C",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "love you messy",
+   "ts": 1796888549.239,
+   "rank": "team"
+  },
+  {
+   "id": "20261210154233CE7BEF8F9264F56844C5",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "do cool",
+   "ts": 1796888553.758,
+   "rank": "team"
+  },
+  {
+   "id": "202612100742504E8949D4DD9C9E2ED254",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "BOX BATTLES WITH CREATORS IN OUR NETWORK",
+   "ts": 1796888570.434,
+   "rank": "team"
+  },
+  {
+   "id": "2026121015425645AED12BB37AB86D9AB8",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "100% Julie",
+   "ts": 1796888576.496,
    "rank": "team"
   }
  ]
