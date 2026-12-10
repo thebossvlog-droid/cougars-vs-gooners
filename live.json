@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:32:48.142241+00:00",
- "count": 469,
+ "generated_at": "2026-12-10T07:33:35.634530+00:00",
+ "count": 475,
  "comments": [
-  {
-   "id": "202612101524070EA0A7E28B6A646BFFC8",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "lol",
-   "ts": 1796887447.79,
-   "rank": "team"
-  },
-  {
-   "id": "202612100724113188FAC48AAAA1334624",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "🌀",
-   "ts": 1796887452.165,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100724200C1A187DC4B1DA358626",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Is everyone decorated for Christmas?",
-   "ts": 1796887461.608,
-   "rank": "team"
-  },
-  {
-   "id": "202612100724329A56B8301DF85F341066",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "But that may be too deep of a conversation for tonight",
-   "ts": 1796887473.638,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101524428F58BE535DD23F64FBCE",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I’m not :(",
-   "ts": 1796887482.913,
-   "rank": "team"
-  },
-  {
-   "id": "202612101525187A3DE6CB6685506DE47E",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Baby chick 🐤",
-   "ts": 1796887519.311,
-   "rank": "team"
-  },
   {
    "id": "20261210152524AAC19A00F0F3DC6D032F",
    "handle": "jenniferaveryreid",
@@ -323,6 +275,54 @@
    "text": "I love it too",
    "ts": 1796887965.262,
    "rank": "team"
+  },
+  {
+   "id": "20261210073308F2278EBC8CFEEA34D887",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "I’ll check it out. Night night",
+   "ts": 1796887989.388,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101533152B4836BEC920DA40AA5A",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "YAY",
+   "ts": 1796887995.95,
+   "rank": "team"
+  },
+  {
+   "id": "2026121015332098000A3F692B956B819A",
+   "handle": "karmalodge",
+   "name": "Karina",
+   "text": "hi",
+   "ts": 1796888001.097,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210153325FF551E62F71FAA6BACC9",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Topic talks",
+   "ts": 1796888006.169,
+   "rank": "team"
+  },
+  {
+   "id": "202612101533300DF057FF220DEB3F3432",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "great idea",
+   "ts": 1796888011.179,
+   "rank": "team"
+  },
+  {
+   "id": "2026121007333050DC7F60DECFB233759C",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "Work tomorrow!",
+   "ts": 1796888011.529,
+   "rank": "plain"
   }
  ]
 }
