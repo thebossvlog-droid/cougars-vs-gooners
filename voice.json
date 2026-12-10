@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:17:24Z",
+ "generated_at": "2026-12-10T07:18:18Z",
  "clips": [
-  {
-   "id": "2026121003502363A58ABB5BB6AC269660",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "yes",
-   "rank": "team",
-   "ts": 1796874624.814,
-   "url": "voice/2026121003502363A58ABB5BB6AC269660.mp3"
-  },
-  {
-   "id": "20261210035100693A76E49658F622E19D",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "its slow",
-   "rank": "team",
-   "ts": 1796874661.491,
-   "url": "voice/20261210035100693A76E49658F622E19D.mp3"
-  },
-  {
-   "id": "202612100351067A5D30DF3E41A32BA2DF",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "handle": "amygram111",
-   "text": "TM egg chick",
-   "rank": "team",
-   "ts": 1796874666.926,
-   "url": "voice/202612100351067A5D30DF3E41A32BA2DF.mp3"
-  },
   {
    "id": "20261210035110F7BF9CBE5A522A267656",
    "name": "totalmess7 🥚🐥",
@@ -271,6 +244,33 @@
    "rank": "plain",
    "ts": 1796887011.278,
    "url": "voice/20261210151650833CE8E28BF5EE2E3153.mp3"
+  },
+  {
+   "id": "2026121007170081EDC2EF9B2BFB2F1C3B",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Haha funny 🤪😱🤣🤣",
+   "rank": "team",
+   "ts": 1796887020.731,
+   "url": "voice/2026121007170081EDC2EF9B2BFB2F1C3B.mp3"
+  },
+  {
+   "id": "202612100717326EBC75FC9EB459347E6B",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Im regretting alll the emoji’s in my name now 😒🤣",
+   "rank": "team",
+   "ts": 1796887053.244,
+   "url": "voice/202612100717326EBC75FC9EB459347E6B.mp3"
+  },
+  {
+   "id": "20261210071738FDB670B4D1C6A435E224",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "handle": "stevieisme2",
+   "text": "Chat gpt also gave me a numerical reading on my name and birthday",
+   "rank": "plain",
+   "ts": 1796887058.473,
+   "url": "voice/20261210071738FDB670B4D1C6A435E224.mp3"
   }
  ]
 }
