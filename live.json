@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:30:27.188913+00:00",
- "count": 464,
+ "generated_at": "2026-12-10T07:31:12.863951+00:00",
+ "count": 465,
  "comments": [
-  {
-   "id": "2026121007233511E84D472D5B203412A4",
-   "handle": "hotnana0385",
-   "name": "HotNana0385",
-   "text": "I signed up for e mail",
-   "ts": 1796887416.434,
-   "rank": "plain"
-  },
   {
    "id": "202612101523392F53FD7C6067266A0B4C",
    "handle": "nzvicki",
@@ -323,6 +315,14 @@
    "text": "Weird stuff",
    "ts": 1796887803.148,
    "rank": "plain"
+  },
+  {
+   "id": "20261210153054371DC8CE26F08C6E333D",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "I got the nose tube in talkings not comfy :(",
+   "ts": 1796887854.787,
+   "rank": "team"
   }
  ]
 }
