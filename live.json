@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:36:44.590666+00:00",
- "count": 481,
+ "generated_at": "2026-12-10T07:37:30.449259+00:00",
+ "count": 487,
  "comments": [
-  {
-   "id": "20261210072619CED786B1A1E98333ABE9",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Will do",
-   "ts": 1796887579.771,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210072626A41071CC0B7CB232466A",
-   "handle": "hotnana0385",
-   "name": "HotNana0385",
-   "text": "I just wanted to come in and say hi and give some love I have to go on a live stream to helpsomebody",
-   "ts": 1796887587.362,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210152632A3DD7770A8245A6B6047",
-   "handle": "user1021306494917",
-   "name": "Karen",
-   "text": "im back",
-   "ts": 1796887593.088,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100726335CF3B4FA789848346363",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Night night",
-   "ts": 1796887593.618,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100726527F9F441E330C7733C33E",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Vix 🇳🇿 🥚 🐴 🫶🏼🫶🏼🫶🏼",
-   "ts": 1796887613.195,
-   "rank": "team"
-  },
-  {
-   "id": "20261210072710A6A6787CEE9C13336268",
-   "handle": "hotnana0385",
-   "name": "HotNana0385",
-   "text": "bye have a amazing day",
-   "ts": 1796887631.059,
-   "rank": "plain"
-  },
   {
    "id": "20261210152717915B89EE38F84E408C65",
    "handle": "shereen_the_queen",
@@ -322,6 +274,54 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "well i came in",
    "ts": 1796888181.716,
+   "rank": "team"
+  },
+  {
+   "id": "20261210153653BE38DE80B0A2396A31D4",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "im driving",
+   "ts": 1796888213.738,
+   "rank": "team"
+  },
+  {
+   "id": "20261210153653E0295D68452E33630B23",
+   "handle": "gujjarg0871",
+   "name": "Michael Jackson 💃🤙💔💃🚁",
+   "text": "Michael Jackson dancer please call me",
+   "ts": 1796888214.09,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101536552784EAD25FF63A390368",
+   "handle": "gujjarg0871",
+   "name": "Michael Jackson 💃🤙💔💃🚁",
+   "text": "Michael Jackson dancer please call me",
+   "ts": 1796888216.147,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101537101812E16DDF52576B92DD",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "5.30pm",
+   "ts": 1796888231.499,
+   "rank": "team"
+  },
+  {
+   "id": "202612101537144D06C4FB8AD2F36BD185",
+   "handle": "gujjarg0871",
+   "name": "Michael Jackson 💃🤙💔💃🚁",
+   "text": "Michael Jackson dancer please call me",
+   "ts": 1796888234.756,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210153714551F39548A071B413916",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "830 for vixy",
+   "ts": 1796888234.936,
    "rank": "team"
   }
  ]
