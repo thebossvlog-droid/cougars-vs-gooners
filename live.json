@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:21:40.934055+00:00",
- "count": 415,
+ "generated_at": "2026-12-10T07:22:25.873413+00:00",
+ "count": 418,
  "comments": [
-  {
-   "id": "202612101515022234150AF13EE4613F32",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "🤣🤣🤣🤣🤣🤣",
-   "ts": 1796886902.888,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007151144193AB1079DB9343D90",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "🤮",
-   "ts": 1796886911.98,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101515156695FDD73DAC4268B8E3",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "Follow the host and join the team",
-   "ts": 1796886915.827,
-   "rank": "team"
-  },
   {
    "id": "20261210151517ED8CEE4BF39DCE676DD6",
    "handle": "komuhangiedvinaemail.com",
@@ -323,6 +299,30 @@
    "text": "I need gf anyone here",
    "ts": 1796887290.254,
    "rank": "plain"
+  },
+  {
+   "id": "2026121007214240F4C90D568B75349AFD",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Bougie not country bumpkin 🤣",
+   "ts": 1796887303.047,
+   "rank": "team"
+  },
+  {
+   "id": "202612101521517D8310B6CFFC1638AA37",
+   "handle": "trixieterrado7",
+   "name": "Trix👩",
+   "text": "I hope you’re doing well today",
+   "ts": 1796887311.833,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210152154A8D78614B1369540A298",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "I am but I don't have an ocher",
+   "ts": 1796887315.034,
+   "rank": "team"
   }
  ]
 }
