@@ -1,6 +1,6 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:37:48Z",
+ "generated_at": "2026-12-10T07:38:28Z",
  "clips": [
   {
    "id": "20261210043534F88E44CE8AE8F22D86FF",
@@ -865,6 +865,42 @@
    "rank": "team",
    "ts": 1796888234.936,
    "url": "voice/20261210153714551F39548A071B413916.mp3"
+  },
+  {
+   "id": "202612101537316E3E859F7255C464AAAD",
+   "name": "Stanley",
+   "handle": "stanley536m0",
+   "text": "hello",
+   "rank": "plain",
+   "ts": 1796888252.03,
+   "url": "voice/202612101537316E3E859F7255C464AAAD.mp3"
+  },
+  {
+   "id": "2026121015373126972224F4F0256BE450",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "all good gorgeous",
+   "rank": "team",
+   "ts": 1796888252.188,
+   "url": "voice/2026121015373126972224F4F0256BE450.mp3"
+  },
+  {
+   "id": "20261210153803851EDE3AD8743E6A7306",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "wow",
+   "rank": "team",
+   "ts": 1796888283.962,
+   "url": "voice/20261210153803851EDE3AD8743E6A7306.mp3"
+  },
+  {
+   "id": "2026121015380377DC31A617A9B46A0142",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "With the heels and the lipsticks",
+   "rank": "team",
+   "ts": 1796888284.201,
+   "url": "voice/2026121015380377DC31A617A9B46A0142.mp3"
   }
  ]
 }
