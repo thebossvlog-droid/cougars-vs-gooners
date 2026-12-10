@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:21:12Z",
+ "generated_at": "2026-12-10T07:22:07Z",
  "clips": [
-  {
-   "id": "20261210115335C1A13C4508B5F65E760E",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "No I got two different ones",
-   "rank": "team",
-   "ts": 1796874816.436,
-   "url": "voice/20261210115335C1A13C4508B5F65E760E.mp3"
-  },
-  {
-   "id": "2026121004342454200B71E3C16128587D",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "I'm just letting you know",
-   "rank": "team",
-   "ts": 1796877264.926,
-   "url": "voice/2026121004342454200B71E3C16128587D.mp3"
-  },
   {
    "id": "20261210043433481B5B6B9275F12899FA",
    "name": "totalmess7 🥚🐥",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796887247.437,
    "url": "voice/20261210152047EC1AFDCC094C6B6A72BE.mp3"
+  },
+  {
+   "id": "2026121007212019196A2D9C30C0338230",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "And Julie’s voice needs to be more sassy",
+   "rank": "team",
+   "ts": 1796887280.934,
+   "url": "voice/2026121007212019196A2D9C30C0338230.mp3"
+  },
+  {
+   "id": "2026121015212964DCBD5635F3DB4194E0",
+   "name": "Durrani",
+   "handle": "shahab.khan.durrani7",
+   "text": "I need gf anyone here",
+   "rank": "plain",
+   "ts": 1796887290.254,
+   "url": "voice/2026121015212964DCBD5635F3DB4194E0.mp3"
   }
  ]
 }
