@@ -1,6 +1,6 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:38:28Z",
+ "generated_at": "2026-12-10T07:39:13Z",
  "clips": [
   {
    "id": "20261210043534F88E44CE8AE8F22D86FF",
@@ -901,6 +901,33 @@
    "rank": "team",
    "ts": 1796888284.201,
    "url": "voice/2026121015380377DC31A617A9B46A0142.mp3"
+  },
+  {
+   "id": "20261210073816B58CAF1B27B18B359713",
+   "name": "Charlotte Ladigo",
+   "handle": "charlotteladigole",
+   "text": "how do I do this I just got on here I have no freaking clue",
+   "rank": "plain",
+   "ts": 1796888297.14,
+   "url": "voice/20261210073816B58CAF1B27B18B359713.mp3"
+  },
+  {
+   "id": "20261210073845CDE0A7CDB5C42C341C97",
+   "name": "Charlotte Ladigo",
+   "handle": "charlotteladigole",
+   "text": "I'm new to tiktok I really don't know how to do it I'll talk to you",
+   "rank": "plain",
+   "ts": 1796888326.278,
+   "url": "voice/20261210073845CDE0A7CDB5C42C341C97.mp3"
+  },
+  {
+   "id": "20261210073857CDE0A7CDB5C42C341D8E",
+   "name": "Charlotte Ladigo",
+   "handle": "charlotteladigole",
+   "text": "Cave City Arkansas where I live currently",
+   "rank": "plain",
+   "ts": 1796888337.453,
+   "url": "voice/20261210073857CDE0A7CDB5C42C341D8E.mp3"
   }
  ]
 }
