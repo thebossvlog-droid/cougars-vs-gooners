@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:25:39.782188+00:00",
- "count": 438,
+ "generated_at": "2026-12-10T07:26:26.886023+00:00",
+ "count": 442,
  "comments": [
-  {
-   "id": "2026121007182801A07A74372A87338B78",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Yes.",
-   "ts": 1796887108.639,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007184279CE94777454E033D8E7",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "🤣🤣🤣🤣",
-   "ts": 1796887122.524,
-   "rank": "team"
-  },
-  {
-   "id": "20261210151857132C0639AEE9856CA130",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "that's too funny",
-   "ts": 1796887137.676,
-   "rank": "team"
-  },
-  {
-   "id": "202612101518570DCE1025ABC6F82A79E6",
-   "handle": "thunderstorms027",
-   "name": "Zero",
-   "text": "Hey",
-   "ts": 1796887137.822,
-   "rank": "plain"
-  },
   {
    "id": "20261210071904D4C68016039592333199",
    "handle": "justmejulesxo",
@@ -323,6 +291,38 @@
    "text": "hi beautiful Paintress",
    "ts": 1796887534.423,
    "rank": "team"
+  },
+  {
+   "id": "2026121007254100CEE084C5B906343FFC",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@Vix 🇳🇿 🥚 🐴 oh me either!! Doesn’t feel like Christmas to me nor have I had the time.. I love U",
+   "ts": 1796887541.679,
+   "rank": "team"
+  },
+  {
+   "id": "202612100725512C28D2F9B8F6993422AD",
+   "handle": "hotnana0385",
+   "name": "HotNana0385",
+   "text": "okay",
+   "ts": 1796887552.587,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210152600BB20D92A48CC9A6E20E1",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ❤️❤️❤️",
+   "ts": 1796887561.379,
+   "rank": "team"
+  },
+  {
+   "id": "20261210072619CED786B1A1E98333ABE9",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "Will do",
+   "ts": 1796887579.771,
+   "rank": "plain"
   }
  ]
 }
