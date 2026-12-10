@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:46:12.618715+00:00",
- "count": 529,
+ "generated_at": "2026-12-10T07:47:01.814719+00:00",
+ "count": 535,
  "comments": [
-  {
-   "id": "20261210153803851EDE3AD8743E6A7306",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "wow",
-   "ts": 1796888283.962,
-   "rank": "team"
-  },
-  {
-   "id": "2026121015380377DC31A617A9B46A0142",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "With the heels and the lipsticks",
-   "ts": 1796888284.201,
-   "rank": "team"
-  },
-  {
-   "id": "20261210073816B58CAF1B27B18B359713",
-   "handle": "charlotteladigole",
-   "name": "Charlotte Ladigo",
-   "text": "how do I do this I just got on here I have no freaking clue",
-   "ts": 1796888297.14,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210153820B62EE6E96EE52E68C31E",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "🤣😂🤣",
-   "ts": 1796888301.236,
-   "rank": "team"
-  },
-  {
-   "id": "20261210073845CDE0A7CDB5C42C341C97",
-   "handle": "charlotteladigole",
-   "name": "Charlotte Ladigo",
-   "text": "I'm new to tiktok I really don't know how to do it I'll talk to you",
-   "ts": 1796888326.278,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210073857CDE0A7CDB5C42C341D8E",
-   "handle": "charlotteladigole",
-   "name": "Charlotte Ladigo",
-   "text": "Cave City Arkansas where I live currently",
-   "ts": 1796888337.453,
-   "rank": "plain"
-  },
   {
    "id": "20261210153956C07E6D4CC793E86D0CA7",
    "handle": "prosserlinds",
@@ -322,6 +274,54 @@
    "name": "linds✨👎🏽",
    "text": "@totalmess7 🥚🐥 xo haven’t seen u live in awhile",
    "ts": 1796888754.32,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101546194B0CDBC894498F44855E",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Only if you dream about us 😘",
+   "ts": 1796888780.612,
+   "rank": "team"
+  },
+  {
+   "id": "20261210074633F00158360654962FEA47",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@linds✨👎🏽 I need to do better. did u join an agency??  I have a premium invite",
+   "ts": 1796888793.788,
+   "rank": "team"
+  },
+  {
+   "id": "202612101546331BD268829E913D6F7907",
+   "handle": "prosserlinds",
+   "name": "linds✨👎🏽",
+   "text": "Ur lucky u got a heart me",
+   "ts": 1796888794.127,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101546498DC926CC0B45076B9404",
+   "handle": "jenniferaveryreid",
+   "name": "JennyBabyGirl 🥚🐥",
+   "text": "way to much background noise",
+   "ts": 1796888809.842,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121007465591CC5736D6639E2E76AE",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@linds✨👎🏽 🌟🌟🌟",
+   "ts": 1796888816.52,
+   "rank": "team"
+  },
+  {
+   "id": "2026121015465646F3F34DD966AC40C333",
+   "handle": "prosserlinds",
+   "name": "linds✨👎🏽",
+   "text": "@totalmess7 🥚🐥 msg me love",
+   "ts": 1796888816.741,
    "rank": "plain"
   }
  ]
