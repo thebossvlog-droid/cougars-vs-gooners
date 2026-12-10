@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:28:53.490841+00:00",
- "count": 456,
+ "generated_at": "2026-12-10T07:29:40.834185+00:00",
+ "count": 462,
  "comments": [
-  {
-   "id": "202612101521517D8310B6CFFC1638AA37",
-   "handle": "trixieterrado7",
-   "name": "Trix👩",
-   "text": "I hope you’re doing well today",
-   "ts": 1796887311.833,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210152154A8D78614B1369540A298",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "I am but I don't have an ocher",
-   "ts": 1796887315.034,
-   "rank": "team"
-  },
-  {
-   "id": "20261210152226B37CE718AB7FCD401DC8",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "ocker accent",
-   "ts": 1796887347.139,
-   "rank": "team"
-  },
-  {
-   "id": "20261210072230CBD317A2BBDE20338DDE",
-   "handle": "hotnana0385",
-   "name": "HotNana0385",
-   "text": "what is going on",
-   "ts": 1796887350.7,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100722461A6739B1627119341713",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "9 is a powerful number in many beliefs. I love that.",
-   "ts": 1796887366.996,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007225329DC0B665914C02E63C7",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "cougarcrusade.com",
-   "ts": 1796887374.041,
-   "rank": "team"
-  },
   {
    "id": "20261210072315FC31472EEF467633A2C1",
    "handle": "hotnana0385",
@@ -323,6 +275,54 @@
    "text": "@Vix 🇳🇿 🥚 🐴 haha right? I just got home.. wide awake",
    "ts": 1796887710.346,
    "rank": "team"
+  },
+  {
+   "id": "20261210072858C855DED131B6D0359580",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "Someone told me Los is married. Is that true?",
+   "ts": 1796887739.343,
+   "rank": "plain"
+  },
+  {
+   "id": "202612100728592F26D22423FB60338A7C",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Im jumpin in shower",
+   "ts": 1796887740.275,
+   "rank": "team"
+  },
+  {
+   "id": "2026121007292211563758291EAE360EA5",
+   "handle": "charlotteladigole",
+   "name": "Charlotte Ladigo",
+   "text": "he'll",
+   "ts": 1796887762.682,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121007292346319B461D1845322D0A",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "No",
+   "ts": 1796887763.473,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121007293217AC91F4505132334694",
+   "handle": "charlotteladigole",
+   "name": "Charlotte Ladigo",
+   "text": "hello",
+   "ts": 1796887772.843,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121007293258173FF3A05F9633FBCE",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "I don’t",
+   "ts": 1796887773.376,
+   "rank": "plain"
   }
  ]
 }
