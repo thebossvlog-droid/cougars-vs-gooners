@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:18:18Z",
+ "generated_at": "2026-12-10T07:19:13Z",
  "clips": [
-  {
-   "id": "20261210035110F7BF9CBE5A522A267656",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "and its calling me chicken",
-   "rank": "team",
-   "ts": 1796874670.931,
-   "url": "voice/20261210035110F7BF9CBE5A522A267656.mp3"
-  },
-  {
-   "id": "202612100351199E0D3E9599C36F271182",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 exactly lol",
-   "rank": "team",
-   "ts": 1796874679.846,
-   "url": "voice/202612100351199E0D3E9599C36F271182.mp3"
-  },
   {
    "id": "202612100351252B96F5954DF83D2BC677",
    "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
@@ -271,6 +253,24 @@
    "rank": "plain",
    "ts": 1796887058.473,
    "url": "voice/20261210071738FDB670B4D1C6A435E224.mp3"
+  },
+  {
+   "id": "2026121007182254FCD6D64F474F33E6FD",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "handle": "stevieisme2",
+   "text": "Oh sure",
+   "rank": "plain",
+   "ts": 1796887102.749,
+   "url": "voice/2026121007182254FCD6D64F474F33E6FD.mp3"
+  },
+  {
+   "id": "2026121007182801A07A74372A87338B78",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "handle": "stevieisme2",
+   "text": "Yes.",
+   "rank": "plain",
+   "ts": 1796887108.639,
+   "url": "voice/2026121007182801A07A74372A87338B78.mp3"
   }
  ]
 }
