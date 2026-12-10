@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:41:26.640945+00:00",
- "count": 506,
+ "generated_at": "2026-12-10T07:42:14.061776+00:00",
+ "count": 508,
  "comments": [
-  {
-   "id": "202612100731364B3D055F28276733F683",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "My house is on 66 but feels cold",
-   "ts": 1796887897.342,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121015321146E6C94E7ED931425DDF",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "I love it",
-   "ts": 1796887932.306,
-   "rank": "team"
-  },
   {
    "id": "20261210153244F84358E9680BA86B06E8",
    "handle": "shereen_the_queen",
@@ -323,6 +307,22 @@
    "text": "Hey boss! How's your night.",
    "ts": 1796888473.678,
    "rank": "plain"
+  },
+  {
+   "id": "202612101541521306913C0C600439F249",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "I love the boxes",
+   "ts": 1796888513.18,
+   "rank": "team"
+  },
+  {
+   "id": "202612101541596BA7CCA53BFDEC41A2AB",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "lets do this more",
+   "ts": 1796888519.896,
+   "rank": "team"
   }
  ]
 }
