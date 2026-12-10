@@ -1,7 +1,56 @@
 {
- "live": true,
+ "live": false,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T03:33:45.586580+00:00",
- "count": 0,
- "comments": []
+ "generated_at": "2026-12-10T03:34:17.875840+00:00",
+ "count": 6,
+ "comments": [
+  {
+   "id": "20261210033259F2A72E7BB4D8C22ABAA3",
+   "handle": "_amesp",
+   "name": "Amy 🌩️🩵",
+   "text": "Good evening Jacob",
+   "ts": 1796873579.431,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210033309601335013CA02C24BBCC",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "cougarcrusade.com",
+   "ts": 1796873590.175,
+   "rank": "team"
+  },
+  {
+   "id": "202612100333124C50ABAE0DE34629FF66",
+   "handle": "_amesp",
+   "name": "Amy 🌩️🩵",
+   "text": "@totalmess7 🥚🐥 Hey girlie pop",
+   "ts": 1796873593.162,
+   "rank": "plain"
+  },
+  {
+   "id": "202612100333261F8A86172772E424E086",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I'll open up my laptop give me a minute",
+   "ts": 1796873607.326,
+   "rank": "team"
+  },
+  {
+   "id": "202612100333370C79D553400CC228B9CD",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Amy 🌩️🩵 awww I love when you call me that",
+   "ts": 1796873617.639,
+   "rank": "team"
+  },
+  {
+   "id": "20261210033339FD26B30A3E38E72AF98B",
+   "handle": "jennyyysue",
+   "name": "Jennifer Armstrong❌️",
+   "text": "What do you offer",
+   "ts": 1796873620.206,
+   "rank": "plain"
+  }
+ ]
 }
