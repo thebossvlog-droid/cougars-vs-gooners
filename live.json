@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:18:31.791300+00:00",
- "count": 399,
+ "generated_at": "2026-12-10T07:19:18.873114+00:00",
+ "count": 404,
  "comments": [
-  {
-   "id": "202612101511093122FB8304A9CE6C4B49",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Just do it as soon as you come in",
-   "ts": 1796886669.998,
-   "rank": "team"
-  },
-  {
-   "id": "2026121015111374C258FDFFDFA63EA125",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "so true Messy",
-   "ts": 1796886673.676,
-   "rank": "team"
-  },
-  {
-   "id": "20261210071121EF92252DF8B30332C153",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Yeah. I get it. I mod for several creators",
-   "ts": 1796886681.408,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210071151EA8B2EFC87A9E2334E8A",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I get it",
-   "ts": 1796886712.044,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210071202E6D9D758B5A1D0344503",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I've joined your Fan Club for 2 months!",
-   "ts": 1796886723.024,
-   "rank": "plain"
-  },
   {
    "id": "202612100712326FD97DF1648A3433FB29",
    "handle": "stevieisme2",
@@ -323,6 +283,46 @@
    "text": "Yes.",
    "ts": 1796887108.639,
    "rank": "plain"
+  },
+  {
+   "id": "2026121007184279CE94777454E033D8E7",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "🤣🤣🤣🤣",
+   "ts": 1796887122.524,
+   "rank": "team"
+  },
+  {
+   "id": "20261210151857132C0639AEE9856CA130",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "that's too funny",
+   "ts": 1796887137.676,
+   "rank": "team"
+  },
+  {
+   "id": "202612101518570DCE1025ABC6F82A79E6",
+   "handle": "thunderstorms027",
+   "name": "Zero",
+   "text": "Hey",
+   "ts": 1796887137.822,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210071904D4C68016039592333199",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "🤯🤯🤯🤯",
+   "ts": 1796887145.073,
+   "rank": "team"
+  },
+  {
+   "id": "20261210151906B4F28B53157D91370BA5",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "It thinks Stevie is Steve",
+   "ts": 1796887147.075,
+   "rank": "team"
   }
  ]
 }
