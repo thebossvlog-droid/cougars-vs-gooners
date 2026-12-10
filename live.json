@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:34:21.177338+00:00",
- "count": 476,
+ "generated_at": "2026-12-10T07:35:08.580617+00:00",
+ "count": 480,
  "comments": [
-  {
-   "id": "2026121007252740648C4C36200433DA39",
-   "handle": "hotnana0385",
-   "name": "HotNana0385",
-   "text": "okay got the email",
-   "ts": 1796887527.79,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121015253393849C1DF5929466D715",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "hi beautiful Paintress",
-   "ts": 1796887534.423,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007254100CEE084C5B906343FFC",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Vix 🇳🇿 🥚 🐴 oh me either!! Doesn’t feel like Christmas to me nor have I had the time.. I love U",
-   "ts": 1796887541.679,
-   "rank": "team"
-  },
-  {
-   "id": "202612100725512C28D2F9B8F6993422AD",
-   "handle": "hotnana0385",
-   "name": "HotNana0385",
-   "text": "okay",
-   "ts": 1796887552.587,
-   "rank": "plain"
-  },
   {
    "id": "20261210152600BB20D92A48CC9A6E20E1",
    "handle": "nzvicki",
@@ -322,6 +290,38 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "true",
    "ts": 1796888059.254,
+   "rank": "team"
+  },
+  {
+   "id": "20261210153434310F6D67551D443D7447",
+   "handle": "gwynethnicole_07",
+   "name": "❣️🏍HERR🅰️ 🏍️❣️",
+   "text": "hii",
+   "ts": 1796888075.006,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101534391812E16DDF52576B6A06",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "safe space",
+   "ts": 1796888079.536,
+   "rank": "team"
+  },
+  {
+   "id": "202612101534541A431EDA200D6B6E61FF",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "we i did",
+   "ts": 1796888094.902,
+   "rank": "team"
+  },
+  {
+   "id": "202612101535001A431EDA200D6B6E63A4",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "well i did",
+   "ts": 1796888101.276,
    "rank": "team"
   }
  ]
