@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:20:07.403608+00:00",
- "count": 406,
+ "generated_at": "2026-12-10T07:20:54.065205+00:00",
+ "count": 409,
  "comments": [
-  {
-   "id": "20261210151319F087AC8DBA3D20671E86",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Bos belt",
-   "ts": 1796886800.023,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007133182C8B4ACE5560934A3CC",
-   "handle": "josegomez._.06",
-   "name": "𝓙𝓸𝓼𝓮 𝓰𝓸𝓶𝓮𝔃",
-   "text": "W totalmess",
-   "ts": 1796886811.671,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100713530C996703D277AA3482DB",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I’m going to bed",
-   "ts": 1796886834.221,
-   "rank": "plain"
-  },
   {
    "id": "2026121007135818B85646DB3A7632E552",
    "handle": "josegomez._.06",
@@ -323,6 +299,30 @@
    "text": "Welcome in everyone. Follow the host and join the team.",
    "ts": 1796887205.077,
    "rank": "team"
+  },
+  {
+   "id": "202612101520117F9F44D5606743665B7D",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "I read some and take a break too",
+   "ts": 1796887211.784,
+   "rank": "team"
+  },
+  {
+   "id": "20261210072012945BBD629FF48E34A574",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "My numerology number is 9",
+   "ts": 1796887212.847,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210152047EC1AFDCC094C6B6A72BE",
+   "handle": "shahab.khan.durrani7",
+   "name": "Durrani",
+   "text": "I need gf",
+   "ts": 1796887247.437,
+   "rank": "plain"
   }
  ]
 }
