@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T03:49:16Z",
+ "generated_at": "2026-12-10T03:50:09Z",
  "clips": [
-  {
-   "id": "20261208093353D94BA5352F8F74E5A32C",
-   "name": "Vixxen_Sixx",
-   "handle": "ms_vixxen_sixx6",
-   "text": "You need a lady with magical finding powers… like me ☺️😇",
-   "rank": "plain",
-   "ts": 1796722434.314,
-   "url": "voice/20261208093353D94BA5352F8F74E5A32C.mp3"
-  },
-  {
-   "id": "20261208173403ACD839B6480E99C48F25",
-   "name": "N!@",
-   "handle": "tovinia.sammie",
-   "text": "Yes",
-   "rank": "plain",
-   "ts": 1796722444.361,
-   "url": "voice/20261208173403ACD839B6480E99C48F25.mp3"
-  },
   {
    "id": "20261208173442456A631B34461CE95F69",
    "name": "queen❤️alpha🌹1985",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796874520.339,
    "url": "voice/20261210034839BD74049F7DF2A725A535.mp3"
+  },
+  {
+   "id": "20261210034934D76789886F61A22AF07A",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "she has lipstick on her teeth",
+   "rank": "team",
+   "ts": 1796874574.759,
+   "url": "voice/20261210034934D76789886F61A22AF07A.mp3"
+  },
+  {
+   "id": "20261210034940DD9B35EB5A11EB273387",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "it works sometimes, you will figure it out",
+   "rank": "team",
+   "ts": 1796874581.029,
+   "url": "voice/20261210034940DD9B35EB5A11EB273387.mp3"
   }
  ]
 }
