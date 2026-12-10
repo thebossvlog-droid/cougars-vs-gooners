@@ -1,6 +1,6 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:32:05Z",
+ "generated_at": "2026-12-10T07:32:53Z",
  "clips": [
   {
    "id": "20261210043534F88E44CE8AE8F22D86FF",
@@ -694,6 +694,24 @@
    "rank": "plain",
    "ts": 1796887897.342,
    "url": "voice/202612100731364B3D055F28276733F683.mp3"
+  },
+  {
+   "id": "2026121015321146E6C94E7ED931425DDF",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "I love it",
+   "rank": "team",
+   "ts": 1796887932.306,
+   "url": "voice/2026121015321146E6C94E7ED931425DDF.mp3"
+  },
+  {
+   "id": "20261210153244F84358E9680BA86B06E8",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "I love it too",
+   "rank": "team",
+   "ts": 1796887965.262,
+   "url": "voice/20261210153244F84358E9680BA86B06E8.mp3"
   }
  ]
 }
