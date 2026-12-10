@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:43:00.752809+00:00",
- "count": 514,
+ "generated_at": "2026-12-10T07:43:51.529787+00:00",
+ "count": 517,
  "comments": [
-  {
-   "id": "2026121007333050DC7F60DECFB233759C",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Work tomorrow!",
-   "ts": 1796888011.529,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121015341845DF4BB96B0D65411F5F",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "true",
-   "ts": 1796888059.254,
-   "rank": "team"
-  },
-  {
-   "id": "20261210153434310F6D67551D443D7447",
-   "handle": "gwynethnicole_07",
-   "name": "❣️🏍HERR🅰️ 🏍️❣️",
-   "text": "hii",
-   "ts": 1796888075.006,
-   "rank": "plain"
-  },
   {
    "id": "202612101534391812E16DDF52576B6A06",
    "handle": "shereen_the_queen",
@@ -322,6 +298,30 @@
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
    "text": "100% Julie",
    "ts": 1796888576.496,
+   "rank": "team"
+  },
+  {
+   "id": "202612101543149E062426554FAB4308D7",
+   "handle": "prosserlinds",
+   "name": "linds✨👎🏽",
+   "text": "Rachel’s a hottie",
+   "ts": 1796888594.934,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121015432987C55375631C1A3C0C03",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Load faster 🤣🤣🤣🤣🤣",
+   "ts": 1796888610.383,
+   "rank": "team"
+  },
+  {
+   "id": "202612100743411EF19D79417CB034D226",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 yess 💋💋",
+   "ts": 1796888621.802,
    "rank": "team"
   }
  ]
