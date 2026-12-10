@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:24:51.118019+00:00",
- "count": 434,
+ "generated_at": "2026-12-10T07:25:39.782188+00:00",
+ "count": 438,
  "comments": [
-  {
-   "id": "20261210071805F9B1EF796865F134D198",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I’ll send you the prompt",
-   "ts": 1796887085.715,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210071816DA1E6EFBF0501133FA3D",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "10 for sure",
-   "ts": 1796887096.98,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007182254FCD6D64F474F33E6FD",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Oh sure",
-   "ts": 1796887102.749,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210151823D4BBABAC6F573238169D",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "🤣🤣🤣🤣🤣",
-   "ts": 1796887104.417,
-   "rank": "team"
-  },
   {
    "id": "2026121007182801A07A74372A87338B78",
    "handle": "stevieisme2",
@@ -322,6 +290,38 @@
    "name": "Vix 🇳🇿 🥚 🐴",
    "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I’m not :(",
    "ts": 1796887482.913,
+   "rank": "team"
+  },
+  {
+   "id": "202612101525187A3DE6CB6685506DE47E",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Baby chick 🐤",
+   "ts": 1796887519.311,
+   "rank": "team"
+  },
+  {
+   "id": "20261210152524AAC19A00F0F3DC6D032F",
+   "handle": "jenniferaveryreid",
+   "name": "JennyBabyGirl 🥚🐥",
+   "text": "just there playing the games",
+   "ts": 1796887524.777,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121007252740648C4C36200433DA39",
+   "handle": "hotnana0385",
+   "name": "HotNana0385",
+   "text": "okay got the email",
+   "ts": 1796887527.79,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121015253393849C1DF5929466D715",
+   "handle": "shereen_the_queen",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "text": "hi beautiful Paintress",
+   "ts": 1796887534.423,
    "rank": "team"
   }
  ]
