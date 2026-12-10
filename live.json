@@ -1,33 +1,9 @@
 {
- "live": true,
+ "live": false,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T04:35:35.266061+00:00",
- "count": 214,
+ "generated_at": "2026-12-10T04:36:36.426871+00:00",
+ "count": 217,
  "comments": [
-  {
-   "id": "20261210122114BD2A096DC16A40364CDD",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@totalmess7 🥚🐥 wooo I gotta go for a bit the nurse is coming to do stuff",
-   "ts": 1796876475.67,
-   "rank": "team"
-  },
-  {
-   "id": "202612100421197219A90B3302B2274DD0",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "omgawd tt stop muting me",
-   "ts": 1796876480.33,
-   "rank": "team"
-  },
-  {
-   "id": "20261210042130F4205D4DDF1B702C650E",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "I wanna lick your cone",
-   "ts": 1796876491.6,
-   "rank": "team"
-  },
   {
    "id": "20261210042138EEE1FE12D3559123E48F",
    "handle": "totalmess7",
@@ -322,6 +298,30 @@
    "name": "totalmess7 🥚🐥",
    "text": "now it's back to zero",
    "ts": 1796877285.154,
+   "rank": "team"
+  },
+  {
+   "id": "202612100435084E117691CF322628EB8F",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "I didn't know it could be on a timer",
+   "ts": 1796877309.352,
+   "rank": "team"
+  },
+  {
+   "id": "20261210043534F88E44CE8AE8F22D86FF",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "it wont say my dirty stick comments",
+   "ts": 1796877334.578,
+   "rank": "team"
+  },
+  {
+   "id": "202612100435457C0653D0ED4A7824F1CD",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "just a way for viewers to send live fest now",
+   "ts": 1796877346.333,
    "rank": "team"
   }
  ]
