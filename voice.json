@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:16:26Z",
+ "generated_at": "2026-12-10T07:17:24Z",
  "clips": [
-  {
-   "id": "20261210035006055E615C4EDE5625F360",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "its talking to me right now",
-   "rank": "team",
-   "ts": 1796874607.076,
-   "url": "voice/20261210035006055E615C4EDE5625F360.mp3"
-  },
-  {
-   "id": "20261210035010D84F5ACD78E9F9263AD9",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "now it stopped",
-   "rank": "team",
-   "ts": 1796874611.996,
-   "url": "voice/20261210035010D84F5ACD78E9F9263AD9.mp3"
-  },
   {
    "id": "2026121003502363A58ABB5BB6AC269660",
    "name": "totalmess7 🥚🐥",
@@ -271,6 +253,24 @@
    "rank": "team",
    "ts": 1796886964.743,
    "url": "voice/20261210151604AB1DF9EEE6E21F6300E7.mp3"
+  },
+  {
+   "id": "20261210151630D3D23FADFB83B869AB88",
+   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
+   "handle": "shereen_the_queen",
+   "text": "my time to go home",
+   "rank": "team",
+   "ts": 1796886990.735,
+   "url": "voice/20261210151630D3D23FADFB83B869AB88.mp3"
+  },
+  {
+   "id": "20261210151650833CE8E28BF5EE2E3153",
+   "name": "vallentine sanchez",
+   "handle": "vallentine.sanchez",
+   "text": "I like uu",
+   "rank": "plain",
+   "ts": 1796887011.278,
+   "url": "voice/20261210151650833CE8E28BF5EE2E3153.mp3"
   }
  ]
 }
