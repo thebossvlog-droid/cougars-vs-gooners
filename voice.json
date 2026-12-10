@@ -1,6 +1,6 @@
 {
  "live": true,
- "generated_at": "2026-12-10T07:47:20Z",
+ "generated_at": "2026-12-10T07:47:59Z",
  "clips": [
   {
    "id": "20261210043534F88E44CE8AE8F22D86FF",
@@ -1270,6 +1270,42 @@
    "rank": "plain",
    "ts": 1796888816.741,
    "url": "voice/2026121015465646F3F34DD966AC40C333.mp3"
+  },
+  {
+   "id": "2026121007470078A4B242A9874C32FF74",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Jacob’s hot",
+   "rank": "team",
+   "ts": 1796888821.207,
+   "url": "voice/2026121007470078A4B242A9874C32FF74.mp3"
+  },
+  {
+   "id": "2026121015472652ED8904A5FFC5694F71",
+   "name": "linds✨👎🏽",
+   "handle": "prosserlinds",
+   "text": "Tikfinity sucks",
+   "rank": "plain",
+   "ts": 1796888846.465,
+   "url": "voice/2026121015472652ED8904A5FFC5694F71.mp3"
+  },
+  {
+   "id": "202612101547362AC1BFA5B41CB241D05E",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "It will!  You’ll get it right",
+   "rank": "team",
+   "ts": 1796888857.808,
+   "url": "voice/202612101547362AC1BFA5B41CB241D05E.mp3"
+  },
+  {
+   "id": "20261210154737EBC42199D11A2A6B7464",
+   "name": "linds✨👎🏽",
+   "handle": "prosserlinds",
+   "text": "Suuureee",
+   "rank": "plain",
+   "ts": 1796888858.084,
+   "url": "voice/20261210154737EBC42199D11A2A6B7464.mp3"
   }
  ]
 }
