@@ -758,7 +758,7 @@
     var item = speechQ.shift();
     var clean = speakable(item.text);
     if(!clean){ speakNext(); return; }
-    var u = new SpeechSynthesisUtterance((item.name || item.handle) + " says: " + clean.slice(0, 220));
+    var u = new SpeechSynthesisUtterance(clean.slice(0, 220));   /* v3: NO NAMES spoken \u2014 just what she said, in her voice */
     var v = pickVoice(item.rank);
     if(v) u.voice = v;
     if(item.rank === "team"){ u.pitch = 1.08; u.rate = 1.06; }
