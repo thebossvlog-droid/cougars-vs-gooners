@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:47:01.814719+00:00",
- "count": 535,
+ "generated_at": "2026-12-10T07:47:49.585416+00:00",
+ "count": 539,
  "comments": [
-  {
-   "id": "20261210153956C07E6D4CC793E86D0CA7",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "Hii total",
-   "ts": 1796888397.363,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210154011B7B1F99AE7979741F841",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "How u been",
-   "ts": 1796888411.829,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007401143FB08DDB7D68E2EBE12",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@linds✨👎🏽 🧡💛💜",
-   "ts": 1796888412.126,
-   "rank": "team"
-  },
-  {
-   "id": "20261210154017A1CBC2C72C344961DBC1",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "🤣🤣🤣. Do I sound like that",
-   "ts": 1796888418.511,
-   "rank": "team"
-  },
   {
    "id": "2026121007402804A28B98507AF22DEBE1",
    "handle": "totalmess7",
@@ -322,6 +290,38 @@
    "name": "linds✨👎🏽",
    "text": "@totalmess7 🥚🐥 msg me love",
    "ts": 1796888816.741,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121007470078A4B242A9874C32FF74",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Jacob’s hot",
+   "ts": 1796888821.207,
+   "rank": "team"
+  },
+  {
+   "id": "2026121015472652ED8904A5FFC5694F71",
+   "handle": "prosserlinds",
+   "name": "linds✨👎🏽",
+   "text": "Tikfinity sucks",
+   "ts": 1796888846.465,
+   "rank": "plain"
+  },
+  {
+   "id": "202612101547362AC1BFA5B41CB241D05E",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "It will!  You’ll get it right",
+   "ts": 1796888857.808,
+   "rank": "team"
+  },
+  {
+   "id": "20261210154737EBC42199D11A2A6B7464",
+   "handle": "prosserlinds",
+   "name": "linds✨👎🏽",
+   "text": "Suuureee",
+   "ts": 1796888858.084,
    "rank": "plain"
   }
  ]
