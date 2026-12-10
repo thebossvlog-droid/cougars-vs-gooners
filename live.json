@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-10T07:17:46.961523+00:00",
- "count": 393,
+ "generated_at": "2026-12-10T07:18:31.791300+00:00",
+ "count": 399,
  "comments": [
-  {
-   "id": "202612100709205B6EB8A0F257B33A5B5E",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "Yeah. Same",
-   "ts": 1796886561.373,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101509548321C50D89E4B142F277",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "omg i have over 999",
-   "ts": 1796886594.735,
-   "rank": "team"
-  },
-  {
-   "id": "20261210071007495C2188BFC737343557",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I think he was moody when he told me to leave",
-   "ts": 1796886607.84,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210151038EE390B84A0159164EAEC",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "that happens to Jacob but yes he is sensitive",
-   "ts": 1796886638.956,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007103883536A3FD71B76340565",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I do that all the time. He was mad about something",
-   "ts": 1796886639.138,
-   "rank": "plain"
-  },
-  {
-   "id": "202612100711065F7B1526E5069D336373",
-   "handle": "stevieisme2",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "text": "I've joined your Fan Club for 1 month!",
-   "ts": 1796886666.665,
-   "rank": "plain"
-  },
   {
    "id": "202612101511093122FB8304A9CE6C4B49",
    "handle": "nzvicki",
@@ -322,6 +274,54 @@
    "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
    "text": "Chat gpt also gave me a numerical reading on my name and birthday",
    "ts": 1796887058.473,
+   "rank": "plain"
+  },
+  {
+   "id": "202612100717529DA21EBC857CB632D318",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Yeah like 10-15 minutes behind",
+   "ts": 1796887073.109,
+   "rank": "team"
+  },
+  {
+   "id": "20261210071805F9B1EF796865F134D198",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "I’ll send you the prompt",
+   "ts": 1796887085.715,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210071816DA1E6EFBF0501133FA3D",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "10 for sure",
+   "ts": 1796887096.98,
+   "rank": "team"
+  },
+  {
+   "id": "2026121007182254FCD6D64F474F33E6FD",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "Oh sure",
+   "ts": 1796887102.749,
+   "rank": "plain"
+  },
+  {
+   "id": "20261210151823D4BBABAC6F573238169D",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "🤣🤣🤣🤣🤣",
+   "ts": 1796887104.417,
+   "rank": "team"
+  },
+  {
+   "id": "2026121007182801A07A74372A87338B78",
+   "handle": "stevieisme2",
+   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
+   "text": "Yes.",
+   "ts": 1796887108.639,
    "rank": "plain"
   }
  ]
