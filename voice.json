@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:28:34Z",
+ "generated_at": "2026-12-11T08:29:12Z",
  "clips": [
-  {
-   "id": "20261210151857132C0639AEE9856CA130",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "that's too funny",
-   "rank": "team",
-   "ts": 1796887137.676,
-   "url": "voice/20261210151857132C0639AEE9856CA130.mp3"
-  },
   {
    "id": "202612101518570DCE1025ABC6F82A79E6",
    "name": "Zero",
@@ -1351,6 +1342,15 @@
    "rank": "team",
    "ts": 1796977696.824,
    "url": "voice/20261211082816D384674B168BB833C90E.mp3"
+  },
+  {
+   "id": "20261211082844972D02324392B32F05DC",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 no I feel horrible esp when he gets upset 😢",
+   "rank": "plain",
+   "ts": 1796977724.458,
+   "url": "voice/20261211082844972D02324392B32F05DC.mp3"
   }
  ]
 }
