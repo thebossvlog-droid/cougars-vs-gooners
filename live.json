@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:29:08.676458+00:00",
- "count": 24,
+ "generated_at": "2026-12-11T08:29:55.641667+00:00",
+ "count": 27,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -194,6 +194,30 @@
    "name": "🖤carisa🖤",
    "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 no I feel horrible esp when he gets upset 😢",
    "ts": 1796977724.458,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121108292208CF68CAF6EFA22DDEB9",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Idk what to do anymore e",
+   "ts": 1796977762.819,
+   "rank": "plain"
+  },
+  {
+   "id": "202612110829278DA0C9C778FE7839490D",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🖤carisa🖤 I understand….. 😘he only gets upset if people don’t put the ❤️",
+   "ts": 1796977768.699,
+   "rank": "team"
+  },
+  {
+   "id": "202612110829289EE45E6D049B962DA2D8",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "It’s not just u",
+   "ts": 1796977769.207,
    "rank": "plain"
   }
  ]
