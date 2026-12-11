@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:03:40.363422+00:00",
- "count": 417,
+ "generated_at": "2026-12-11T11:04:25.088518+00:00",
+ "count": 419,
  "comments": [
-  {
-   "id": "20261211104041E7BA81F85CBFED00B717",
-   "handle": "scorpioqueen_1301",
-   "name": "Rhondie",
-   "text": "When the last days",
-   "ts": 1796985641.562,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211104041AE6799672331AA00B516",
-   "handle": "luvtopfuel",
-   "name": "RogueOverMaybe ❌",
-   "text": "Idk",
-   "ts": 1796985642.106,
-   "rank": "plain"
-  },
   {
    "id": "20261211104058EAA90A73C0B20100B4F9",
    "handle": "scorpioqueen_1301",
@@ -323,6 +307,22 @@
    "text": "🥰🥰🥰",
    "ts": 1796986996.947,
    "rank": "plain"
+  },
+  {
+   "id": "20261211190339720434F9D567DA041576",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Play ladies",
+   "ts": 1796987020.133,
+   "rank": "team"
+  },
+  {
+   "id": "20261211190349EA252B82F19A820213E8",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Show our man some love",
+   "ts": 1796987030.46,
+   "rank": "team"
   }
  ]
 }
