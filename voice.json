@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:06:10Z",
+ "generated_at": "2026-12-11T10:07:08Z",
  "clips": [
-  {
-   "id": "20261211082844972D02324392B32F05DC",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 no I feel horrible esp when he gets upset 😢",
-   "rank": "plain",
-   "ts": 1796977724.458,
-   "url": "voice/20261211082844972D02324392B32F05DC.mp3"
-  },
-  {
-   "id": "2026121108292208CF68CAF6EFA22DDEB9",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Idk what to do anymore e",
-   "rank": "plain",
-   "ts": 1796977762.819,
-   "url": "voice/2026121108292208CF68CAF6EFA22DDEB9.mp3"
-  },
-  {
-   "id": "202612110829278DA0C9C778FE7839490D",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🖤carisa🖤 I understand….. 😘he only gets upset if people don’t put the ❤️",
-   "rank": "team",
-   "ts": 1796977768.699,
-   "url": "voice/202612110829278DA0C9C778FE7839490D.mp3"
-  },
-  {
-   "id": "202612110829289EE45E6D049B962DA2D8",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "It’s not just u",
-   "rank": "plain",
-   "ts": 1796977769.207,
-   "url": "voice/202612110829289EE45E6D049B962DA2D8.mp3"
-  },
-  {
-   "id": "20261211163006DB4082D45F66D069E3C4",
-   "name": "@mama_geeee",
-   "handle": "mama_geeee",
-   "text": "hi Jacob",
-   "rank": "plain",
-   "ts": 1796977807.435,
-   "url": "voice/20261211163006DB4082D45F66D069E3C4.mp3"
-  },
-  {
-   "id": "2026121116301484078651436A9F4A3885",
-   "name": "@mama_geeee",
-   "handle": "mama_geeee",
-   "text": "how are u today?",
-   "rank": "plain",
-   "ts": 1796977815.196,
-   "url": "voice/2026121116301484078651436A9F4A3885.mp3"
-  },
   {
    "id": "2026121108311063F7C2553232ED2D8DDD",
    "name": "🖤carisa🖤",
@@ -1351,6 +1297,60 @@
    "rank": "plain",
    "ts": 1796983554.739,
    "url": "voice/20261211100554149F609EF9270E00438C.mp3"
+  },
+  {
+   "id": "2026121110060978F8B8216A632F003F3A",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hahaha mines growing lol",
+   "rank": "plain",
+   "ts": 1796983569.883,
+   "url": "voice/2026121110060978F8B8216A632F003F3A.mp3"
+  },
+  {
+   "id": "20261211100615F1838974F93262004E4A",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "It’s for my eyes only 😁😁😁😁",
+   "rank": "team",
+   "ts": 1796983576.501,
+   "url": "voice/20261211100615F1838974F93262004E4A.mp3"
+  },
+  {
+   "id": "20261211180623A8A42F0D5FB0C50314A6",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "I have a lot of ideas for content about you 🤪🤪🤪",
+   "rank": "plain",
+   "ts": 1796983584.398,
+   "url": "voice/20261211180623A8A42F0D5FB0C50314A6.mp3"
+  },
+  {
+   "id": "20261211100625FFAD41303D5AE5004638",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 hehehe do it!!",
+   "rank": "team",
+   "ts": 1796983585.646,
+   "url": "voice/20261211100625FFAD41303D5AE5004638.mp3"
+  },
+  {
+   "id": "202612111806294740224E8D8B8404BF3D",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Get off over here 😛",
+   "rank": "team",
+   "ts": 1796983590.447,
+   "url": "voice/202612111806294740224E8D8B8404BF3D.mp3"
+  },
+  {
+   "id": "202612111006331749F86CC3A321004775",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 good idea!",
+   "rank": "plain",
+   "ts": 1796983594.411,
+   "url": "voice/202612111006331749F86CC3A321004775.mp3"
   }
  ]
 }
