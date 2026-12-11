@@ -1,70 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:54:38Z",
+ "generated_at": "2026-12-11T08:56:27Z",
  "clips": [
-  {
-   "id": "20261210153653BE38DE80B0A2396A31D4",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "im driving",
-   "rank": "team",
-   "ts": 1796888213.738,
-   "url": "voice/20261210153653BE38DE80B0A2396A31D4.mp3"
-  },
-  {
-   "id": "20261210153653E0295D68452E33630B23",
-   "name": "Michael Jackson 💃🤙💔💃🚁",
-   "handle": "gujjarg0871",
-   "text": "Michael Jackson dancer please call me",
-   "rank": "plain",
-   "ts": 1796888214.09,
-   "url": "voice/20261210153653E0295D68452E33630B23.mp3"
-  },
-  {
-   "id": "202612101536552784EAD25FF63A390368",
-   "name": "Michael Jackson 💃🤙💔💃🚁",
-   "handle": "gujjarg0871",
-   "text": "Michael Jackson dancer please call me",
-   "rank": "plain",
-   "ts": 1796888216.147,
-   "url": "voice/202612101536552784EAD25FF63A390368.mp3"
-  },
-  {
-   "id": "202612101537101812E16DDF52576B92DD",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "5.30pm",
-   "rank": "team",
-   "ts": 1796888231.499,
-   "url": "voice/202612101537101812E16DDF52576B92DD.mp3"
-  },
-  {
-   "id": "202612101537144D06C4FB8AD2F36BD185",
-   "name": "Michael Jackson 💃🤙💔💃🚁",
-   "handle": "gujjarg0871",
-   "text": "Michael Jackson dancer please call me",
-   "rank": "plain",
-   "ts": 1796888234.756,
-   "url": "voice/202612101537144D06C4FB8AD2F36BD185.mp3"
-  },
-  {
-   "id": "20261210153714551F39548A071B413916",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "830 for vixy",
-   "rank": "team",
-   "ts": 1796888234.936,
-   "url": "voice/20261210153714551F39548A071B413916.mp3"
-  },
-  {
-   "id": "202612101537316E3E859F7255C464AAAD",
-   "name": "Stanley",
-   "handle": "stanley536m0",
-   "text": "hello",
-   "rank": "plain",
-   "ts": 1796888252.03,
-   "url": "voice/202612101537316E3E859F7255C464AAAD.mp3"
-  },
   {
    "id": "2026121015373126972224F4F0256BE450",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1288,69 @@
    "rank": "plain",
    "ts": 1796979249.824,
    "url": "voice/202612111654096E259CD937F9F70037C9.mp3"
+  },
+  {
+   "id": "20261211165435BAFD7DC9F8525A009D64",
+   "name": "✨🩵Princess🩵✨",
+   "handle": "herbaalpriincess",
+   "text": "Oops I’m on my back up lol",
+   "rank": "plain",
+   "ts": 1796979275.91,
+   "url": "voice/20261211165435BAFD7DC9F8525A009D64.mp3"
+  },
+  {
+   "id": "20261211165443A82D5AA234C170004BB6",
+   "name": "✨🩵Princess🩵✨",
+   "handle": "herbaalpriincess",
+   "text": "Brb",
+   "rank": "plain",
+   "ts": 1796979283.829,
+   "url": "voice/20261211165443A82D5AA234C170004BB6.mp3"
+  },
+  {
+   "id": "20261211085458D2E9045521E3610041A3",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@✨🩵Princess🩵✨ lol",
+   "rank": "team",
+   "ts": 1796979298.463,
+   "url": "voice/20261211085458D2E9045521E3610041A3.mp3"
+  },
+  {
+   "id": "20261211165502F5D05A8A3953055288AC",
+   "name": "carol",
+   "handle": "carolkwp855",
+   "text": "hello guapo",
+   "rank": "plain",
+   "ts": 1796979302.884,
+   "url": "voice/20261211165502F5D05A8A3953055288AC.mp3"
+  },
+  {
+   "id": "20261211165520F6628F013DD818008EAC",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "handle": "herbalpriincess",
+   "text": "Much better",
+   "rank": "plain",
+   "ts": 1796979320.596,
+   "url": "voice/20261211165520F6628F013DD818008EAC.mp3"
+  },
+  {
+   "id": "202612111655291EFF4812FC282A0034E5",
+   "name": "I'm chepkor.",
+   "handle": "naomykirui31",
+   "text": "Hello",
+   "rank": "plain",
+   "ts": 1796979329.947,
+   "url": "voice/202612111655291EFF4812FC282A0034E5.mp3"
+  },
+  {
+   "id": "20261211165541D7CFB6669FF3446179A1",
+   "name": "chingmelon",
+   "handle": "chingmelon",
+   "text": "hi I'm from Philippines I'm still watching",
+   "rank": "plain",
+   "ts": 1796979342.117,
+   "url": "voice/20261211165541D7CFB6669FF3446179A1.mp3"
   }
  ]
 }
