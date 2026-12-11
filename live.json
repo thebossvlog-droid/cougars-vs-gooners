@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:59:13.703177+00:00",
- "count": 112,
+ "generated_at": "2026-12-11T09:02:22.166798+00:00",
+ "count": 113,
  "comments": [
-  {
-   "id": "202612110845245A42C7B415A3430022F7",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Anything I make from the lives, I exchange for coins to make up from what I’m negative",
-   "ts": 1796978725.447,
-   "rank": "plain"
-  },
   {
    "id": "2026121108452799C9B3DC1F50580023C1",
    "handle": "justmejulesxo",
@@ -322,6 +314,14 @@
    "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
    "text": "well i come in when I see ya and throw some love so maybe one day you will know more 🎶 😌",
    "ts": 1796979549.563,
+   "rank": "plain"
+  },
+  {
+   "id": "202612110901380235129878DF8D005238",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "wtf does that even mean !?",
+   "ts": 1796979699.066,
    "rank": "plain"
   }
  ]
