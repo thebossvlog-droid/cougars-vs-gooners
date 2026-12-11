@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:44:12Z",
+ "generated_at": "2026-12-11T08:45:05Z",
  "clips": [
-  {
-   "id": "2026121015280050C6311DE8C9546A45D4",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Don’t nap ! I’m awake!",
-   "rank": "team",
-   "ts": 1796887680.663,
-   "url": "voice/2026121015280050C6311DE8C9546A45D4.mp3"
-  },
-  {
-   "id": "20261210152815D5DB0356EBC64E69C506",
-   "name": "Karen",
-   "handle": "user1021306494917",
-   "text": "im doing laundry",
-   "rank": "plain",
-   "ts": 1796887696.409,
-   "url": "voice/20261210152815D5DB0356EBC64E69C506.mp3"
-  },
-  {
-   "id": "202612100728226DF16DD963FFA8344C35",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "People just let me be stupid",
-   "rank": "plain",
-   "ts": 1796887703.372,
-   "url": "voice/202612100728226DF16DD963FFA8344C35.mp3"
-  },
   {
    "id": "20261210072829B690CC2F98840A349090",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796978627.954,
    "url": "voice/202612110843473F77939A19101B001850.mp3"
+  },
+  {
+   "id": "20261211084414CEA1A629BBF482002DB9",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 🫶🏼💕🫶🏼💕🫶🏼💕",
+   "rank": "team",
+   "ts": 1796978654.68,
+   "url": "voice/20261211084414CEA1A629BBF482002DB9.mp3"
+  },
+  {
+   "id": "20261211164435416D003346F2B22BB858",
+   "name": "Caroline",
+   "handle": "carolineanyango361",
+   "text": "hi",
+   "rank": "plain",
+   "ts": 1796978675.869,
+   "url": "voice/20261211164435416D003346F2B22BB858.mp3"
+  },
+  {
+   "id": "20261211084454F908A37ACC5FDF002482",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 plus I still can’t find a job. Just a horrible time",
+   "rank": "plain",
+   "ts": 1796978694.643,
+   "url": "voice/20261211084454F908A37ACC5FDF002482.mp3"
   }
  ]
 }
