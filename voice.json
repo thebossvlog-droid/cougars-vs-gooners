@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:54:01Z",
+ "generated_at": "2026-12-11T08:54:38Z",
  "clips": [
-  {
-   "id": "202612101534541A431EDA200D6B6E61FF",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "we i did",
-   "rank": "team",
-   "ts": 1796888094.902,
-   "url": "voice/202612101534541A431EDA200D6B6E61FF.mp3"
-  },
-  {
-   "id": "202612101535001A431EDA200D6B6E63A4",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "well i did",
-   "rank": "team",
-   "ts": 1796888101.276,
-   "url": "voice/202612101535001A431EDA200D6B6E63A4.mp3"
-  },
-  {
-   "id": "20261210153621ED927337B60AE26B7B9C",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "well i came in",
-   "rank": "team",
-   "ts": 1796888181.716,
-   "url": "voice/20261210153621ED927337B60AE26B7B9C.mp3"
-  },
   {
    "id": "20261210153653BE38DE80B0A2396A31D4",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796979210.707,
    "url": "voice/202612111653306ECBFFEB4ED1D3008B4B.mp3"
+  },
+  {
+   "id": "2026121116533883CDB80446E8B2007598",
+   "name": "✨🩵Princess🩵✨",
+   "handle": "herbaalpriincess",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 hey beautiful!",
+   "rank": "plain",
+   "ts": 1796979218.754,
+   "url": "voice/2026121116533883CDB80446E8B2007598.mp3"
+  },
+  {
+   "id": "20261211165353CD7F4FBE84348C002D70",
+   "name": "Queen ENERGETIC KE🇰🇪💪💥",
+   "handle": "brijoofficiall2",
+   "text": "hi",
+   "rank": "plain",
+   "ts": 1796979233.696,
+   "url": "voice/20261211165353CD7F4FBE84348C002D70.mp3"
+  },
+  {
+   "id": "202612111654096E259CD937F9F70037C9",
+   "name": "Queen ENERGETIC KE🇰🇪💪💥",
+   "handle": "brijoofficiall2",
+   "text": "hi everyone 🤗",
+   "rank": "plain",
+   "ts": 1796979249.824,
+   "url": "voice/202612111654096E259CD937F9F70037C9.mp3"
   }
  ]
 }
