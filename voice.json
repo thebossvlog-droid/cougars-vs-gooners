@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:48:15Z",
+ "generated_at": "2026-12-11T10:48:59Z",
  "clips": [
-  {
-   "id": "202612111014437692AA701FCFB9006D50",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "I thought Pat was a dude",
-   "rank": "team",
-   "ts": 1796984084.332,
-   "url": "voice/202612111014437692AA701FCFB9006D50.mp3"
-  },
   {
    "id": "20261211181451764085FA0ACF19002381",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1342,15 @@
    "rank": "plain",
    "ts": 1796986049.181,
    "url": "voice/202612111047286F0511916C10FE00CACC.mp3"
+  },
+  {
+   "id": "20261211184816364A8549E76827027BB6",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Yes us kiwis rock.",
+   "rank": "team",
+   "ts": 1796986097.416,
+   "url": "voice/20261211184816364A8549E76827027BB6.mp3"
   }
  ]
 }
