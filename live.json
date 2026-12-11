@@ -1,49 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:46:33.052177+00:00",
- "count": 78,
+ "generated_at": "2026-12-11T08:47:19.337825+00:00",
+ "count": 83,
  "comments": [
-  {
-   "id": "20261211163420C01F002F132E70632108",
-   "handle": "dannesa.felicita",
-   "name": "Rhea Dannesa Felicita",
-   "text": "hey",
-   "ts": 1796978060.471,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211163426B899F1F25043436285C5",
-   "handle": "dannesa.felicita",
-   "name": "Rhea Dannesa Felicita",
-   "text": "how are you ??",
-   "ts": 1796978066.95,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111634273E64DDAB1B9F0168BC16",
-   "handle": "guidogirl",
-   "name": "💫🇨🇦GuidoGirl🇮🇹💫",
-   "text": "Oh hi Jacob 👋🏼",
-   "ts": 1796978067.822,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211083434B036FD1E9BF12433B91A",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "@🖤carisa🖤 ",
-   "ts": 1796978074.459,
-   "rank": "team"
-  },
-  {
-   "id": "2026121108345620BD5F4BBFDD6132F69E",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
-   "ts": 1796978097.072,
-   "rank": "team"
-  },
   {
    "id": "202612110835153220A09AF7FC933360D6",
    "handle": "amygram111",
@@ -323,6 +283,46 @@
    "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Hi Amy!!!",
    "ts": 1796978789.226,
    "rank": "team"
+  },
+  {
+   "id": "20261211084651FB831CE180715B002DA8",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
+   "ts": 1796978811.658,
+   "rank": "team"
+  },
+  {
+   "id": "20261211084651C724D24956E17900244F",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "So he’s saying there’s no restrictions?",
+   "ts": 1796978811.875,
+   "rank": "team"
+  },
+  {
+   "id": "20261211164658CB0D38968BE19B002FA6",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@🖤carisa🖤 hang in there",
+   "ts": 1796978818.718,
+   "rank": "team"
+  },
+  {
+   "id": "202612110847040B3AD65ECC06D4002E85",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Broccoli time",
+   "ts": 1796978825.53,
+   "rank": "plain"
+  },
+  {
+   "id": "202612110847126F5C1BDB81530D00306C",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "@Vix 🇳🇿 🥚 🐴 thanks love I’m trying",
+   "ts": 1796978833.064,
+   "rank": "plain"
   }
  ]
 }
