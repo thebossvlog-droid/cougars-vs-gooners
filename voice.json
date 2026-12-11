@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:26:51Z",
+ "generated_at": "2026-12-11T08:27:43Z",
  "clips": [
-  {
-   "id": "20261210151630D3D23FADFB83B869AB88",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "my time to go home",
-   "rank": "team",
-   "ts": 1796886990.735,
-   "url": "voice/20261210151630D3D23FADFB83B869AB88.mp3"
-  },
-  {
-   "id": "20261210151650833CE8E28BF5EE2E3153",
-   "name": "vallentine sanchez",
-   "handle": "vallentine.sanchez",
-   "text": "I like uu",
-   "rank": "plain",
-   "ts": 1796887011.278,
-   "url": "voice/20261210151650833CE8E28BF5EE2E3153.mp3"
-  },
-  {
-   "id": "2026121007170081EDC2EF9B2BFB2F1C3B",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Haha funny 🤪😱🤣🤣",
-   "rank": "team",
-   "ts": 1796887020.731,
-   "url": "voice/2026121007170081EDC2EF9B2BFB2F1C3B.mp3"
-  },
   {
    "id": "202612100717326EBC75FC9EB459347E6B",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1324,33 @@
    "rank": "team",
    "ts": 1796977600.516,
    "url": "voice/202612110826409FEEF598F46EBA32BCAC.mp3"
+  },
+  {
+   "id": "202612111626490065E1D85E41B63F1331",
+   "name": "littlekiwi82",
+   "handle": "littlekiwi82",
+   "text": "Loooord",
+   "rank": "plain",
+   "ts": 1796977610.124,
+   "url": "voice/202612111626490065E1D85E41B63F1331.mp3"
+  },
+  {
+   "id": "20261211082658E26D4B1A8C7D81337921",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Freakazoid",
+   "rank": "team",
+   "ts": 1796977619.319,
+   "url": "voice/20261211082658E26D4B1A8C7D81337921.mp3"
+  },
+  {
+   "id": "20261211162715D95753C906175835E11E",
+   "name": "Ethiopia  universty life",
+   "handle": "mekdesm28",
+   "text": "hi",
+   "rank": "plain",
+   "ts": 1796977635.65,
+   "url": "voice/20261211162715D95753C906175835E11E.mp3"
   }
  ]
 }
