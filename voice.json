@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:45:05Z",
+ "generated_at": "2026-12-11T10:45:58Z",
  "clips": [
-  {
-   "id": "2026121118125918342D2BBA7AD200081B",
-   "name": "Ms.Lord❤️",
-   "handle": "cocoalria",
-   "text": "Hi",
-   "rank": "plain",
-   "ts": 1796983980.035,
-   "url": "voice/2026121118125918342D2BBA7AD200081B.mp3"
-  },
-  {
-   "id": "202612111013012B2923A1F7A122005985",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "I just took a rip, should I put it away? 😂",
-   "rank": "plain",
-   "ts": 1796983981.724,
-   "url": "voice/202612111013012B2923A1F7A122005985.mp3"
-  },
-  {
-   "id": "202612111013197692AA701FCFB9006957",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Mariposa 🤣🤣🤣🤣🤣",
-   "rank": "team",
-   "ts": 1796983999.42,
-   "url": "voice/202612111013197692AA701FCFB9006957.mp3"
-  },
-  {
-   "id": "20261211101320FDF3618839F3C1006888",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@Vix 🇳🇿 🥚 🐴 omg 🤣🤣🤣🤣",
-   "rank": "plain",
-   "ts": 1796984000.846,
-   "url": "voice/20261211101320FDF3618839F3C1006888.mp3"
-  },
   {
    "id": "202612111813222C80E983441069000FE5",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1315,42 @@
    "rank": "team",
    "ts": 1796985866.935,
    "url": "voice/2026121118442686C236D37EDB71018E9F.mp3"
+  },
+  {
+   "id": "2026121110452175D77F0D8B3D8700AC21",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "que pasa Sofia?",
+   "rank": "plain",
+   "ts": 1796985921.83,
+   "url": "voice/2026121110452175D77F0D8B3D8700AC21.mp3"
+  },
+  {
+   "id": "202612111845234001A6A450672401EDA2",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "You can look at her big smile…. I am",
+   "rank": "plain",
+   "ts": 1796985923.443,
+   "url": "voice/202612111845234001A6A450672401EDA2.mp3"
+  },
+  {
+   "id": "20261211184534CAE37BB5D35655020DB1",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "I am not jealous lol",
+   "rank": "plain",
+   "ts": 1796985934.413,
+   "url": "voice/20261211184534CAE37BB5D35655020DB1.mp3"
+  },
+  {
+   "id": "20261211184543B75FDDAE79C41802367A",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Get the doubles!",
+   "rank": "team",
+   "ts": 1796985943.532,
+   "url": "voice/20261211184543B75FDDAE79C41802367A.mp3"
   }
  ]
 }
