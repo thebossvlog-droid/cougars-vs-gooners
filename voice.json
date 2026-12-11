@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T11:06:56Z",
+ "generated_at": "2026-12-11T11:07:49Z",
  "clips": [
-  {
-   "id": "20261211181652BB1CF896404E9037F1EC",
-   "name": "Anaro19",
-   "handle": "ronasabac2",
-   "text": "Hi",
-   "rank": "plain",
-   "ts": 1796984212.652,
-   "url": "voice/20261211181652BB1CF896404E9037F1EC.mp3"
-  },
-  {
-   "id": "20261211181653F26FB97FB0EA1600B389",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "You’re yawning and we yearning",
-   "rank": "team",
-   "ts": 1796984213.557,
-   "url": "voice/20261211181653F26FB97FB0EA1600B389.mp3"
-  },
   {
    "id": "2026121110170278F26F37C1ACA5007060",
    "name": "Maryland w/ Teddy Tok",
@@ -1351,6 +1333,24 @@
    "rank": "team",
    "ts": 1796987202.297,
    "url": "voice/20261211110641578FDCA3EC3672011780.mp3"
+  },
+  {
+   "id": "202612111106533D826A1E065DF300E9DA",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "looks so delicious",
+   "rank": "plain",
+   "ts": 1796987214.087,
+   "url": "voice/202612111106533D826A1E065DF300E9DA.mp3"
+  },
+  {
+   "id": "2026121119072014DA74556C281C02559D",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯  wooooooo",
+   "rank": "team",
+   "ts": 1796987240.794,
+   "url": "voice/2026121119072014DA74556C281C02559D.mp3"
   }
  ]
 }
