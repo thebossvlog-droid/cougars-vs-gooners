@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:28:21.608259+00:00",
- "count": 22,
+ "generated_at": "2026-12-11T08:29:08.676458+00:00",
+ "count": 24,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -179,6 +179,22 @@
    "text": "@🖤carisa🖤 it’s okay you don’t have to",
    "ts": 1796977696.824,
    "rank": "team"
+  },
+  {
+   "id": "20261211162831112ABFC106B2AB66771F",
+   "handle": "vixinnewzealand",
+   "name": "ShyKiwi",
+   "text": "❤️❤️❤️❤️❤️",
+   "ts": 1796977711.747,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211082844972D02324392B32F05DC",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 no I feel horrible esp when he gets upset 😢",
+   "ts": 1796977724.458,
+   "rank": "plain"
   }
  ]
 }
