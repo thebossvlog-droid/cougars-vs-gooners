@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:37:13Z",
+ "generated_at": "2026-12-11T10:37:53Z",
  "clips": [
-  {
-   "id": "20261211100737FA6886E28464290049FD",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "I want it slowwww",
-   "rank": "team",
-   "ts": 1796983658.387,
-   "url": "voice/20261211100737FA6886E28464290049FD.mp3"
-  },
-  {
-   "id": "202612111807522E8CA249E941CF003570",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "It’s tight….",
-   "rank": "team",
-   "ts": 1796983672.792,
-   "url": "voice/202612111807522E8CA249E941CF003570.mp3"
-  },
   {
    "id": "2026121118080695FE1746DE50FF02B0A4",
    "name": "CHUKWUNONSO🇳🇬",
@@ -1351,6 +1333,24 @@
    "rank": "team",
    "ts": 1796985408.856,
    "url": "voice/20261211103648576F7D80DC350500BF22.mp3"
+  },
+  {
+   "id": "20261211183659463A3018381E9D019CA6",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "I don’t wanna see photos! I wanna see videos lol",
+   "rank": "plain",
+   "ts": 1796985420.556,
+   "url": "voice/20261211183659463A3018381E9D019CA6.mp3"
+  },
+  {
+   "id": "2026121110372728C43B8DB2815D00B16F",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Cumming 🤣🤣",
+   "rank": "team",
+   "ts": 1796985448.368,
+   "url": "voice/2026121110372728C43B8DB2815D00B16F.mp3"
   }
  ]
 }
