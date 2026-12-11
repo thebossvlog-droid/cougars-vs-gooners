@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:36:25Z",
+ "generated_at": "2026-12-11T08:37:15Z",
  "clips": [
-  {
-   "id": "202612100724329A56B8301DF85F341066",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "But that may be too deep of a conversation for tonight",
-   "rank": "plain",
-   "ts": 1796887473.638,
-   "url": "voice/202612100724329A56B8301DF85F341066.mp3"
-  },
-  {
-   "id": "202612101524428F58BE535DD23F64FBCE",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I’m not :(",
-   "rank": "team",
-   "ts": 1796887482.913,
-   "url": "voice/202612101524428F58BE535DD23F64FBCE.mp3"
-  },
-  {
-   "id": "202612101525187A3DE6CB6685506DE47E",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Baby chick 🐤",
-   "rank": "team",
-   "ts": 1796887519.311,
-   "url": "voice/202612101525187A3DE6CB6685506DE47E.mp3"
-  },
-  {
-   "id": "20261210152524AAC19A00F0F3DC6D032F",
-   "name": "JennyBabyGirl 🥚🐥",
-   "handle": "jenniferaveryreid",
-   "text": "just there playing the games",
-   "rank": "plain",
-   "ts": 1796887524.777,
-   "url": "voice/20261210152524AAC19A00F0F3DC6D032F.mp3"
-  },
   {
    "id": "2026121007252740648C4C36200433DA39",
    "name": "HotNana0385",
@@ -1351,6 +1315,42 @@
    "rank": "team",
    "ts": 1796978157.322,
    "url": "voice/20261211083557B036FD1E9BF12433C014.mp3"
+  },
+  {
+   "id": "202612111636282BE3C1B64628A46B4D8E",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Putri don’t be putrid",
+   "rank": "team",
+   "ts": 1796978189.388,
+   "url": "voice/202612111636282BE3C1B64628A46B4D8E.mp3"
+  },
+  {
+   "id": "20261211163629177C47E6DF41924B9798",
+   "name": "Lea Fiscal",
+   "handle": "lea.fiscal",
+   "text": "[heart][heart][heart][heart][heart][heart]",
+   "rank": "plain",
+   "ts": 1796978189.644,
+   "url": "voice/20261211163629177C47E6DF41924B9798.mp3"
+  },
+  {
+   "id": "20261211083633D0D823AD8CDC1B32CD6E",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "Putri you are Putrid",
+   "rank": "team",
+   "ts": 1796978193.708,
+   "url": "voice/20261211083633D0D823AD8CDC1B32CD6E.mp3"
+  },
+  {
+   "id": "20261211083641ACC496A88857A533159A",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "This is ridiculous!!",
+   "rank": "team",
+   "ts": 1796978202.107,
+   "url": "voice/20261211083641ACC496A88857A533159A.mp3"
   }
  ]
 }
