@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:58:24.428056+00:00",
- "count": 111,
+ "generated_at": "2026-12-11T08:59:13.703177+00:00",
+ "count": 112,
  "comments": [
-  {
-   "id": "20261211084454F908A37ACC5FDF002482",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 plus I still can’t find a job. Just a horrible time",
-   "ts": 1796978694.643,
-   "rank": "plain"
-  },
   {
    "id": "202612110845245A42C7B415A3430022F7",
    "handle": "caffeinequeen9",
@@ -322,6 +314,14 @@
    "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
    "text": "I can imagine",
    "ts": 1796979503.588,
+   "rank": "plain"
+  },
+  {
+   "id": "202612110859099A215F1FBA5535004D97",
+   "handle": "magickschoolbus",
+   "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
+   "text": "well i come in when I see ya and throw some love so maybe one day you will know more 🎶 😌",
+   "ts": 1796979549.563,
    "rank": "plain"
   }
  ]
