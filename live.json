@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:27:36.683592+00:00",
- "count": 18,
+ "generated_at": "2026-12-11T08:28:21.608259+00:00",
+ "count": 22,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -147,6 +147,38 @@
    "text": "hi",
    "ts": 1796977635.65,
    "rank": "plain"
+  },
+  {
+   "id": "20261211082747A06CB2B8D68C2A2D665C",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "I’ll send u a screen shot of my recharge that shows how much negative I am",
+   "ts": 1796977667.65,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211082756F1355E13031C15037F04",
+   "handle": "kaheyi_",
+   "name": "Kaheyi_",
+   "text": "Hi , how is your day so far? love from Denmark",
+   "ts": 1796977676.931,
+   "rank": "plain"
+  },
+  {
+   "id": "202612110828064EF0DF04A2CA932CCD7F",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Yes big time",
+   "ts": 1796977686.843,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211082816D384674B168BB833C90E",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🖤carisa🖤 it’s okay you don’t have to",
+   "ts": 1796977696.824,
+   "rank": "team"
   }
  ]
 }
