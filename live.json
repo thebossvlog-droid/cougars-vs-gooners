@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:34:42.421216+00:00",
- "count": 42,
+ "generated_at": "2026-12-11T08:35:30.720761+00:00",
+ "count": 45,
  "comments": [
-  {
-   "id": "20261211082305A9BB900E174D1D2DD5F7",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "lol he’s the best",
-   "ts": 1796977385.628,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211082313D71980D5F2324D32E198",
-   "handle": "certified_chaos7",
-   "name": "Certified_Chaos7",
-   "text": "@cindyforsgren🍯 welcome back 🧡",
-   "ts": 1796977394.04,
-   "rank": "team"
-  },
-  {
-   "id": "2026121116232046C48F8B4281D4683E40",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "@Vix 🇳🇿 🥚 🐴 Hey Sis ❤️",
-   "ts": 1796977400.471,
-   "rank": "team"
-  },
   {
    "id": "2026121116233256B913B1F9B1136C6754",
    "handle": "shereen_the_queen",
@@ -323,6 +299,30 @@
    "text": "@🖤carisa🖤 ",
    "ts": 1796978074.459,
    "rank": "team"
+  },
+  {
+   "id": "2026121108345620BD5F4BBFDD6132F69E",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
+   "ts": 1796978097.072,
+   "rank": "team"
+  },
+  {
+   "id": "202612110835153220A09AF7FC933360D6",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "@💫🇨🇦GuidoGirl🇮🇹💫 ",
+   "ts": 1796978116.095,
+   "rank": "team"
+  },
+  {
+   "id": "20261211083526DA5FD4BE3225F02D0591",
+   "handle": "migonz5",
+   "name": "ME GONZ",
+   "text": "Hi JJ",
+   "ts": 1796978127.115,
+   "rank": "plain"
   }
  ]
 }
