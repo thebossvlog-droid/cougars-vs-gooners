@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:33:16Z",
+ "generated_at": "2026-12-11T10:34:04Z",
  "clips": [
-  {
-   "id": "20261211100353148479F85C08A70046BA",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "it froze and time jumped",
-   "rank": "plain",
-   "ts": 1796983434.959,
-   "url": "voice/20261211100353148479F85C08A70046BA.mp3"
-  },
-  {
-   "id": "2026121118043857C2C61D1F864E01F1BD",
-   "name": "Mahawa konneh",
-   "handle": "mahawa123",
-   "text": "hi",
-   "rank": "plain",
-   "ts": 1796983478.789,
-   "url": "voice/2026121118043857C2C61D1F864E01F1BD.mp3"
-  },
-  {
-   "id": "20261211100447DAE889A676A5BF004503",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "That tongue 👅",
-   "rank": "team",
-   "ts": 1796983487.637,
-   "url": "voice/20261211100447DAE889A676A5BF004503.mp3"
-  },
-  {
-   "id": "20261211180447669F385AC2F64D01B23E",
-   "name": "Mahawa konneh",
-   "handle": "mahawa123",
-   "text": "please help me sir",
-   "rank": "plain",
-   "ts": 1796983488.082,
-   "url": "voice/20261211180447669F385AC2F64D01B23E.mp3"
-  },
-  {
-   "id": "202612111004525FD4D8124F923801D814",
-   "name": "Aoife Ní Sheachnasaigh",
-   "handle": "aoifeneeshocks",
-   "text": "Great song! 😎🤩",
-   "rank": "plain",
-   "ts": 1796983493.378,
-   "url": "voice/202612111004525FD4D8124F923801D814.mp3"
-  },
   {
    "id": "20261211100502F9E833309AA0E4004FC4",
    "name": "🖤carisa🖤",
@@ -1351,6 +1306,51 @@
    "rank": "team",
    "ts": 1796985168.416,
    "url": "voice/202612111032475831D09323AAC300A22B.mp3"
+  },
+  {
+   "id": "202612111833008AE0ADFCFCECB200ABA2",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "No",
+   "rank": "team",
+   "ts": 1796985181.535,
+   "url": "voice/202612111833008AE0ADFCFCECB200ABA2.mp3"
+  },
+  {
+   "id": "20261211103304AA5462777A74A300A244",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "yeah, I do. a great moment.",
+   "rank": "plain",
+   "ts": 1796985184.824,
+   "url": "voice/20261211103304AA5462777A74A300A244.mp3"
+  },
+  {
+   "id": "202612111833113A85DC1B4AA51600D3AC",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "I do!",
+   "rank": "plain",
+   "ts": 1796985192.548,
+   "url": "voice/202612111833113A85DC1B4AA51600D3AC.mp3"
+  },
+  {
+   "id": "202612111033130A1B1A4F53BFDB00A5AB",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "They’re in the past it doesn’t turn me on anymore",
+   "rank": "team",
+   "ts": 1796985193.753,
+   "url": "voice/202612111033130A1B1A4F53BFDB00A5AB.mp3"
+  },
+  {
+   "id": "20261211103320E222159530072B008F02",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "Of course I do, but my idea of love has changed over the years",
+   "rank": "plain",
+   "ts": 1796985200.634,
+   "url": "voice/20261211103320E222159530072B008F02.mp3"
   }
  ]
 }
