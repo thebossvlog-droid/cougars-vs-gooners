@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:04:34Z",
+ "generated_at": "2026-12-11T10:05:27Z",
  "clips": [
-  {
-   "id": "202612110826409FEEF598F46EBA32BCAC",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "This “Person”",
-   "rank": "team",
-   "ts": 1796977600.516,
-   "url": "voice/202612110826409FEEF598F46EBA32BCAC.mp3"
-  },
-  {
-   "id": "202612111626490065E1D85E41B63F1331",
-   "name": "littlekiwi82",
-   "handle": "littlekiwi82",
-   "text": "Loooord",
-   "rank": "plain",
-   "ts": 1796977610.124,
-   "url": "voice/202612111626490065E1D85E41B63F1331.mp3"
-  },
-  {
-   "id": "20261211082658E26D4B1A8C7D81337921",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Freakazoid",
-   "rank": "team",
-   "ts": 1796977619.319,
-   "url": "voice/20261211082658E26D4B1A8C7D81337921.mp3"
-  },
-  {
-   "id": "20261211162715D95753C906175835E11E",
-   "name": "Ethiopia  universty life",
-   "handle": "mekdesm28",
-   "text": "hi",
-   "rank": "plain",
-   "ts": 1796977635.65,
-   "url": "voice/20261211162715D95753C906175835E11E.mp3"
-  },
-  {
-   "id": "20261211082747A06CB2B8D68C2A2D665C",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "I’ll send u a screen shot of my recharge that shows how much negative I am",
-   "rank": "plain",
-   "ts": 1796977667.65,
-   "url": "voice/20261211082747A06CB2B8D68C2A2D665C.mp3"
-  },
   {
    "id": "20261211082756F1355E13031C15037F04",
    "name": "Kaheyi_",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796983434.959,
    "url": "voice/20261211100353148479F85C08A70046BA.mp3"
+  },
+  {
+   "id": "2026121118043857C2C61D1F864E01F1BD",
+   "name": "Mahawa konneh",
+   "handle": "mahawa123",
+   "text": "hi",
+   "rank": "plain",
+   "ts": 1796983478.789,
+   "url": "voice/2026121118043857C2C61D1F864E01F1BD.mp3"
+  },
+  {
+   "id": "20261211100447DAE889A676A5BF004503",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "That tongue 👅",
+   "rank": "team",
+   "ts": 1796983487.637,
+   "url": "voice/20261211100447DAE889A676A5BF004503.mp3"
+  },
+  {
+   "id": "20261211180447669F385AC2F64D01B23E",
+   "name": "Mahawa konneh",
+   "handle": "mahawa123",
+   "text": "please help me sir",
+   "rank": "plain",
+   "ts": 1796983488.082,
+   "url": "voice/20261211180447669F385AC2F64D01B23E.mp3"
+  },
+  {
+   "id": "202612111004525FD4D8124F923801D814",
+   "name": "Aoife Ní Sheachnasaigh",
+   "handle": "aoifeneeshocks",
+   "text": "Great song! 😎🤩",
+   "rank": "plain",
+   "ts": 1796983493.378,
+   "url": "voice/202612111004525FD4D8124F923801D814.mp3"
+  },
+  {
+   "id": "20261211100502F9E833309AA0E4004FC4",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I’m just here screen shotting lol",
+   "rank": "plain",
+   "ts": 1796983502.802,
+   "url": "voice/20261211100502F9E833309AA0E4004FC4.mp3"
   }
  ]
 }
