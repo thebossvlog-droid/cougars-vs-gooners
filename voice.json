@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:37:58Z",
+ "generated_at": "2026-12-11T08:38:46Z",
  "clips": [
-  {
-   "id": "202612100725512C28D2F9B8F6993422AD",
-   "name": "HotNana0385",
-   "handle": "hotnana0385",
-   "text": "okay",
-   "rank": "plain",
-   "ts": 1796887552.587,
-   "url": "voice/202612100725512C28D2F9B8F6993422AD.mp3"
-  },
-  {
-   "id": "20261210152600BB20D92A48CC9A6E20E1",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ❤️❤️❤️",
-   "rank": "team",
-   "ts": 1796887561.379,
-   "url": "voice/20261210152600BB20D92A48CC9A6E20E1.mp3"
-  },
   {
    "id": "20261210072619CED786B1A1E98333ABE9",
    "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
@@ -1351,6 +1333,24 @@
    "rank": "team",
    "ts": 1796978249.765,
    "url": "voice/20261211083729785B2973020129000227.mp3"
+  },
+  {
+   "id": "2026121108380250762E5D190FD8000703",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I was fucking scammed out of $20k",
+   "rank": "plain",
+   "ts": 1796978283.287,
+   "url": "voice/2026121108380250762E5D190FD8000703.mp3"
+  },
+  {
+   "id": "20261211083835A7E18238618835000713",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Putri we’ve had no warnings that this was happening to Jacob’s Live",
+   "rank": "team",
+   "ts": 1796978315.956,
+   "url": "voice/20261211083835A7E18238618835000713.mp3"
   }
  ]
 }
