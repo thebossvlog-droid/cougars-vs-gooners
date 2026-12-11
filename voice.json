@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T09:02:25Z",
+ "generated_at": "2026-12-11T09:05:39Z",
  "clips": [
-  {
-   "id": "20261210154017A1CBC2C72C344961DBC1",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "🤣🤣🤣. Do I sound like that",
-   "rank": "team",
-   "ts": 1796888418.511,
-   "url": "voice/20261210154017A1CBC2C72C344961DBC1.mp3"
-  },
-  {
-   "id": "2026121007402804A28B98507AF22DEBE1",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@linds✨👎🏽 busy,busy hru?",
-   "rank": "team",
-   "ts": 1796888428.65,
-   "url": "voice/2026121007402804A28B98507AF22DEBE1.mp3"
-  },
   {
    "id": "202612100740298F7564A0DC0FB2350EFA",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1333,24 @@
    "rank": "plain",
    "ts": 1796979699.066,
    "url": "voice/202612110901380235129878DF8D005238.mp3"
+  },
+  {
+   "id": "20261211170343FC3F14CFF24F6F012EFD",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "“So” hahahaha",
+   "rank": "team",
+   "ts": 1796979824.352,
+   "url": "voice/20261211170343FC3F14CFF24F6F012EFD.mp3"
+  },
+  {
+   "id": "20261211170421C8B3477F42D1C10075FA",
+   "name": "goitseone",
+   "handle": "user4124715381750",
+   "text": "hello",
+   "rank": "plain",
+   "ts": 1796979862.217,
+   "url": "voice/20261211170421C8B3477F42D1C10075FA.mp3"
   }
  ]
 }
