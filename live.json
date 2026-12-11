@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:45:44.699924+00:00",
- "count": 74,
+ "generated_at": "2026-12-11T08:46:33.052177+00:00",
+ "count": 78,
  "comments": [
-  {
-   "id": "202612111633418BE2F1DB97A23B69875E",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 love you",
-   "ts": 1796978022.383,
-   "rank": "team"
-  },
-  {
-   "id": "202612111633502A6C6C97FFDE943E2AB6",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Amy Amy Amy",
-   "ts": 1796978031.244,
-   "rank": "team"
-  },
-  {
-   "id": "20261211083404CB1762DFC4923A2C73B9",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "I sent the groups a screenshot of my account",
-   "ts": 1796978044.822,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211083408B036FD1E9BF12433B6BB",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "@Vix 🇳🇿 🥚 🐴 ",
-   "ts": 1796978049.496,
-   "rank": "team"
-  },
   {
    "id": "20261211163420C01F002F132E70632108",
    "handle": "dannesa.felicita",
@@ -322,6 +290,38 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "@🖤carisa🖤 😢😢😢😢😢Im sending you huge hugs 🫂",
    "ts": 1796978728.079,
+   "rank": "team"
+  },
+  {
+   "id": "202612110845581E036782DC8B0700163B",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 love u babe",
+   "ts": 1796978758.756,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211084603F9BB6D9679B1F5001FFD",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "lies",
+   "ts": 1796978764.296,
+   "rank": "team"
+  },
+  {
+   "id": "2026121108461924BEF059C2F6040020EF",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🖤carisa🖤 I love you tooooo❤️❤️❤️❤️",
+   "ts": 1796978780.086,
+   "rank": "team"
+  },
+  {
+   "id": "20261211084628C724D24956E1790022F6",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Hi Amy!!!",
+   "ts": 1796978789.226,
    "rank": "team"
   }
  ]
