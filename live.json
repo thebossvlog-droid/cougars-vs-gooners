@@ -1,327 +1,79 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:23:38.337797+00:00",
- "count": 543,
+ "generated_at": "2026-12-11T08:25:10.107654+00:00",
+ "count": 9,
  "comments": [
   {
-   "id": "20261210154106E2EB665B65B61B40D056",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "🤣🤣🤣",
-   "ts": 1796888466.954,
-   "rank": "team"
-  },
-  {
-   "id": "20261210154112B79E23DD758D4A446635",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Load faster",
-   "ts": 1796888472.819,
-   "rank": "team"
-  },
-  {
-   "id": "20261210154112E4FC9B205D029969C46B",
-   "handle": "candadiangirlrachel",
-   "name": "🇨🇦Rachel🇨🇦",
-   "text": "Hey boss! How's your night.",
-   "ts": 1796888473.678,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101541521306913C0C600439F249",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "I love the boxes",
-   "ts": 1796888513.18,
-   "rank": "team"
-  },
-  {
-   "id": "202612101541596BA7CCA53BFDEC41A2AB",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "lets do this more",
-   "ts": 1796888519.896,
-   "rank": "team"
-  },
-  {
-   "id": "20261210154226DCE797F27F3C6E6DF646",
-   "handle": "candadiangirlrachel",
-   "name": "🇨🇦Rachel🇨🇦",
-   "text": "I requested to lol",
-   "ts": 1796888546.797,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210154226BF40B600A10C4B29817E",
-   "handle": "user3524330578202",
-   "name": "jean",
-   "text": "Hello all",
-   "ts": 1796888547.021,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101542281306913C0C600439F87C",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "love you messy",
-   "ts": 1796888549.239,
-   "rank": "team"
-  },
-  {
-   "id": "20261210154233CE7BEF8F9264F56844C5",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "do cool",
-   "ts": 1796888553.758,
-   "rank": "team"
-  },
-  {
-   "id": "202612100742504E8949D4DD9C9E2ED254",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "BOX BATTLES WITH CREATORS IN OUR NETWORK",
-   "ts": 1796888570.434,
-   "rank": "team"
-  },
-  {
-   "id": "2026121015425645AED12BB37AB86D9AB8",
-   "handle": "shereen_the_queen",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "100% Julie",
-   "ts": 1796888576.496,
-   "rank": "team"
-  },
-  {
-   "id": "202612101543149E062426554FAB4308D7",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "Rachel’s a hottie",
-   "ts": 1796888594.934,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121015432987C55375631C1A3C0C03",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Load faster 🤣🤣🤣🤣🤣",
-   "ts": 1796888610.383,
-   "rank": "team"
-  },
-  {
-   "id": "202612100743411EF19D79417CB034D226",
+   "id": "20261211082251A9C4096245D865357B7D",
    "handle": "justmejulesxo",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 yess 💋💋",
-   "ts": 1796888621.802,
+   "text": "You crack me up Jacob",
+   "ts": 1796977372.283,
    "rank": "team"
   },
   {
-   "id": "20261210154409247A6C60ABD9C96B541D",
+   "id": "20261211162304A15E48455953F9685B86",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 hi beautiful",
+   "ts": 1796977384.736,
+   "rank": "team"
+  },
+  {
+   "id": "20261211082305A9BB900E174D1D2DD5F7",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "lol he’s the best",
+   "ts": 1796977385.628,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211082313D71980D5F2324D32E198",
+   "handle": "certified_chaos7",
+   "name": "Certified_Chaos7",
+   "text": "@cindyforsgren🍯 welcome back 🧡",
+   "ts": 1796977394.04,
+   "rank": "team"
+  },
+  {
+   "id": "2026121116232046C48F8B4281D4683E40",
    "handle": "shereen_the_queen",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "love love love Bos",
-   "ts": 1796888649.64,
+   "text": "@Vix 🇳🇿 🥚 🐴 Hey Sis ❤️",
+   "ts": 1796977400.471,
    "rank": "team"
   },
   {
-   "id": "202612101544239EA9AB2D90EDC9370B2F",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 lov love sis",
-   "ts": 1796888664.205,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007443374D7E3D66F9D152F2125",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "cougarcrusade.com",
-   "ts": 1796888674.158,
-   "rank": "team"
-  },
-  {
-   "id": "2026121007443501D832AEE5A3D4342012",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Cougarcrusade.com",
-   "ts": 1796888675.829,
-   "rank": "team"
-  },
-  {
-   "id": "20261210074453E1511CB3EB72DA2F303E",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@linds✨👎🏽 message me please",
-   "ts": 1796888693.692,
-   "rank": "team"
-  },
-  {
-   "id": "202612101545028906A539871DA469F74D",
+   "id": "2026121116233256B913B1F9B1136C6754",
    "handle": "shereen_the_queen",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "text": "@Vix 🇳🇿 🥚 🐴 see you soon Sis. I hope you feel better soon. love you",
-   "ts": 1796888703.041,
+   "text": "im driving ill be back",
+   "ts": 1796977413.289,
    "rank": "team"
   },
   {
-   "id": "202612101545053F4DD1909735AD6FB2F2",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "@totalmess7 🥚🐥 I will 💗",
-   "ts": 1796888706.352,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210154528AC03B57BE7F8184273FD",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 ❤️❤️❤️😘 ❤️‍🩹",
-   "ts": 1796888729.704,
-   "rank": "team"
-  },
-  {
-   "id": "20261210074529EE0105CAC61F942A7A12",
+   "id": "202612110823445903140790A4D62D2721",
    "handle": "totalmess7",
    "name": "totalmess7 🥚🐥",
-   "text": "@linds✨👎🏽 💜💛🧡",
-   "ts": 1796888730.319,
+   "text": "@🐝🌶️Spicy dirty devils😈2🐝 🧡🧡🧡",
+   "ts": 1796977424.855,
    "rank": "team"
   },
   {
-   "id": "20261210154530D4573410255C813B6686",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "Make me",
-   "ts": 1796888731.305,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101545467FC963B3CB532D6F45FF",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "No not leaving",
-   "ts": 1796888746.956,
-   "rank": "team"
-  },
-  {
-   "id": "202612101545538558BFB295F551374C72",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "@totalmess7 🥚🐥 xo haven’t seen u live in awhile",
-   "ts": 1796888754.32,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101546194B0CDBC894498F44855E",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Only if you dream about us 😘",
-   "ts": 1796888780.612,
-   "rank": "team"
-  },
-  {
-   "id": "20261210074633F00158360654962FEA47",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@linds✨👎🏽 I need to do better. did u join an agency??  I have a premium invite",
-   "ts": 1796888793.788,
-   "rank": "team"
-  },
-  {
-   "id": "202612101546331BD268829E913D6F7907",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "Ur lucky u got a heart me",
-   "ts": 1796888794.127,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101546498DC926CC0B45076B9404",
-   "handle": "jenniferaveryreid",
-   "name": "JennyBabyGirl 🥚🐥",
-   "text": "way to much background noise",
-   "ts": 1796888809.842,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007465591CC5736D6639E2E76AE",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@linds✨👎🏽 🌟🌟🌟",
-   "ts": 1796888816.52,
-   "rank": "team"
-  },
-  {
-   "id": "2026121015465646F3F34DD966AC40C333",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "@totalmess7 🥚🐥 msg me love",
-   "ts": 1796888816.741,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121007470078A4B242A9874C32FF74",
+   "id": "20261211082414EFB5E60F7A4E00334FE1",
    "handle": "justmejulesxo",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Jacob’s hot",
-   "ts": 1796888821.207,
+   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 drive safe babe🫶🏼",
+   "ts": 1796977455.24,
    "rank": "team"
   },
   {
-   "id": "2026121015472652ED8904A5FFC5694F71",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "Tikfinity sucks",
-   "ts": 1796888846.465,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101547362AC1BFA5B41CB241D05E",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "It will!  You’ll get it right",
-   "ts": 1796888857.808,
-   "rank": "team"
-  },
-  {
-   "id": "20261210154737EBC42199D11A2A6B7464",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "Suuureee",
-   "ts": 1796888858.084,
-   "rank": "plain"
-  },
-  {
-   "id": "202612101548016CED13192BFF186D3456",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "He did build it. We’ve been watching",
-   "ts": 1796888882.008,
-   "rank": "team"
-  },
-  {
-   "id": "2026121015480881984EB36BD6C26AA600",
-   "handle": "prosserlinds",
-   "name": "linds✨👎🏽",
-   "text": "I came here for totalmess",
-   "ts": 1796888888.722,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121015481801FB84392034FF3AA5D2",
-   "handle": "mom.shan17",
-   "name": "🇰🇪🇰🇪mom shan🇰🇪🇰🇪",
-   "text": "hello",
-   "ts": 1796888899.449,
-   "rank": "plain"
-  },
-  {
-   "id": "20261210154825DAE8FF2CADE2093FC3FD",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Loves",
-   "ts": 1796888905.438,
+   "id": "20261211082431EB00C951B753AB2CB987",
+   "handle": "totalmess7",
+   "name": "totalmess7 🥚🐥",
+   "text": "@Tammy@(Blacksheep) hi Tammy!  send hour heart me right away 🧡",
+   "ts": 1796977471.618,
    "rank": "team"
   }
  ]
