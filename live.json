@@ -1,201 +1,9 @@
 {
- "live": true,
+ "live": false,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T10:30:40.510373+00:00",
- "count": 323,
+ "generated_at": "2026-12-11T10:35:03.611489+00:00",
+ "count": 347,
  "comments": [
-  {
-   "id": "20261211102217F1FFE4416F29F0008673",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "And it’s 522 here",
-   "ts": 1796984538.386,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111022344AD86C698628E7007493",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "I wish I made love tonight too lol",
-   "ts": 1796984555.0,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211102241F8FAE2EC6C0DE1007656",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "I had a pomegranate",
-   "ts": 1796984562.321,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211182244791E95F04AB84800B10C",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Yes orange jelly",
-   "ts": 1796984565.547,
-   "rank": "team"
-  },
-  {
-   "id": "2026121118225464D55FFB7B80A900C405",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Squeeze",
-   "ts": 1796984574.886,
-   "rank": "team"
-  },
-  {
-   "id": "20261211102300CCC36EA4B08C13007B01",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "👅👅👅👅👅",
-   "ts": 1796984581.358,
-   "rank": "team"
-  },
-  {
-   "id": "20261211102316205F3A90B5C3BC007C82",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "it's my favorite",
-   "ts": 1796984597.514,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121110232477060A5D81A14B00869B",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "F A C K 🤣🤣",
-   "ts": 1796984605.054,
-   "rank": "team"
-  },
-  {
-   "id": "20261211102359EBE7B14CEBEFBF00726E",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "got some kiwis too.",
-   "ts": 1796984640.181,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211102416CC0B8BBF5082F6006B1C",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "squeeze it baby",
-   "ts": 1796984658.104,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111824182C1D0FB6A2E913006683",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "I had kiwis 🥝 too",
-   "ts": 1796984659.423,
-   "rank": "team"
-  },
-  {
-   "id": "2026121110243799711D37A9D7F100882E",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "I’ll give you somethin to squeeze",
-   "ts": 1796984677.631,
-   "rank": "team"
-  },
-  {
-   "id": "202612111824386025B8D51176F400F4CE",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Juicy kiwi",
-   "ts": 1796984679.006,
-   "rank": "team"
-  },
-  {
-   "id": "20261211102525386052063B2A5A00930F",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Omg!!!!!!",
-   "ts": 1796984726.169,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211182525EF925799004D5A00BB30",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Squeeze me",
-   "ts": 1796984726.678,
-   "rank": "team"
-  },
-  {
-   "id": "202612111025321EF3D642B00EA800941B",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Aghhhhhhhh",
-   "ts": 1796984733.359,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121110253938FCB8A4C9BB6100943A",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "🤣🤣🤣🤣🤣🤣🤣",
-   "ts": 1796984740.588,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111025413875591F2AF7CF008A7A",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Oh my word!! I sound worse",
-   "ts": 1796984742.011,
-   "rank": "team"
-  },
-  {
-   "id": "20261211102541465FD57924132F008B6D",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "hold on brb my dad",
-   "ts": 1796984742.284,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121110255015509106920AF3007ABE",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "🤣🤣🤣",
-   "ts": 1796984750.572,
-   "rank": "team"
-  },
-  {
-   "id": "20261211102712608558C77E211C00960A",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Yeah he is sweet",
-   "ts": 1796984832.828,
-   "rank": "team"
-  },
-  {
-   "id": "2026121118271680FA39E7797E6A009F0E",
-   "handle": "nowyaak5",
-   "name": "Nowyaak",
-   "text": "Good morning",
-   "ts": 1796984837.225,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111027214E415A28251823008EDF",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "I have one that Clay gave me",
-   "ts": 1796984842.211,
-   "rank": "team"
-  },
-  {
-   "id": "202612111027533875591F2AF7CF0094FA",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "A tapper",
-   "ts": 1796984874.15,
-   "rank": "team"
-  },
   {
    "id": "20261211102757C1A17271028E4B008C52",
    "handle": "ms_vixxen_sixx6",
@@ -322,6 +130,198 @@
    "name": "rouzhelcorpuz952",
    "text": "🥰🥰🥰",
    "ts": 1796985034.245,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111830452EEA28B923AF70017B99",
+   "handle": "patonfire",
+   "name": "Pat",
+   "text": "You are so handsome but I see sadness a little in your eyes",
+   "ts": 1796985046.026,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111030549D1C717C778867009E6A",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Noooo not except for Nick and you",
+   "ts": 1796985054.986,
+   "rank": "team"
+  },
+  {
+   "id": "20261211183113E0A4F7FE56B95100CA52",
+   "handle": "patonfire",
+   "name": "Pat",
+   "text": "Did you say the brocoli!!!",
+   "ts": 1796985073.756,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111831450E6FF1FBEE03A5008A19",
+   "handle": "pootyboy6",
+   "name": "Pootyboy",
+   "text": "hey... remember  me?",
+   "ts": 1796985106.537,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211183147244F8FF10D5B6C013C34",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Spank bank",
+   "ts": 1796985108.233,
+   "rank": "team"
+  },
+  {
+   "id": "202612111831526892298CB5B173008945",
+   "handle": "mar_bad56",
+   "name": "@💫✨🇵🇭ANNEMAR🇵🇭✨💫",
+   "text": "hi",
+   "ts": 1796985113.069,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211103157AF0EB8E7E762BF009105",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "gerard butler lmao in 300 anyone else 😂",
+   "ts": 1796985118.187,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211183205C67ED10D4A631D00C761",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "We can contribute",
+   "ts": 1796985125.518,
+   "rank": "team"
+  },
+  {
+   "id": "20261211103207EBD848CEEC3C9B00A73A",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "When most women are in love that’s the only person we see and want Jacob",
+   "ts": 1796985127.397,
+   "rank": "team"
+  },
+  {
+   "id": "20261211103220451CD92AFEC8A30097DC",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "You had me at Gerard Butler equals the Phantom",
+   "ts": 1796985141.014,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111832330C269EC25DC057017B05",
+   "handle": "luzbadocdoc",
+   "name": "Luz Badocdoc",
+   "text": "hello",
+   "ts": 1796985153.632,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211103238C6340B71B8480300A222",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "@Rhondie oh shit yeah good one",
+   "ts": 1796985158.772,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111032475831D09323AAC300A22B",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "No",
+   "ts": 1796985168.416,
+   "rank": "team"
+  },
+  {
+   "id": "202612111833008AE0ADFCFCECB200ABA2",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "No",
+   "ts": 1796985181.535,
+   "rank": "team"
+  },
+  {
+   "id": "20261211103304AA5462777A74A300A244",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "yeah, I do. a great moment.",
+   "ts": 1796985184.824,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111833113A85DC1B4AA51600D3AC",
+   "handle": "patonfire",
+   "name": "Pat",
+   "text": "I do!",
+   "ts": 1796985192.548,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111033130A1B1A4F53BFDB00A5AB",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "They’re in the past it doesn’t turn me on anymore",
+   "ts": 1796985193.753,
+   "rank": "team"
+  },
+  {
+   "id": "20261211103320E222159530072B008F02",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "Of course I do, but my idea of love has changed over the years",
+   "ts": 1796985200.634,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211103349266C25F4F2F76D009F19",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "So you’re talking about lust and sex",
+   "ts": 1796985230.017,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121110335014DFA46352FC6D009D94",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "omg yeah, that's a great one.",
+   "ts": 1796985230.941,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121118335961BF267C9AEAA901CDBF",
+   "handle": "patonfire",
+   "name": "Pat",
+   "text": "What was that sound? Exorcism? 😂😂",
+   "ts": 1796985239.73,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211103413E222159530072B0091C9",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "No offense, but that’s where I’m at",
+   "ts": 1796985254.29,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121110341614DFA46352FC6D009F25",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "🤣",
+   "ts": 1796985257.535,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211103429D8A25FA72A9A120098E0",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "Only if you make me",
+   "ts": 1796985270.359,
    "rank": "plain"
   }
  ]
