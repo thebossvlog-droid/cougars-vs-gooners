@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:25:58.187570+00:00",
- "count": 10,
+ "generated_at": "2026-12-11T08:26:45.554191+00:00",
+ "count": 14,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -82,6 +82,38 @@
    "name": "Vix 🇳🇿 🥚 🐴",
    "text": "🤣🤣🤣",
    "ts": 1796977543.761,
+   "rank": "team"
+  },
+  {
+   "id": "20261211082558F7D585221C659C3262AB",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "🤪🤪🤪",
+   "ts": 1796977558.868,
+   "rank": "team"
+  },
+  {
+   "id": "20261211082613699814CA127F85335C6A",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "😆🤣",
+   "ts": 1796977574.452,
+   "rank": "team"
+  },
+  {
+   "id": "2026121108263908CF68CAF6EFA22DD02C",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Fix it",
+   "ts": 1796977599.494,
+   "rank": "plain"
+  },
+  {
+   "id": "202612110826409FEEF598F46EBA32BCAC",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "This “Person”",
+   "ts": 1796977600.516,
    "rank": "team"
   }
  ]
