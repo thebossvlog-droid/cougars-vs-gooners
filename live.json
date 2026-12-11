@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:38:38.567680+00:00",
- "count": 57,
+ "generated_at": "2026-12-11T08:40:13.012804+00:00",
+ "count": 58,
  "comments": [
-  {
-   "id": "20261211162715D95753C906175835E11E",
-   "handle": "mekdesm28",
-   "name": "Ethiopia  universty life",
-   "text": "hi",
-   "ts": 1796977635.65,
-   "rank": "plain"
-  },
   {
    "id": "20261211082747A06CB2B8D68C2A2D665C",
    "handle": "caffeinequeen9",
@@ -322,6 +314,14 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "Putri we’ve had no warnings that this was happening to Jacob’s Live",
    "ts": 1796978315.956,
+   "rank": "team"
+  },
+  {
+   "id": "2026121108394869071EC7AA4682000D61",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "That’s right!!!",
+   "ts": 1796978388.919,
    "rank": "team"
   }
  ]
