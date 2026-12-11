@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:50:00.100117+00:00",
- "count": 457,
+ "generated_at": "2026-12-11T11:50:39.092062+00:00",
+ "count": 458,
  "comments": [
-  {
-   "id": "20261211190339720434F9D567DA041576",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Play ladies",
-   "ts": 1796987020.133,
-   "rank": "team"
-  },
   {
    "id": "20261211190349EA252B82F19A820213E8",
    "handle": "nzvicki",
@@ -322,6 +314,14 @@
    "name": "SESKA",
    "text": "I like that",
    "ts": 1796989764.161,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211194957D55B8D77B7405273C7AA",
+   "handle": "therealseska",
+   "name": "SESKA",
+   "text": "SESKA has a Canadian accent",
+   "ts": 1796989798.006,
    "rank": "plain"
   }
  ]
