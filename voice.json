@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T09:05:39Z",
+ "generated_at": "2026-12-11T09:06:23Z",
  "clips": [
-  {
-   "id": "202612100740298F7564A0DC0FB2350EFA",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "I love it!!",
-   "rank": "team",
-   "ts": 1796888429.549,
-   "url": "voice/202612100740298F7564A0DC0FB2350EFA.mp3"
-  },
   {
    "id": "2026121015404845AED12BB37AB86D7A91",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1342,15 @@
    "rank": "plain",
    "ts": 1796979862.217,
    "url": "voice/20261211170421C8B3477F42D1C10075FA.mp3"
+  },
+  {
+   "id": "202612110905421955A1E9B30F4F0059D0",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "lol",
+   "rank": "plain",
+   "ts": 1796979943.475,
+   "url": "voice/202612110905421955A1E9B30F4F0059D0.mp3"
   }
  ]
 }
