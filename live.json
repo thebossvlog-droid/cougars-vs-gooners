@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:44:09.313387+00:00",
- "count": 69,
+ "generated_at": "2026-12-11T08:44:57.773714+00:00",
+ "count": 72,
  "comments": [
-  {
-   "id": "2026121108311063F7C2553232ED2D8DDD",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "I don’t want to upset you anymore",
-   "ts": 1796977870.848,
-   "rank": "plain"
-  },
-  {
-   "id": "202612110831563190DEED3176F2321680",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "WTH",
-   "ts": 1796977917.174,
-   "rank": "team"
-  },
-  {
-   "id": "20261211163159F0175CC9F0BD7E3F7D0C",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "So unfair.  TikTok do better",
-   "ts": 1796977920.341,
-   "rank": "team"
-  },
   {
    "id": "20261211083220FFED62B633211F051688",
    "handle": "jessy211x",
@@ -322,6 +298,30 @@
    "name": "🖤carisa🖤",
    "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 thank you love",
    "ts": 1796978627.954,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211084414CEA1A629BBF482002DB9",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🖤carisa🖤 🫶🏼💕🫶🏼💕🫶🏼💕",
+   "ts": 1796978654.68,
+   "rank": "team"
+  },
+  {
+   "id": "20261211164435416D003346F2B22BB858",
+   "handle": "carolineanyango361",
+   "name": "Caroline",
+   "text": "hi",
+   "ts": 1796978675.869,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211084454F908A37ACC5FDF002482",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 plus I still can’t find a job. Just a horrible time",
+   "ts": 1796978694.643,
    "rank": "plain"
   }
  ]
