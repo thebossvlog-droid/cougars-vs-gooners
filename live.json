@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:37:03.742111+00:00",
- "count": 52,
+ "generated_at": "2026-12-11T08:37:50.033268+00:00",
+ "count": 55,
  "comments": [
-  {
-   "id": "2026121108263908CF68CAF6EFA22DD02C",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Fix it",
-   "ts": 1796977599.494,
-   "rank": "plain"
-  },
-  {
-   "id": "202612110826409FEEF598F46EBA32BCAC",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "This “Person”",
-   "ts": 1796977600.516,
-   "rank": "team"
-  },
-  {
-   "id": "202612110826473D69A3B153D8C6320935",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "🤣😂🤣😂",
-   "ts": 1796977607.743,
-   "rank": "team"
-  },
   {
    "id": "202612111626490065E1D85E41B63F1331",
    "handle": "littlekiwi82",
@@ -322,6 +298,30 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "This is ridiculous!!",
    "ts": 1796978202.107,
+   "rank": "team"
+  },
+  {
+   "id": "20261211083704A96633417054323270ED",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "@Putri wtf",
+   "ts": 1796978225.043,
+   "rank": "team"
+  },
+  {
+   "id": "202612111637074D982B910F93F06D5F2A",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Putri do your job, make it better",
+   "ts": 1796978228.257,
+   "rank": "team"
+  },
+  {
+   "id": "20261211083729785B2973020129000227",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Putri are you actually serious?? 🧐",
+   "ts": 1796978249.765,
    "rank": "team"
   }
  ]
