@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:47:34Z",
+ "generated_at": "2026-12-11T10:48:15Z",
  "clips": [
-  {
-   "id": "20261211181424DAC63D39C6FCC5001D9A",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Like pat patricia",
-   "rank": "team",
-   "ts": 1796984065.417,
-   "url": "voice/20261211181424DAC63D39C6FCC5001D9A.mp3"
-  },
-  {
-   "id": "202612111814278EB584150CB492002778",
-   "name": "Pat",
-   "handle": "patonfire",
-   "text": "Terrebonne monsieur 🤪 north shore of Montreal",
-   "rank": "plain",
-   "ts": 1796984067.978,
-   "url": "voice/202612111814278EB584150CB492002778.mp3"
-  },
   {
    "id": "202612111014437692AA701FCFB9006D50",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1333,24 @@
    "rank": "plain",
    "ts": 1796986036.358,
    "url": "voice/202612111847152A9E958F2D82C2017D37.mp3"
+  },
+  {
+   "id": "20261211104724BF9824ACC8388000C153",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "Hold please",
+   "rank": "plain",
+   "ts": 1796986044.367,
+   "url": "voice/20261211104724BF9824ACC8388000C153.mp3"
+  },
+  {
+   "id": "202612111047286F0511916C10FE00CACC",
+   "name": "RogueOverMaybe ❌",
+   "handle": "luvtopfuel",
+   "text": "Yes i am back … not yet",
+   "rank": "plain",
+   "ts": 1796986049.181,
+   "url": "voice/202612111047286F0511916C10FE00CACC.mp3"
   }
  ]
 }
