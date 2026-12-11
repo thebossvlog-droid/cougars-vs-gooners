@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:35:38Z",
+ "generated_at": "2026-12-11T08:36:25Z",
  "clips": [
-  {
-   "id": "202612101524048ED404E0C0734269D6E1",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "oh Messy",
-   "rank": "team",
-   "ts": 1796887445.334,
-   "url": "voice/202612101524048ED404E0C0734269D6E1.mp3"
-  },
-  {
-   "id": "202612101524070EA0A7E28B6A646BFFC8",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "lol",
-   "rank": "team",
-   "ts": 1796887447.79,
-   "url": "voice/202612101524070EA0A7E28B6A646BFFC8.mp3"
-  },
-  {
-   "id": "202612100724200C1A187DC4B1DA358626",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Is everyone decorated for Christmas?",
-   "rank": "team",
-   "ts": 1796887461.608,
-   "url": "voice/202612100724200C1A187DC4B1DA358626.mp3"
-  },
   {
    "id": "202612100724329A56B8301DF85F341066",
    "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796978127.115,
    "url": "voice/20261211083526DA5FD4BE3225F02D0591.mp3"
+  },
+  {
+   "id": "20261211083547B036FD1E9BF12433BF23",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "Paintress hot her gifts shut off",
+   "rank": "team",
+   "ts": 1796978148.101,
+   "url": "voice/20261211083547B036FD1E9BF12433BF23.mp3"
+  },
+  {
+   "id": "202612111635482802D6C728ED4A688A72",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Do better TikTok",
+   "rank": "team",
+   "ts": 1796978149.143,
+   "url": "voice/202612111635482802D6C728ED4A688A72.mp3"
+  },
+  {
+   "id": "20261211083557B036FD1E9BF12433C014",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "*got",
+   "rank": "team",
+   "ts": 1796978157.322,
+   "url": "voice/20261211083557B036FD1E9BF12433C014.mp3"
   }
  ]
 }
