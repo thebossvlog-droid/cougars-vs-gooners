@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:38:42Z",
+ "generated_at": "2026-12-11T10:39:32Z",
  "clips": [
-  {
-   "id": "2026121110084423810736E9D642005769",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Perfect knees",
-   "rank": "team",
-   "ts": 1796983724.546,
-   "url": "voice/2026121110084423810736E9D642005769.mp3"
-  },
-  {
-   "id": "20261211180858192A6DE41F15C304D7F6",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Resus needed for sure",
-   "rank": "team",
-   "ts": 1796983738.609,
-   "url": "voice/20261211180858192A6DE41F15C304D7F6.mp3"
-  },
-  {
-   "id": "202612111009177A2C07441AE113005F02",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Squats will get em strong",
-   "rank": "team",
-   "ts": 1796983757.966,
-   "url": "voice/202612111009177A2C07441AE113005F02.mp3"
-  },
-  {
-   "id": "202612111009240C015B28396E220057BE",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Mine take a beating with 600 horsepower",
-   "rank": "plain",
-   "ts": 1796983765.327,
-   "url": "voice/202612111009240C015B28396E220057BE.mp3"
-  },
-  {
-   "id": "2026121110093559C9909B51EB6E004AF0",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "My knees meaning",
-   "rank": "plain",
-   "ts": 1796983776.607,
-   "url": "voice/2026121110093559C9909B51EB6E004AF0.mp3"
-  },
   {
    "id": "202612111809440F9A9E02A248800317F7",
    "name": "Pat",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796985506.388,
    "url": "voice/202612111038252ED3F5430312A400B162.mp3"
+  },
+  {
+   "id": "2026121110384984DED9371FCC3100A455",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Geeeezus",
+   "rank": "team",
+   "ts": 1796985530.03,
+   "url": "voice/2026121110384984DED9371FCC3100A455.mp3"
+  },
+  {
+   "id": "20261211103856BFF50B81BCCF9700BC67",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Mine is awful!",
+   "rank": "team",
+   "ts": 1796985536.366,
+   "url": "voice/20261211103856BFF50B81BCCF9700BC67.mp3"
+  },
+  {
+   "id": "202612111838583F5788946705AB01B480",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "I’m a kiwi in New Zealand. 🇳🇿",
+   "rank": "team",
+   "ts": 1796985538.433,
+   "url": "voice/202612111838583F5788946705AB01B480.mp3"
+  },
+  {
+   "id": "2026121110390389649A1C2E313900C4FD",
+   "name": "RogueOverMaybe ❌",
+   "handle": "luvtopfuel",
+   "text": "Mornin",
+   "rank": "plain",
+   "ts": 1796985544.642,
+   "url": "voice/2026121110390389649A1C2E313900C4FD.mp3"
+  },
+  {
+   "id": "2026121110391072A7B5DC8110D100A917",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "i didn't know I was gonna get a voice! yay!!",
+   "rank": "plain",
+   "ts": 1796985550.641,
+   "url": "voice/2026121110391072A7B5DC8110D100A917.mp3"
   }
  ]
 }
