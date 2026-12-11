@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:33:54.122246+00:00",
- "count": 36,
+ "generated_at": "2026-12-11T08:34:42.421216+00:00",
+ "count": 42,
  "comments": [
-  {
-   "id": "20261211082251A9C4096245D865357B7D",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "You crack me up Jacob",
-   "ts": 1796977372.283,
-   "rank": "team"
-  },
-  {
-   "id": "20261211162304A15E48455953F9685B86",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 hi beautiful",
-   "ts": 1796977384.736,
-   "rank": "team"
-  },
   {
    "id": "20261211082305A9BB900E174D1D2DD5F7",
    "handle": "caffeinequeen9",
@@ -290,6 +274,54 @@
    "name": "Vix 🇳🇿 🥚 🐴",
    "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Amy Amy Amy",
    "ts": 1796978031.244,
+   "rank": "team"
+  },
+  {
+   "id": "20261211083404CB1762DFC4923A2C73B9",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "I sent the groups a screenshot of my account",
+   "ts": 1796978044.822,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211083408B036FD1E9BF12433B6BB",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "@Vix 🇳🇿 🥚 🐴 ",
+   "ts": 1796978049.496,
+   "rank": "team"
+  },
+  {
+   "id": "20261211163420C01F002F132E70632108",
+   "handle": "dannesa.felicita",
+   "name": "Rhea Dannesa Felicita",
+   "text": "hey",
+   "ts": 1796978060.471,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211163426B899F1F25043436285C5",
+   "handle": "dannesa.felicita",
+   "name": "Rhea Dannesa Felicita",
+   "text": "how are you ??",
+   "ts": 1796978066.95,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111634273E64DDAB1B9F0168BC16",
+   "handle": "guidogirl",
+   "name": "💫🇨🇦GuidoGirl🇮🇹💫",
+   "text": "Oh hi Jacob 👋🏼",
+   "ts": 1796978067.822,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211083434B036FD1E9BF12433B91A",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "@🖤carisa🖤 ",
+   "ts": 1796978074.459,
    "rank": "team"
   }
  ]
