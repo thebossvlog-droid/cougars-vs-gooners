@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:27:37Z",
+ "generated_at": "2026-12-11T10:28:27Z",
  "clips": [
-  {
-   "id": "202612110957393B7AF89AC522AD003531",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Ummmm South Jacob",
-   "rank": "team",
-   "ts": 1796983059.734,
-   "url": "voice/202612110957393B7AF89AC522AD003531.mp3"
-  },
-  {
-   "id": "202612110957505B1EA48E72B4CD002EB3",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🖤carisa🖤 hahaha 📸📸📸📸📸📸",
-   "rank": "team",
-   "ts": 1796983071.184,
-   "url": "voice/202612110957505B1EA48E72B4CD002EB3.mp3"
-  },
-  {
-   "id": "202612110958056EA38BE66C602A002E4C",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 these r great lmao",
-   "rank": "plain",
-   "ts": 1796983085.786,
-   "url": "voice/202612110958056EA38BE66C602A002E4C.mp3"
-  },
-  {
-   "id": "202612110958243B7AF89AC522AD003812",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Ok just bring that head, face and armpits🤣🤣🤣",
-   "rank": "team",
-   "ts": 1796983105.189,
-   "url": "voice/202612110958243B7AF89AC522AD003812.mp3"
-  },
   {
    "id": "20261211175831B710F321BFF070018571",
    "name": "Pat",
@@ -1351,6 +1315,42 @@
    "rank": "team",
    "ts": 1796984842.211,
    "url": "voice/202612111027214E415A28251823008EDF.mp3"
+  },
+  {
+   "id": "202612111027533875591F2AF7CF0094FA",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "A tapper",
+   "rank": "team",
+   "ts": 1796984874.15,
+   "url": "voice/202612111027533875591F2AF7CF0094FA.mp3"
+  },
+  {
+   "id": "202612111828016FAD3F67CCF79B01415F",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "A tapper",
+   "rank": "team",
+   "ts": 1796984882.468,
+   "url": "voice/202612111828016FAD3F67CCF79B01415F.mp3"
+  },
+  {
+   "id": "2026121118280881E28D8E04E670008834",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Give me a tap 🤣🤣🤣",
+   "rank": "team",
+   "ts": 1796984888.928,
+   "url": "voice/2026121118280881E28D8E04E670008834.mp3"
+  },
+  {
+   "id": "20261211102813608558C77E211C0099CD",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Similar",
+   "rank": "team",
+   "ts": 1796984893.607,
+   "url": "voice/20261211102813608558C77E211C0099CD.mp3"
   }
  ]
 }
