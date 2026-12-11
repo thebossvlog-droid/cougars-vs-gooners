@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:02:13Z",
+ "generated_at": "2026-12-11T10:02:57Z",
  "clips": [
-  {
-   "id": "2026121116233256B913B1F9B1136C6754",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "im driving ill be back",
-   "rank": "team",
-   "ts": 1796977413.289,
-   "url": "voice/2026121116233256B913B1F9B1136C6754.mp3"
-  },
   {
    "id": "202612110823445903140790A4D62D2721",
    "name": "totalmess7 🥚🐥",
@@ -1351,6 +1342,15 @@
    "rank": "plain",
    "ts": 1796983323.481,
    "url": "voice/20261211100203417103DEF10F190037BE.mp3"
+  },
+  {
+   "id": "20261211100236C8767F526A5F15004034",
+   "name": "🩵 Sandi  💜",
+   "handle": "sandi090780",
+   "text": "@missioncartroll",
+   "rank": "plain",
+   "ts": 1796983357.324,
+   "url": "voice/20261211100236C8767F526A5F15004034.mp3"
   }
  ]
 }
