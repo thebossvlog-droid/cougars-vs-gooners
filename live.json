@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:47:19.337825+00:00",
- "count": 83,
+ "generated_at": "2026-12-11T08:48:07.574702+00:00",
+ "count": 86,
  "comments": [
-  {
-   "id": "202612110835153220A09AF7FC933360D6",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "@💫🇨🇦GuidoGirl🇮🇹💫 ",
-   "ts": 1796978116.095,
-   "rank": "team"
-  },
-  {
-   "id": "20261211083526DA5FD4BE3225F02D0591",
-   "handle": "migonz5",
-   "name": "ME GONZ",
-   "text": "Hi JJ",
-   "ts": 1796978127.115,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211083547B036FD1E9BF12433BF23",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "Paintress hot her gifts shut off",
-   "ts": 1796978148.101,
-   "rank": "team"
-  },
   {
    "id": "202612111635482802D6C728ED4A688A72",
    "handle": "nzvicki",
@@ -322,6 +298,30 @@
    "name": "🖤carisa🖤",
    "text": "@Vix 🇳🇿 🥚 🐴 thanks love I’m trying",
    "ts": 1796978833.064,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211084724CA98CE23F65881002360",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "hes a bot",
+   "ts": 1796978845.177,
+   "rank": "team"
+  },
+  {
+   "id": "202612111647279AF13CD80D9446001343",
+   "handle": "_crowclan",
+   "name": "CrowClan",
+   "text": "Broccoli time 🤣",
+   "ts": 1796978848.4,
+   "rank": "gooner"
+  },
+  {
+   "id": "202612111647544DA9AE619BE77EAF4194",
+   "handle": "user1862508523826",
+   "name": "Ana Mari",
+   "text": "hello 🤗",
+   "ts": 1796978875.716,
    "rank": "plain"
   }
  ]
