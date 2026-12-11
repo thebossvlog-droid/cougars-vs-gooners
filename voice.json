@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:47:31Z",
+ "generated_at": "2026-12-11T08:48:14Z",
  "clips": [
-  {
-   "id": "202612100731364B3D055F28276733F683",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "My house is on 66 but feels cold",
-   "rank": "plain",
-   "ts": 1796887897.342,
-   "url": "voice/202612100731364B3D055F28276733F683.mp3"
-  },
-  {
-   "id": "2026121015321146E6C94E7ED931425DDF",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "I love it",
-   "rank": "team",
-   "ts": 1796887932.306,
-   "url": "voice/2026121015321146E6C94E7ED931425DDF.mp3"
-  },
-  {
-   "id": "20261210153244F84358E9680BA86B06E8",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "I love it too",
-   "rank": "team",
-   "ts": 1796887965.262,
-   "url": "voice/20261210153244F84358E9680BA86B06E8.mp3"
-  },
   {
    "id": "20261210073308F2278EBC8CFEEA34D887",
    "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796978833.064,
    "url": "voice/202612110847126F5C1BDB81530D00306C.mp3"
+  },
+  {
+   "id": "20261211084724CA98CE23F65881002360",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "hes a bot",
+   "rank": "team",
+   "ts": 1796978845.177,
+   "url": "voice/20261211084724CA98CE23F65881002360.mp3"
+  },
+  {
+   "id": "202612111647279AF13CD80D9446001343",
+   "name": "CrowClan",
+   "handle": "_crowclan",
+   "text": "Broccoli time 🤣",
+   "rank": "gooner",
+   "ts": 1796978848.4,
+   "url": "voice/202612111647279AF13CD80D9446001343.mp3"
+  },
+  {
+   "id": "202612111647544DA9AE619BE77EAF4194",
+   "name": "Ana Mari",
+   "handle": "user1862508523826",
+   "text": "hello 🤗",
+   "rank": "plain",
+   "ts": 1796978875.716,
+   "url": "voice/202612111647544DA9AE619BE77EAF4194.mp3"
   }
  ]
 }
