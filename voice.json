@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:29:12Z",
+ "generated_at": "2026-12-11T08:30:08Z",
  "clips": [
-  {
-   "id": "202612101518570DCE1025ABC6F82A79E6",
-   "name": "Zero",
-   "handle": "thunderstorms027",
-   "text": "Hey",
-   "rank": "plain",
-   "ts": 1796887137.822,
-   "url": "voice/202612101518570DCE1025ABC6F82A79E6.mp3"
-  },
-  {
-   "id": "20261210151906B4F28B53157D91370BA5",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "It thinks Stevie is Steve",
-   "rank": "team",
-   "ts": 1796887147.075,
-   "url": "voice/20261210151906B4F28B53157D91370BA5.mp3"
-  },
-  {
-   "id": "202612100719312802E9506F302C34F5A7",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Lol 😆 🤣🫠",
-   "rank": "team",
-   "ts": 1796887172.113,
-   "url": "voice/202612100719312802E9506F302C34F5A7.mp3"
-  },
   {
    "id": "2026121015200458ED6A30BE7C8F3DDF1C",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796977724.458,
    "url": "voice/20261211082844972D02324392B32F05DC.mp3"
+  },
+  {
+   "id": "2026121108292208CF68CAF6EFA22DDEB9",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Idk what to do anymore e",
+   "rank": "plain",
+   "ts": 1796977762.819,
+   "url": "voice/2026121108292208CF68CAF6EFA22DDEB9.mp3"
+  },
+  {
+   "id": "202612110829278DA0C9C778FE7839490D",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 I understand….. 😘he only gets upset if people don’t put the ❤️",
+   "rank": "team",
+   "ts": 1796977768.699,
+   "url": "voice/202612110829278DA0C9C778FE7839490D.mp3"
+  },
+  {
+   "id": "202612110829289EE45E6D049B962DA2D8",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "It’s not just u",
+   "rank": "plain",
+   "ts": 1796977769.207,
+   "url": "voice/202612110829289EE45E6D049B962DA2D8.mp3"
   }
  ]
 }
