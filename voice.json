@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:42:47Z",
+ "generated_at": "2026-12-11T08:43:29Z",
  "clips": [
-  {
-   "id": "20261210152738CA349AB5E70D1769FFF8",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "yes it will come",
-   "rank": "team",
-   "ts": 1796887659.215,
-   "url": "voice/20261210152738CA349AB5E70D1769FFF8.mp3"
-  },
-  {
-   "id": "2026121007274330FB46BC337A80343C08",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Was",
-   "rank": "plain",
-   "ts": 1796887663.837,
-   "url": "voice/2026121007274330FB46BC337A80343C08.mp3"
-  },
   {
    "id": "20261210072744D80BB8B38A0D9534742C",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1333,24 @@
    "rank": "plain",
    "ts": 1796978542.203,
    "url": "voice/2026121108422189795BE5F63D14001602.mp3"
+  },
+  {
+   "id": "20261211084259CD2D3DB663EED7001E24",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Hi handsome 🫶🏻",
+   "rank": "plain",
+   "ts": 1796978580.096,
+   "url": "voice/20261211084259CD2D3DB663EED7001E24.mp3"
+  },
+  {
+   "id": "20261211084311F286E8153D6407001646",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 awww no need to cry babe. We’re all struggling but we will persevere .. together 😘💪🏼",
+   "rank": "team",
+   "ts": 1796978592.275,
+   "url": "voice/20261211084311F286E8153D6407001646.mp3"
   }
  ]
 }
