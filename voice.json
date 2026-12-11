@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:02:57Z",
+ "generated_at": "2026-12-11T10:03:48Z",
  "clips": [
-  {
-   "id": "202612110823445903140790A4D62D2721",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@🐝🌶️Spicy dirty devils😈2🐝 🧡🧡🧡",
-   "rank": "team",
-   "ts": 1796977424.855,
-   "url": "voice/202612110823445903140790A4D62D2721.mp3"
-  },
-  {
-   "id": "20261211082414EFB5E60F7A4E00334FE1",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 drive safe babe🫶🏼",
-   "rank": "team",
-   "ts": 1796977455.24,
-   "url": "voice/20261211082414EFB5E60F7A4E00334FE1.mp3"
-  },
-  {
-   "id": "20261211082431EB00C951B753AB2CB987",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@Tammy@(Blacksheep) hi Tammy!  send hour heart me right away 🧡",
-   "rank": "team",
-   "ts": 1796977471.618,
-   "url": "voice/20261211082431EB00C951B753AB2CB987.mp3"
-  },
   {
    "id": "2026121108263908CF68CAF6EFA22DD02C",
    "name": "🖤carisa🖤",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796983357.324,
    "url": "voice/20261211100236C8767F526A5F15004034.mp3"
+  },
+  {
+   "id": "20261211180255BF390B70EFFE0804A715",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "#hotbos",
+   "rank": "team",
+   "ts": 1796983376.417,
+   "url": "voice/20261211180255BF390B70EFFE0804A715.mp3"
+  },
+  {
+   "id": "202612111803219DAD67F72D494D05478E",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "#hothothot",
+   "rank": "team",
+   "ts": 1796983402.025,
+   "url": "voice/202612111803219DAD67F72D494D05478E.mp3"
+  },
+  {
+   "id": "20261211100333223389AF5FCBE0003653",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Mariposa haha nope",
+   "rank": "team",
+   "ts": 1796983413.631,
+   "url": "voice/20261211100333223389AF5FCBE0003653.mp3"
   }
  ]
 }
