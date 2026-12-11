@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:48:07.574702+00:00",
- "count": 86,
+ "generated_at": "2026-12-11T08:52:02.239532+00:00",
+ "count": 87,
  "comments": [
-  {
-   "id": "202612111635482802D6C728ED4A688A72",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Do better TikTok",
-   "ts": 1796978149.143,
-   "rank": "team"
-  },
   {
    "id": "20261211083557B036FD1E9BF12433C014",
    "handle": "amygram111",
@@ -323,6 +315,14 @@
    "text": "hello 🤗",
    "ts": 1796978875.716,
    "rank": "plain"
+  },
+  {
+   "id": "202612110851310A2DAB98953E810042FA",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "It’s okayyy JB, not your fault",
+   "ts": 1796979092.066,
+   "rank": "team"
   }
  ]
 }
