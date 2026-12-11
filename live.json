@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:44:58.977766+00:00",
- "count": 437,
+ "generated_at": "2026-12-11T11:45:53.758114+00:00",
+ "count": 440,
  "comments": [
-  {
-   "id": "202612111046251E8E631B8B012A00CE2F",
-   "handle": "scorpioqueen_1301",
-   "name": "Rhondie",
-   "text": "I think I got banned lol for a moment",
-   "ts": 1796985985.99,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211184636066BBA477F0FB2019100",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "What is coming? 🤪",
-   "ts": 1796985996.645,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111846406BE42873AE9DB4021D32",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Ho ho ho ho ho ho over here",
-   "ts": 1796986001.229,
-   "rank": "team"
-  },
   {
    "id": "2026121110464987C2C9D6CFA5D700B7B5",
    "handle": "scorpioqueen_1301",
@@ -322,6 +298,30 @@
    "name": "Vixxen_Sixx",
    "text": "Oooo he’s way faster",
    "ts": 1796989436.434,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211114453C6DBA303350A710187C4",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "That’s wicked you’re amazing Jacob",
+   "ts": 1796989494.161,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211114524C0BCB88007529501BD2D",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "You built that out in like 3 days!!!",
+   "ts": 1796989524.672,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111145501F0AFB1DC08A9F0189B0",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "will I be able to be a moderator or would you rather I not?",
+   "ts": 1796989550.448,
    "rank": "plain"
   }
  ]
