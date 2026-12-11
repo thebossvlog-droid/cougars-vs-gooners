@@ -1,25 +1,9 @@
 {
- "live": true,
+ "live": false,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:10:02.867244+00:00",
- "count": 429,
+ "generated_at": "2026-12-11T11:15:01.369367+00:00",
+ "count": 431,
  "comments": [
-  {
-   "id": "202612111044221E8E631B8B012A00C821",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "I screenshot, no worries 😂",
-   "ts": 1796985862.796,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121118442686C236D37EDB71018E9F",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Khan goodbye",
-   "ts": 1796985866.935,
-   "rank": "team"
-  },
   {
    "id": "2026121110452175D77F0D8B3D8700AC21",
    "handle": "beautifulthingsin",
@@ -322,6 +306,22 @@
    "name": "Vixxen_Sixx",
    "text": "Dance with me 🥰",
    "ts": 1796987384.927,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111110264AB6E22F535CD0010449",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "my lord, the definition. hmm",
+   "ts": 1796987426.951,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111110491728956D932E01013225",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "🥚👅👅💦💦",
+   "ts": 1796987449.783,
    "rank": "plain"
   }
  ]
