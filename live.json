@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T10:15:32.522173+00:00",
- "count": 251,
+ "generated_at": "2026-12-11T10:16:21.259863+00:00",
+ "count": 257,
  "comments": [
-  {
-   "id": "20261211101014B8C7CB76CBE1F80059FB",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Pillows are good too",
-   "ts": 1796983815.265,
-   "rank": "team"
-  },
-  {
-   "id": "2026121118101857AD9F06D54FCF055C48",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Need to hang your head off the edge and be fed instead to save your knees",
-   "ts": 1796983819.159,
-   "rank": "team"
-  },
-  {
-   "id": "20261211101031A265FDF95AAD16005850",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "ooh wall sitting",
-   "ts": 1796983831.62,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111010407F43170BD8273A005C2B",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Wall sit for 60 seconds",
-   "ts": 1796983841.477,
-   "rank": "team"
-  },
-  {
-   "id": "20261211181047451BA17FDE2D1F057DD6",
-   "handle": "nanaagyeiwaa28",
-   "name": "nanaagyeiwaa28",
-   "text": "Hello",
-   "ts": 1796983847.956,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121118104817CD5643A9514504EF2D",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "Yes you seem to be a very good tool 🤪🤪",
-   "ts": 1796983848.968,
-   "rank": "plain"
-  },
   {
    "id": "20261211101103D7EE1C1D0C1D4C0049FC",
    "handle": "beautifulthingsin",
@@ -323,6 +275,54 @@
    "text": "@Pat hehe thank you for confirming!! Exactly what I thought 😘😘",
    "ts": 1796984127.098,
    "rank": "team"
+  },
+  {
+   "id": "20261211181539A83B36D62D531800415C",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Powerful pat",
+   "ts": 1796984140.61,
+   "rank": "team"
+  },
+  {
+   "id": "202612111815411DEE11AFEB4F6900B78E",
+   "handle": "patonfire",
+   "name": "Pat",
+   "text": "I will be a good boy so I don’t get mute 😂😂🤪🤪",
+   "ts": 1796984141.989,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111015433CC1B33DE6D28B0069EA",
+   "handle": "teddy_toktv",
+   "name": "Maryland w/ Teddy Tok",
+   "text": "Cougar hunter  eh? lol",
+   "ts": 1796984144.48,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121110155536E02B71BE6695006E34",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "hello Pat!",
+   "ts": 1796984156.187,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121110161300E87C6003517A007470",
+   "handle": "teddy_toktv",
+   "name": "Maryland w/ Teddy Tok",
+   "text": "Teddy is a puppy",
+   "ts": 1796984173.382,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211101614D76399940FF3E8005D40",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "no yawning Jacob",
+   "ts": 1796984174.901,
+   "rank": "plain"
   }
  ]
 }
