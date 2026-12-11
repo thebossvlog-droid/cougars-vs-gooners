@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:00:38Z",
+ "generated_at": "2026-12-11T10:01:28Z",
  "clips": [
-  {
-   "id": "2026121015480881984EB36BD6C26AA600",
-   "name": "linds✨👎🏽",
-   "handle": "prosserlinds",
-   "text": "I came here for totalmess",
-   "rank": "plain",
-   "ts": 1796888888.722,
-   "url": "voice/2026121015480881984EB36BD6C26AA600.mp3"
-  },
-  {
-   "id": "2026121015481801FB84392034FF3AA5D2",
-   "name": "🇰🇪🇰🇪mom shan🇰🇪🇰🇪",
-   "handle": "mom.shan17",
-   "text": "hello",
-   "rank": "plain",
-   "ts": 1796888899.449,
-   "url": "voice/2026121015481801FB84392034FF3AA5D2.mp3"
-  },
-  {
-   "id": "20261210154825DAE8FF2CADE2093FC3FD",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Loves",
-   "rank": "team",
-   "ts": 1796888905.438,
-   "url": "voice/20261210154825DAE8FF2CADE2093FC3FD.mp3"
-  },
-  {
-   "id": "20261211082251A9C4096245D865357B7D",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "You crack me up Jacob",
-   "rank": "team",
-   "ts": 1796977372.283,
-   "url": "voice/20261211082251A9C4096245D865357B7D.mp3"
-  },
-  {
-   "id": "20261211162304A15E48455953F9685B86",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 hi beautiful",
-   "rank": "team",
-   "ts": 1796977384.736,
-   "url": "voice/20261211162304A15E48455953F9685B86.mp3"
-  },
   {
    "id": "20261211082305A9BB900E174D1D2DD5F7",
    "name": "🖤carisa🖤",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796983230.4,
    "url": "voice/20261211100029417103DEF10F190031F6.mp3"
+  },
+  {
+   "id": "20261211100053F449E139A980060037EF",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "I live it",
+   "rank": "plain",
+   "ts": 1796983253.639,
+   "url": "voice/20261211100053F449E139A980060037EF.mp3"
+  },
+  {
+   "id": "2026121110005452F40B10167CA300366F",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Mariposa 🤣🤣🤣🤣",
+   "rank": "team",
+   "ts": 1796983254.632,
+   "url": "voice/2026121110005452F40B10167CA300366F.mp3"
+  },
+  {
+   "id": "20261211100107F789A88EADEB0C003CA5",
+   "name": "🩵 Sandi  💜",
+   "handle": "sandi090780",
+   "text": "@🖤carisa🖤  ❤️❤️❤️❤️❤️❤️❤️",
+   "rank": "plain",
+   "ts": 1796983267.757,
+   "url": "voice/20261211100107F789A88EADEB0C003CA5.mp3"
+  },
+  {
+   "id": "202612111801114BCD2C876DCB600121BB",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Can’t wait to stroke that head",
+   "rank": "team",
+   "ts": 1796983271.802,
+   "url": "voice/202612111801114BCD2C876DCB600121BB.mp3"
+  },
+  {
+   "id": "202612111001175E39548AA60D25003239",
+   "name": "georgiaoleander",
+   "handle": "georgiaoleander",
+   "text": "How tall are you",
+   "rank": "plain",
+   "ts": 1796983278.23,
+   "url": "voice/202612111001175E39548AA60D25003239.mp3"
   }
  ]
 }
