@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T11:05:17Z",
+ "generated_at": "2026-12-11T11:06:10Z",
  "clips": [
-  {
-   "id": "20261211101645AF7DCFA79A002300733C",
-   "name": "Maryland w/ Teddy Tok",
-   "handle": "teddy_toktv",
-   "text": "I’m 54",
-   "rank": "plain",
-   "ts": 1796984205.948,
-   "url": "voice/20261211101645AF7DCFA79A002300733C.mp3"
-  },
   {
    "id": "202612111816456DC3CF2EF9A0D6004ACB",
    "name": "Pat",
@@ -1351,6 +1342,15 @@
    "rank": "team",
    "ts": 1796987078.749,
    "url": "voice/2026121119043843A4E9373E42AF02598F.mp3"
+  },
+  {
+   "id": "20261211110517F6B89B6F7A42C201074C",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "cold night",
+   "rank": "plain",
+   "ts": 1796987117.838,
+   "url": "voice/20261211110517F6B89B6F7A42C201074C.mp3"
   }
  ]
 }
