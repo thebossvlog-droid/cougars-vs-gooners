@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:09:21Z",
+ "generated_at": "2026-12-11T10:10:13Z",
  "clips": [
-  {
-   "id": "20261211083434B036FD1E9BF12433B91A",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "handle": "amygram111",
-   "text": "@🖤carisa🖤 ",
-   "rank": "team",
-   "ts": 1796978074.459,
-   "url": "voice/20261211083434B036FD1E9BF12433B91A.mp3"
-  },
-  {
-   "id": "2026121108345620BD5F4BBFDD6132F69E",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "handle": "amygram111",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
-   "rank": "team",
-   "ts": 1796978097.072,
-   "url": "voice/2026121108345620BD5F4BBFDD6132F69E.mp3"
-  },
-  {
-   "id": "202612110835153220A09AF7FC933360D6",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "handle": "amygram111",
-   "text": "@💫🇨🇦GuidoGirl🇮🇹💫 ",
-   "rank": "team",
-   "ts": 1796978116.095,
-   "url": "voice/202612110835153220A09AF7FC933360D6.mp3"
-  },
-  {
-   "id": "20261211083526DA5FD4BE3225F02D0591",
-   "name": "ME GONZ",
-   "handle": "migonz5",
-   "text": "Hi JJ",
-   "rank": "plain",
-   "ts": 1796978127.115,
-   "url": "voice/20261211083526DA5FD4BE3225F02D0591.mp3"
-  },
-  {
-   "id": "20261211083547B036FD1E9BF12433BF23",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "handle": "amygram111",
-   "text": "Paintress hot her gifts shut off",
-   "rank": "team",
-   "ts": 1796978148.101,
-   "url": "voice/20261211083547B036FD1E9BF12433BF23.mp3"
-  },
-  {
-   "id": "202612111635482802D6C728ED4A688A72",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Do better TikTok",
-   "rank": "team",
-   "ts": 1796978149.143,
-   "url": "voice/202612111635482802D6C728ED4A688A72.mp3"
-  },
   {
    "id": "20261211083557B036FD1E9BF12433C014",
    "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
@@ -1351,6 +1297,60 @@
    "rank": "team",
    "ts": 1796983738.609,
    "url": "voice/20261211180858192A6DE41F15C304D7F6.mp3"
+  },
+  {
+   "id": "202612111009177A2C07441AE113005F02",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Squats will get em strong",
+   "rank": "team",
+   "ts": 1796983757.966,
+   "url": "voice/202612111009177A2C07441AE113005F02.mp3"
+  },
+  {
+   "id": "202612111009240C015B28396E220057BE",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Mine take a beating with 600 horsepower",
+   "rank": "plain",
+   "ts": 1796983765.327,
+   "url": "voice/202612111009240C015B28396E220057BE.mp3"
+  },
+  {
+   "id": "2026121110093559C9909B51EB6E004AF0",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "My knees meaning",
+   "rank": "plain",
+   "ts": 1796983776.607,
+   "url": "voice/2026121110093559C9909B51EB6E004AF0.mp3"
+  },
+  {
+   "id": "202612111809440F9A9E02A248800317F7",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "Mine are scraped but I will do exception just for you 🤪",
+   "rank": "plain",
+   "ts": 1796983785.078,
+   "url": "voice/202612111809440F9A9E02A248800317F7.mp3"
+  },
+  {
+   "id": "2026121110095474818F954AE94B00543F",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yesss mats!!",
+   "rank": "team",
+   "ts": 1796983795.536,
+   "url": "voice/2026121110095474818F954AE94B00543F.mp3"
+  },
+  {
+   "id": "202612111009557AC522194C38950050BE",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Oh it’s okay if it does",
+   "rank": "plain",
+   "ts": 1796983796.584,
+   "url": "voice/202612111009557AC522194C38950050BE.mp3"
   }
  ]
 }
