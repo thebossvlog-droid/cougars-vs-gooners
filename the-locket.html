@@ -621,7 +621,7 @@
      the feed cannot prove either way, the recorded wall is cleared
      and she sits quiet, reading only the live chat. */
 
-  var FEED_URL = "live.json";
+  var FEED_URL = "https://live.cougarcrusade.com/games/live.json";
   var POLL_MS = 2000;   /* LOCKET v3 (Dec 10, Jacob’s direct order): read ALL of the comments, ~2s polling and cadence, nothing dropped */
 
   var wallEl = document.getElementById("wall");
@@ -788,7 +788,7 @@ var CLIP_MAX_MS    = 20 * 1000;     // no clip may hold the line longer than thi
 var QUEUE_MAX      = 500;   // v4: every comment, never dropped
 /* v4: read clips straight from GitHub the moment they are pushed,
    skipping the GitHub Pages rebuild (often a minute or more). */
-var FAST_BASE = "https://raw.githubusercontent.com/thebossvlog-droid/cougars-vs-gooners/main/";
+var FAST_BASE = "https://live.cougarcrusade.com/games/";
 var fastOK = true;
 function clipSrc(c){ return (fastOK && c.url && !/^https?:/.test(c.url)) ? FAST_BASE + c.url : c.url; }
 function warmClip(c){ try { fetch(clipSrc(c)).catch(function(){}); } catch(e){} }
