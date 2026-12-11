@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:34:53Z",
+ "generated_at": "2026-12-11T10:36:29Z",
  "clips": [
-  {
-   "id": "20261211100615F1838974F93262004E4A",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "It’s for my eyes only 😁😁😁😁",
-   "rank": "team",
-   "ts": 1796983576.501,
-   "url": "voice/20261211100615F1838974F93262004E4A.mp3"
-  },
-  {
-   "id": "20261211180623A8A42F0D5FB0C50314A6",
-   "name": "Pat",
-   "handle": "patonfire",
-   "text": "I have a lot of ideas for content about you 🤪🤪🤪",
-   "rank": "plain",
-   "ts": 1796983584.398,
-   "url": "voice/20261211180623A8A42F0D5FB0C50314A6.mp3"
-  },
-  {
-   "id": "20261211100625FFAD41303D5AE5004638",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🖤carisa🖤 hehehe do it!!",
-   "rank": "team",
-   "ts": 1796983585.646,
-   "url": "voice/20261211100625FFAD41303D5AE5004638.mp3"
-  },
-  {
-   "id": "202612111806294740224E8D8B8404BF3D",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Get off over here 😛",
-   "rank": "team",
-   "ts": 1796983590.447,
-   "url": "voice/202612111806294740224E8D8B8404BF3D.mp3"
-  },
-  {
-   "id": "202612111006331749F86CC3A321004775",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 good idea!",
-   "rank": "plain",
-   "ts": 1796983594.411,
-   "url": "voice/202612111006331749F86CC3A321004775.mp3"
-  },
   {
    "id": "202612111807051F43E9BD332F0E052DAC",
    "name": "janiceolivares5",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796985270.359,
    "url": "voice/20261211103429D8A25FA72A9A120098E0.mp3"
+  },
+  {
+   "id": "202612111035387E205785653A8A008DB6",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "what happened?",
+   "rank": "plain",
+   "ts": 1796985339.053,
+   "url": "voice/202612111035387E205785653A8A008DB6.mp3"
+  },
+  {
+   "id": "20261211103548C9AF7622DBAAED009E77",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "Well, that is a cold blanket on this hot 🐱",
+   "rank": "plain",
+   "ts": 1796985349.275,
+   "url": "voice/20261211103548C9AF7622DBAAED009E77.mp3"
+  },
+  {
+   "id": "20261211183549F3EEA5749435BB01CEE9",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "I love it When it takes that much work it’s, an extra reward",
+   "rank": "team",
+   "ts": 1796985350.136,
+   "url": "voice/20261211183549F3EEA5749435BB01CEE9.mp3"
+  },
+  {
+   "id": "20261211103557B2E35EAF9BC85100B541",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "He’s glitching",
+   "rank": "team",
+   "ts": 1796985358.519,
+   "url": "voice/20261211103557B2E35EAF9BC85100B541.mp3"
+  },
+  {
+   "id": "20261211103606B2E35EAF9BC85100B5CA",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Battery died?",
+   "rank": "team",
+   "ts": 1796985367.129,
+   "url": "voice/20261211103606B2E35EAF9BC85100B5CA.mp3"
   }
  ]
 }
