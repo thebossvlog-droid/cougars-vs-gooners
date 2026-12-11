@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:12:01Z",
+ "generated_at": "2026-12-11T10:12:38Z",
  "clips": [
-  {
-   "id": "2026121108394869071EC7AA4682000D61",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "That’s right!!!",
-   "rank": "team",
-   "ts": 1796978388.919,
-   "url": "voice/2026121108394869071EC7AA4682000D61.mp3"
-  },
-  {
-   "id": "202612110841131C0A4F341E36080014FC",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "No need to shout me out, I’m not doing anything",
-   "rank": "plain",
-   "ts": 1796978473.714,
-   "url": "voice/202612110841131C0A4F341E36080014FC.mp3"
-  },
-  {
-   "id": "20261211084119172BC58136BE97001355",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "We love clam sandwiches 🤣🤣🤣",
-   "rank": "team",
-   "ts": 1796978479.505,
-   "url": "voice/20261211084119172BC58136BE97001355.mp3"
-  },
-  {
-   "id": "20261211084136CD2D3DB663EED7001A58",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Yes it did lol",
-   "rank": "plain",
-   "ts": 1796978496.967,
-   "url": "voice/20261211084136CD2D3DB663EED7001A58.mp3"
-  },
-  {
-   "id": "202612110841463040E51296F22A000E30",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "all to u babe",
-   "rank": "plain",
-   "ts": 1796978507.175,
-   "url": "voice/202612110841463040E51296F22A000E30.mp3"
-  },
-  {
-   "id": "20261211084201FB1694AA604A2B00192A",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🖤carisa🖤 you deserve a shout out!! XO",
-   "rank": "team",
-   "ts": 1796978522.266,
-   "url": "voice/20261211084201FB1694AA604A2B00192A.mp3"
-  },
   {
    "id": "20261211084206CD2D3DB663EED7001BD8",
    "name": "🖤carisa🖤",
@@ -1351,6 +1297,60 @@
    "rank": "team",
    "ts": 1796983874.921,
    "url": "voice/20261211181114CC6CE5E7B32EF70306B5.mp3"
+  },
+  {
+   "id": "20261211101142E609E24013A0DB006202",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Vix 🇳🇿 🥚 🐴 oh my god my favorite!! 🤩",
+   "rank": "team",
+   "ts": 1796983902.859,
+   "url": "voice/20261211101142E609E24013A0DB006202.mp3"
+  },
+  {
+   "id": "20261211181150F2C955ED1950EF002480",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Yessssssss",
+   "rank": "team",
+   "ts": 1796983911.249,
+   "url": "voice/20261211181150F2C955ED1950EF002480.mp3"
+  },
+  {
+   "id": "202612111812024E5885578B684D000418",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 so goooood",
+   "rank": "team",
+   "ts": 1796983923.353,
+   "url": "voice/202612111812024E5885578B684D000418.mp3"
+  },
+  {
+   "id": "20261211101205EB81818AE8E369005D72",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "taking trips?",
+   "rank": "plain",
+   "ts": 1796983926.019,
+   "url": "voice/20261211101205EB81818AE8E369005D72.mp3"
+  },
+  {
+   "id": "20261211181217078BCE646842C70003EF",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Bongo babes",
+   "rank": "team",
+   "ts": 1796983938.084,
+   "url": "voice/20261211181217078BCE646842C70003EF.mp3"
+  },
+  {
+   "id": "202612111012195F0C4B2129199F0065A9",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Vix 🇳🇿 🥚 🐴 ❤️❤️❤️❤️",
+   "rank": "team",
+   "ts": 1796983940.302,
+   "url": "voice/202612111012195F0C4B2129199F0065A9.mp3"
   }
  ]
 }
