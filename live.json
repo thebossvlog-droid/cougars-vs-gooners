@@ -1,97 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T10:40:00.590867+00:00",
- "count": 369,
+ "generated_at": "2026-12-11T10:40:59.192615+00:00",
+ "count": 380,
  "comments": [
-  {
-   "id": "20261211103157AF0EB8E7E762BF009105",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "gerard butler lmao in 300 anyone else 😂",
-   "ts": 1796985118.187,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211183205C67ED10D4A631D00C761",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "We can contribute",
-   "ts": 1796985125.518,
-   "rank": "team"
-  },
-  {
-   "id": "20261211103207EBD848CEEC3C9B00A73A",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "When most women are in love that’s the only person we see and want Jacob",
-   "ts": 1796985127.397,
-   "rank": "team"
-  },
-  {
-   "id": "20261211103220451CD92AFEC8A30097DC",
-   "handle": "scorpioqueen_1301",
-   "name": "Rhondie",
-   "text": "You had me at Gerard Butler equals the Phantom",
-   "ts": 1796985141.014,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111832330C269EC25DC057017B05",
-   "handle": "luzbadocdoc",
-   "name": "Luz Badocdoc",
-   "text": "hello",
-   "ts": 1796985153.632,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211103238C6340B71B8480300A222",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "@Rhondie oh shit yeah good one",
-   "ts": 1796985158.772,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111032475831D09323AAC300A22B",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "No",
-   "ts": 1796985168.416,
-   "rank": "team"
-  },
-  {
-   "id": "202612111833008AE0ADFCFCECB200ABA2",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "No",
-   "ts": 1796985181.535,
-   "rank": "team"
-  },
-  {
-   "id": "20261211103304AA5462777A74A300A244",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "yeah, I do. a great moment.",
-   "ts": 1796985184.824,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111833113A85DC1B4AA51600D3AC",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "I do!",
-   "ts": 1796985192.548,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111033130A1B1A4F53BFDB00A5AB",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "They’re in the past it doesn’t turn me on anymore",
-   "ts": 1796985193.753,
-   "rank": "team"
-  },
   {
    "id": "20261211103320E222159530072B008F02",
    "handle": "scorpioqueen_1301",
@@ -322,6 +234,94 @@
    "name": "Mariposa",
    "text": "i didn't know I was gonna get a voice! yay!!",
    "ts": 1796985550.641,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211103947E42C92077640FD00964B",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "Say help me, Rhonda help help me, Rhonda",
+   "ts": 1796985587.992,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211103953A9D627294807A600B60B",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "It’s a work in progress",
+   "ts": 1796985593.64,
+   "rank": "team"
+  },
+  {
+   "id": "202612111040008CA983EF5247BC00B937",
+   "handle": "luvtopfuel",
+   "name": "RogueOverMaybe ❌",
+   "text": "Yes got a job",
+   "ts": 1796985600.661,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111840008D4DD33D9EBDB7023A34",
+   "handle": "patonfire",
+   "name": "Pat",
+   "text": "I just kicked out my boyfriend after 13 years just for you! Can you start love me now?!😂😂",
+   "ts": 1796985600.832,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211104003EAA90A73C0B20100B15B",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "By The Beach Boys",
+   "ts": 1796985603.7,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211104005F8713F665C770300A263",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "yes, it seemed like it.",
+   "ts": 1796985605.44,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211104022AE6799672331AA00B3BF",
+   "handle": "luvtopfuel",
+   "name": "RogueOverMaybe ❌",
+   "text": "I signed up",
+   "ts": 1796985622.526,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111040220126BD148AD53000AC61",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "I sure did days ago",
+   "ts": 1796985622.63,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211104041E7BA81F85CBFED00B717",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "When the last days",
+   "ts": 1796985641.562,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211104041AE6799672331AA00B516",
+   "handle": "luvtopfuel",
+   "name": "RogueOverMaybe ❌",
+   "text": "Idk",
+   "ts": 1796985642.106,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211104058EAA90A73C0B20100B4F9",
+   "handle": "scorpioqueen_1301",
+   "name": "Rhondie",
+   "text": "Within the last week, darling",
+   "ts": 1796985658.809,
    "rank": "plain"
   }
  ]
