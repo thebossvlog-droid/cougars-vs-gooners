@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T10:45:01.888188+00:00",
- "count": 391,
+ "generated_at": "2026-12-11T10:45:47.155160+00:00",
+ "count": 395,
  "comments": [
-  {
-   "id": "20261211103606B2E35EAF9BC85100B5CA",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Battery died?",
-   "ts": 1796985367.129,
-   "rank": "team"
-  },
-  {
-   "id": "202612111036116260CECD72678A00B6EE",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "I put u on time out.",
-   "ts": 1796985372.024,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121118361217D5B19CAD662F0173EF",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "I am the only man here fantasizing on you",
-   "ts": 1796985373.436,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211103633931DF6989470310092EF",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "he busted mentally because we were all just pointing in a million directions 😂",
-   "ts": 1796985393.895,
-   "rank": "plain"
-  },
   {
    "id": "202612111036375ABFAAEC34B6AA009477",
    "handle": "justmejulesxo",
@@ -322,6 +290,38 @@
    "name": "Vix 🇳🇿 🥚 🐴",
    "text": "Khan goodbye",
    "ts": 1796985866.935,
+   "rank": "team"
+  },
+  {
+   "id": "2026121110452175D77F0D8B3D8700AC21",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "que pasa Sofia?",
+   "ts": 1796985921.83,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111845234001A6A450672401EDA2",
+   "handle": "patonfire",
+   "name": "Pat",
+   "text": "You can look at her big smile…. I am",
+   "ts": 1796985923.443,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211184534CAE37BB5D35655020DB1",
+   "handle": "patonfire",
+   "name": "Pat",
+   "text": "I am not jealous lol",
+   "ts": 1796985934.413,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211184543B75FDDAE79C41802367A",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Get the doubles!",
+   "ts": 1796985943.532,
    "rank": "team"
   }
  ]
