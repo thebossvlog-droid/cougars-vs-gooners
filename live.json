@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:25:10.107654+00:00",
- "count": 9,
+ "generated_at": "2026-12-11T08:25:58.187570+00:00",
+ "count": 10,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -74,6 +74,14 @@
    "name": "totalmess7 🥚🐥",
    "text": "@Tammy@(Blacksheep) hi Tammy!  send hour heart me right away 🧡",
    "ts": 1796977471.618,
+   "rank": "team"
+  },
+  {
+   "id": "20261211162543931F9197BFB6103E5EE3",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "🤣🤣🤣",
+   "ts": 1796977543.761,
    "rank": "team"
   }
  ]
