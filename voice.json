@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:37:15Z",
+ "generated_at": "2026-12-11T08:37:58Z",
  "clips": [
-  {
-   "id": "2026121007252740648C4C36200433DA39",
-   "name": "HotNana0385",
-   "handle": "hotnana0385",
-   "text": "okay got the email",
-   "rank": "plain",
-   "ts": 1796887527.79,
-   "url": "voice/2026121007252740648C4C36200433DA39.mp3"
-  },
-  {
-   "id": "2026121015253393849C1DF5929466D715",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "hi beautiful Paintress",
-   "rank": "team",
-   "ts": 1796887534.423,
-   "url": "voice/2026121015253393849C1DF5929466D715.mp3"
-  },
-  {
-   "id": "2026121007254100CEE084C5B906343FFC",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Vix 🇳🇿 🥚 🐴 oh me either!! Doesn’t feel like Christmas to me nor have I had the time.. I love U",
-   "rank": "team",
-   "ts": 1796887541.679,
-   "url": "voice/2026121007254100CEE084C5B906343FFC.mp3"
-  },
   {
    "id": "202612100725512C28D2F9B8F6993422AD",
    "name": "HotNana0385",
@@ -1351,6 +1324,33 @@
    "rank": "team",
    "ts": 1796978202.107,
    "url": "voice/20261211083641ACC496A88857A533159A.mp3"
+  },
+  {
+   "id": "20261211083704A96633417054323270ED",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "@Putri wtf",
+   "rank": "team",
+   "ts": 1796978225.043,
+   "url": "voice/20261211083704A96633417054323270ED.mp3"
+  },
+  {
+   "id": "202612111637074D982B910F93F06D5F2A",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Putri do your job, make it better",
+   "rank": "team",
+   "ts": 1796978228.257,
+   "url": "voice/202612111637074D982B910F93F06D5F2A.mp3"
+  },
+  {
+   "id": "20261211083729785B2973020129000227",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Putri are you actually serious?? 🧐",
+   "rank": "team",
+   "ts": 1796978249.765,
+   "url": "voice/20261211083729785B2973020129000227.mp3"
   }
  ]
 }
