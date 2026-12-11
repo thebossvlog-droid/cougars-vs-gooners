@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T09:04:44.675538+00:00",
- "count": 115,
+ "generated_at": "2026-12-11T09:06:20.603453+00:00",
+ "count": 116,
  "comments": [
-  {
-   "id": "20261211084603F9BB6D9679B1F5001FFD",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "lies",
-   "ts": 1796978764.296,
-   "rank": "team"
-  },
   {
    "id": "2026121108461924BEF059C2F6040020EF",
    "handle": "justmejulesxo",
@@ -322,6 +314,14 @@
    "name": "goitseone",
    "text": "hello",
    "ts": 1796979862.217,
+   "rank": "plain"
+  },
+  {
+   "id": "202612110905421955A1E9B30F4F0059D0",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "lol",
+   "ts": 1796979943.475,
    "rank": "plain"
   }
  ]
