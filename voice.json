@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:45:58Z",
+ "generated_at": "2026-12-11T10:46:42Z",
  "clips": [
-  {
-   "id": "202612111813222C80E983441069000FE5",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Chew it instead",
-   "rank": "team",
-   "ts": 1796984003.402,
-   "url": "voice/202612111813222C80E983441069000FE5.mp3"
-  },
-  {
-   "id": "20261211101336060EF4F64A7085006110",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@Mariposa ummm I rip my head off don’t worry",
-   "rank": "plain",
-   "ts": 1796984016.958,
-   "url": "voice/20261211101336060EF4F64A7085006110.mp3"
-  },
-  {
-   "id": "202612111013380F51386418ED3500666F",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "just don't want to enable 😂",
-   "rank": "plain",
-   "ts": 1796984019.238,
-   "url": "voice/202612111013380F51386418ED3500666F.mp3"
-  },
   {
    "id": "202612111813415A39411B46F34C00205F",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1324,33 @@
    "rank": "team",
    "ts": 1796985943.532,
    "url": "voice/20261211184543B75FDDAE79C41802367A.mp3"
+  },
+  {
+   "id": "202612111846030707EE3E9338E6029804",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "I can share you with others hahaha",
+   "rank": "plain",
+   "ts": 1796985963.815,
+   "url": "voice/202612111846030707EE3E9338E6029804.mp3"
+  },
+  {
+   "id": "202612111846116FF459BA64F1760233B4",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Enigma 🙄",
+   "rank": "team",
+   "ts": 1796985971.745,
+   "url": "voice/202612111846116FF459BA64F1760233B4.mp3"
+  },
+  {
+   "id": "202612111046251E8E631B8B012A00CE2F",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "I think I got banned lol for a moment",
+   "rank": "plain",
+   "ts": 1796985985.99,
+   "url": "voice/202612111046251E8E631B8B012A00CE2F.mp3"
   }
  ]
 }
