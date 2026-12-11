@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:34:56Z",
+ "generated_at": "2026-12-11T08:35:38Z",
  "clips": [
-  {
-   "id": "202612101523392F53FD7C6067266A0B4C",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "I love the emails!",
-   "rank": "team",
-   "ts": 1796887420.132,
-   "url": "voice/202612101523392F53FD7C6067266A0B4C.mp3"
-  },
-  {
-   "id": "202612100723421F98F8515E30E53335C4",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@HotNana0385 love your name",
-   "rank": "team",
-   "ts": 1796887423.107,
-   "url": "voice/202612100723421F98F8515E30E53335C4.mp3"
-  },
-  {
-   "id": "20261210072345535474FE3EE5E1346842",
-   "name": "HotNana0385",
-   "handle": "hotnana0385",
-   "text": "I'll look",
-   "rank": "plain",
-   "ts": 1796887426.367,
-   "url": "voice/20261210072345535474FE3EE5E1346842.mp3"
-  },
   {
    "id": "202612101524048ED404E0C0734269D6E1",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1324,33 @@
    "rank": "team",
    "ts": 1796978074.459,
    "url": "voice/20261211083434B036FD1E9BF12433B91A.mp3"
+  },
+  {
+   "id": "2026121108345620BD5F4BBFDD6132F69E",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
+   "rank": "team",
+   "ts": 1796978097.072,
+   "url": "voice/2026121108345620BD5F4BBFDD6132F69E.mp3"
+  },
+  {
+   "id": "202612110835153220A09AF7FC933360D6",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "@💫🇨🇦GuidoGirl🇮🇹💫 ",
+   "rank": "team",
+   "ts": 1796978116.095,
+   "url": "voice/202612110835153220A09AF7FC933360D6.mp3"
+  },
+  {
+   "id": "20261211083526DA5FD4BE3225F02D0591",
+   "name": "ME GONZ",
+   "handle": "migonz5",
+   "text": "Hi JJ",
+   "rank": "plain",
+   "ts": 1796978127.115,
+   "url": "voice/20261211083526DA5FD4BE3225F02D0591.mp3"
   }
  ]
 }
