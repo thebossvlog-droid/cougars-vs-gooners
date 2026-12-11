@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:41:53Z",
+ "generated_at": "2026-12-11T10:42:43Z",
  "clips": [
-  {
-   "id": "20261211101142E609E24013A0DB006202",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Vix 🇳🇿 🥚 🐴 oh my god my favorite!! 🤩",
-   "rank": "team",
-   "ts": 1796983902.859,
-   "url": "voice/20261211101142E609E24013A0DB006202.mp3"
-  },
-  {
-   "id": "20261211181150F2C955ED1950EF002480",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Yessssssss",
-   "rank": "team",
-   "ts": 1796983911.249,
-   "url": "voice/20261211181150F2C955ED1950EF002480.mp3"
-  },
-  {
-   "id": "202612111812024E5885578B684D000418",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 so goooood",
-   "rank": "team",
-   "ts": 1796983923.353,
-   "url": "voice/202612111812024E5885578B684D000418.mp3"
-  },
   {
    "id": "20261211101205EB81818AE8E369005D72",
    "name": "Mariposa",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796985702.145,
    "url": "voice/202612111041415C59631B6E8EAD00B028.mp3"
+  },
+  {
+   "id": "202612111842120A29244D4D8AEC0139A4",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "I just keep coming back! What did you do to me",
+   "rank": "plain",
+   "ts": 1796985732.948,
+   "url": "voice/202612111842120A29244D4D8AEC0139A4.mp3"
+  },
+  {
+   "id": "20261211104212EC9D5C9F61FD5900B018",
+   "name": "RogueOverMaybe ❌",
+   "handle": "luvtopfuel",
+   "text": "Give me a few … just rolled out of bed first day off in a hot minute",
+   "rank": "plain",
+   "ts": 1796985733.221,
+   "url": "voice/20261211104212EC9D5C9F61FD5900B018.mp3"
+  },
+  {
+   "id": "20261211104233B1CC9DA436C1C100B00C",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "I signed up for your subscription",
+   "rank": "plain",
+   "ts": 1796985753.954,
+   "url": "voice/20261211104233B1CC9DA436C1C100B00C.mp3"
   }
  ]
 }
