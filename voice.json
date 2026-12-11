@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T09:58:20Z",
+ "generated_at": "2026-12-11T09:59:05Z",
  "clips": [
-  {
-   "id": "202612101545467FC963B3CB532D6F45FF",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "No not leaving",
-   "rank": "team",
-   "ts": 1796888746.956,
-   "url": "voice/202612101545467FC963B3CB532D6F45FF.mp3"
-  },
-  {
-   "id": "202612101545538558BFB295F551374C72",
-   "name": "linds✨👎🏽",
-   "handle": "prosserlinds",
-   "text": "@totalmess7 🥚🐥 xo haven’t seen u live in awhile",
-   "rank": "plain",
-   "ts": 1796888754.32,
-   "url": "voice/202612101545538558BFB295F551374C72.mp3"
-  },
-  {
-   "id": "202612101546194B0CDBC894498F44855E",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Only if you dream about us 😘",
-   "rank": "team",
-   "ts": 1796888780.612,
-   "url": "voice/202612101546194B0CDBC894498F44855E.mp3"
-  },
-  {
-   "id": "20261210074633F00158360654962FEA47",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@linds✨👎🏽 I need to do better. did u join an agency??  I have a premium invite",
-   "rank": "team",
-   "ts": 1796888793.788,
-   "url": "voice/20261210074633F00158360654962FEA47.mp3"
-  },
-  {
-   "id": "202612101546331BD268829E913D6F7907",
-   "name": "linds✨👎🏽",
-   "handle": "prosserlinds",
-   "text": "Ur lucky u got a heart me",
-   "rank": "plain",
-   "ts": 1796888794.127,
-   "url": "voice/202612101546331BD268829E913D6F7907.mp3"
-  },
   {
    "id": "202612101546498DC926CC0B45076B9404",
    "name": "JennyBabyGirl 🥚🐥",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796983085.786,
    "url": "voice/202612110958056EA38BE66C602A002E4C.mp3"
+  },
+  {
+   "id": "202612110958243B7AF89AC522AD003812",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Ok just bring that head, face and armpits🤣🤣🤣",
+   "rank": "team",
+   "ts": 1796983105.189,
+   "url": "voice/202612110958243B7AF89AC522AD003812.mp3"
+  },
+  {
+   "id": "20261211175831B710F321BFF070018571",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "Nice smile!",
+   "rank": "plain",
+   "ts": 1796983112.307,
+   "url": "voice/20261211175831B710F321BFF070018571.mp3"
+  },
+  {
+   "id": "202612110958325D39F5EA8D77790033C8",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Jacob I got a screenshots of",
+   "rank": "plain",
+   "ts": 1796983113.396,
+   "url": "voice/202612110958325D39F5EA8D77790033C8.mp3"
+  },
+  {
+   "id": "202612111758338312DAA1EA61A9023598",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "You make my heart smile",
+   "rank": "team",
+   "ts": 1796983114.52,
+   "url": "voice/202612111758338312DAA1EA61A9023598.mp3"
+  },
+  {
+   "id": "20261211095843220487060B894E003A19",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "U posing lol",
+   "rank": "plain",
+   "ts": 1796983123.625,
+   "url": "voice/20261211095843220487060B894E003A19.mp3"
   }
  ]
 }
