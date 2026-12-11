@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:33:07Z",
+ "generated_at": "2026-12-11T08:34:02Z",
  "clips": [
-  {
-   "id": "2026121007214240F4C90D568B75349AFD",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Bougie not country bumpkin 🤣",
-   "rank": "team",
-   "ts": 1796887303.047,
-   "url": "voice/2026121007214240F4C90D568B75349AFD.mp3"
-  },
-  {
-   "id": "202612101521517D8310B6CFFC1638AA37",
-   "name": "Trix👩",
-   "handle": "trixieterrado7",
-   "text": "I hope you’re doing well today",
-   "rank": "plain",
-   "ts": 1796887311.833,
-   "url": "voice/202612101521517D8310B6CFFC1638AA37.mp3"
-  },
-  {
-   "id": "20261210152154A8D78614B1369540A298",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "I am but I don't have an ocher",
-   "rank": "team",
-   "ts": 1796887315.034,
-   "url": "voice/20261210152154A8D78614B1369540A298.mp3"
-  },
   {
    "id": "20261210152226B37CE718AB7FCD401DC8",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796977940.938,
    "url": "voice/20261211083220FFED62B633211F051688.mp3"
+  },
+  {
+   "id": "20261211083327DBD1056847BE5B33087E",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Vix 🇳🇿 🥚 🐴 🫶🏼🫶🏼🫶🏼",
+   "rank": "team",
+   "ts": 1796978007.694,
+   "url": "voice/20261211083327DBD1056847BE5B33087E.mp3"
+  },
+  {
+   "id": "202612111633418BE2F1DB97A23B69875E",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 love you",
+   "rank": "team",
+   "ts": 1796978022.383,
+   "url": "voice/202612111633418BE2F1DB97A23B69875E.mp3"
+  },
+  {
+   "id": "202612111633502A6C6C97FFDE943E2AB6",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Amy Amy Amy",
+   "rank": "team",
+   "ts": 1796978031.244,
+   "url": "voice/202612111633502A6C6C97FFDE943E2AB6.mp3"
   }
  ]
 }
