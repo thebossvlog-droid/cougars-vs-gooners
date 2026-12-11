@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:28:27Z",
+ "generated_at": "2026-12-11T10:29:12Z",
  "clips": [
-  {
-   "id": "20261211175831B710F321BFF070018571",
-   "name": "Pat",
-   "handle": "patonfire",
-   "text": "Nice smile!",
-   "rank": "plain",
-   "ts": 1796983112.307,
-   "url": "voice/20261211175831B710F321BFF070018571.mp3"
-  },
-  {
-   "id": "202612110958325D39F5EA8D77790033C8",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Jacob I got a screenshots of",
-   "rank": "plain",
-   "ts": 1796983113.396,
-   "url": "voice/202612110958325D39F5EA8D77790033C8.mp3"
-  },
-  {
-   "id": "202612111758338312DAA1EA61A9023598",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "You make my heart smile",
-   "rank": "team",
-   "ts": 1796983114.52,
-   "url": "voice/202612111758338312DAA1EA61A9023598.mp3"
-  },
-  {
-   "id": "20261211095843220487060B894E003A19",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "U posing lol",
-   "rank": "plain",
-   "ts": 1796983123.625,
-   "url": "voice/20261211095843220487060B894E003A19.mp3"
-  },
   {
    "id": "202612110959033B7AF89AC522AD003ABB",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1315,42 @@
    "rank": "team",
    "ts": 1796984893.607,
    "url": "voice/20261211102813608558C77E211C0099CD.mp3"
+  },
+  {
+   "id": "2026121110282003DD71586ADD02009484",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Just tap it Jacob",
+   "rank": "team",
+   "ts": 1796984900.814,
+   "url": "voice/2026121110282003DD71586ADD02009484.mp3"
+  },
+  {
+   "id": "20261211182823F4F8AC8FA42A0000805F",
+   "name": "Nowyaak",
+   "handle": "nowyaak5",
+   "text": "Always nice seeing you",
+   "rank": "plain",
+   "ts": 1796984903.738,
+   "url": "voice/20261211182823F4F8AC8FA42A0000805F.mp3"
+  },
+  {
+   "id": "202612111828351DDAE02BB3B97C014E4C",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Tap my ass",
+   "rank": "team",
+   "ts": 1796984916.59,
+   "url": "voice/202612111828351DDAE02BB3B97C014E4C.mp3"
+  },
+  {
+   "id": "20261211102854C04CC0D06A86E2008EEF",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "FB dating 😆🤣",
+   "rank": "team",
+   "ts": 1796984935.084,
+   "url": "voice/20261211102854C04CC0D06A86E2008EEF.mp3"
   }
  ]
 }
