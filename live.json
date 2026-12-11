@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:36:16.935094+00:00",
- "count": 48,
+ "generated_at": "2026-12-11T08:37:03.742111+00:00",
+ "count": 52,
  "comments": [
-  {
-   "id": "20261211082431EB00C951B753AB2CB987",
-   "handle": "totalmess7",
-   "name": "totalmess7 🥚🐥",
-   "text": "@Tammy@(Blacksheep) hi Tammy!  send hour heart me right away 🧡",
-   "ts": 1796977471.618,
-   "rank": "team"
-  },
-  {
-   "id": "20261211162543931F9197BFB6103E5EE3",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "🤣🤣🤣",
-   "ts": 1796977543.761,
-   "rank": "team"
-  },
-  {
-   "id": "20261211082558F7D585221C659C3262AB",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "🤪🤪🤪",
-   "ts": 1796977558.868,
-   "rank": "team"
-  },
-  {
-   "id": "20261211082613699814CA127F85335C6A",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "😆🤣",
-   "ts": 1796977574.452,
-   "rank": "team"
-  },
   {
    "id": "2026121108263908CF68CAF6EFA22DD02C",
    "handle": "caffeinequeen9",
@@ -322,6 +290,38 @@
    "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
    "text": "*got",
    "ts": 1796978157.322,
+   "rank": "team"
+  },
+  {
+   "id": "202612111636282BE3C1B64628A46B4D8E",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Putri don’t be putrid",
+   "ts": 1796978189.388,
+   "rank": "team"
+  },
+  {
+   "id": "20261211163629177C47E6DF41924B9798",
+   "handle": "lea.fiscal",
+   "name": "Lea Fiscal",
+   "text": "[heart][heart][heart][heart][heart][heart]",
+   "ts": 1796978189.644,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211083633D0D823AD8CDC1B32CD6E",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "Putri you are Putrid",
+   "ts": 1796978193.708,
+   "rank": "team"
+  },
+  {
+   "id": "20261211083641ACC496A88857A533159A",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "This is ridiculous!!",
+   "ts": 1796978202.107,
    "rank": "team"
   }
  ]
