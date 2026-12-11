@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:27:43Z",
+ "generated_at": "2026-12-11T08:28:34Z",
  "clips": [
-  {
-   "id": "202612100717326EBC75FC9EB459347E6B",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Im regretting alll the emoji’s in my name now 😒🤣",
-   "rank": "team",
-   "ts": 1796887053.244,
-   "url": "voice/202612100717326EBC75FC9EB459347E6B.mp3"
-  },
-  {
-   "id": "20261210071738FDB670B4D1C6A435E224",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Chat gpt also gave me a numerical reading on my name and birthday",
-   "rank": "plain",
-   "ts": 1796887058.473,
-   "url": "voice/20261210071738FDB670B4D1C6A435E224.mp3"
-  },
-  {
-   "id": "2026121007182254FCD6D64F474F33E6FD",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Oh sure",
-   "rank": "plain",
-   "ts": 1796887102.749,
-   "url": "voice/2026121007182254FCD6D64F474F33E6FD.mp3"
-  },
-  {
-   "id": "2026121007182801A07A74372A87338B78",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Yes.",
-   "rank": "plain",
-   "ts": 1796887108.639,
-   "url": "voice/2026121007182801A07A74372A87338B78.mp3"
-  },
   {
    "id": "20261210151857132C0639AEE9856CA130",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1315,42 @@
    "rank": "plain",
    "ts": 1796977635.65,
    "url": "voice/20261211162715D95753C906175835E11E.mp3"
+  },
+  {
+   "id": "20261211082747A06CB2B8D68C2A2D665C",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I’ll send u a screen shot of my recharge that shows how much negative I am",
+   "rank": "plain",
+   "ts": 1796977667.65,
+   "url": "voice/20261211082747A06CB2B8D68C2A2D665C.mp3"
+  },
+  {
+   "id": "20261211082756F1355E13031C15037F04",
+   "name": "Kaheyi_",
+   "handle": "kaheyi_",
+   "text": "Hi , how is your day so far? love from Denmark",
+   "rank": "plain",
+   "ts": 1796977676.931,
+   "url": "voice/20261211082756F1355E13031C15037F04.mp3"
+  },
+  {
+   "id": "202612110828064EF0DF04A2CA932CCD7F",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Yes big time",
+   "rank": "plain",
+   "ts": 1796977686.843,
+   "url": "voice/202612110828064EF0DF04A2CA932CCD7F.mp3"
+  },
+  {
+   "id": "20261211082816D384674B168BB833C90E",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 it’s okay you don’t have to",
+   "rank": "team",
+   "ts": 1796977696.824,
+   "url": "voice/20261211082816D384674B168BB833C90E.mp3"
   }
  ]
 }
