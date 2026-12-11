@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:21:58Z",
+ "generated_at": "2026-12-11T10:22:57Z",
  "clips": [
-  {
-   "id": "202612110905421955A1E9B30F4F0059D0",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "lol",
-   "rank": "plain",
-   "ts": 1796979943.475,
-   "url": "voice/202612110905421955A1E9B30F4F0059D0.mp3"
-  },
-  {
-   "id": "2026121109072725120383CEBA44007659",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Exactly",
-   "rank": "team",
-   "ts": 1796980048.19,
-   "url": "voice/2026121109072725120383CEBA44007659.mp3"
-  },
-  {
-   "id": "202612110907376253039F0DE14C005FE0",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "The bomb went off in his cave",
-   "rank": "plain",
-   "ts": 1796980058.037,
-   "url": "voice/202612110907376253039F0DE14C005FE0.mp3"
-  },
-  {
-   "id": "20261211170744F2FA5B56D2DB5500C4FD",
-   "name": "Roses🌹blobel",
-   "handle": "rosesblobel_123",
-   "text": "hi",
-   "rank": "plain",
-   "ts": 1796980065.144,
-   "url": "voice/20261211170744F2FA5B56D2DB5500C4FD.mp3"
-  },
-  {
-   "id": "20261211090811C701D13553A5A5006D7F",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Yeah like he’s no one in India",
-   "rank": "plain",
-   "ts": 1796980091.722,
-   "url": "voice/20261211090811C701D13553A5A5006D7F.mp3"
-  },
   {
    "id": "20261211090833F333ADFE18F27D006A00",
    "name": "🖤carisa🖤",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796984503.489,
    "url": "voice/202612111021429ADB7409960C070086E4.mp3"
+  },
+  {
+   "id": "20261211102156A21E0A1950FF98007DC2",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I am freezing here literally 🥶",
+   "rank": "team",
+   "ts": 1796984516.543,
+   "url": "voice/20261211102156A21E0A1950FF98007DC2.mp3"
+  },
+  {
+   "id": "20261211102202F1FFE4416F29F0008551",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I just ate eggs",
+   "rank": "plain",
+   "ts": 1796984522.639,
+   "url": "voice/20261211102202F1FFE4416F29F0008551.mp3"
+  },
+  {
+   "id": "20261211102214FCD08667534064007CD0",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "I was just gonna ask if you've eaten yet because you keep yawning",
+   "rank": "plain",
+   "ts": 1796984535.365,
+   "url": "voice/20261211102214FCD08667534064007CD0.mp3"
+  },
+  {
+   "id": "20261211102217F1FFE4416F29F0008673",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "And it’s 522 here",
+   "rank": "plain",
+   "ts": 1796984538.386,
+   "url": "voice/20261211102217F1FFE4416F29F0008673.mp3"
+  },
+  {
+   "id": "202612111022344AD86C698628E7007493",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I wish I made love tonight too lol",
+   "rank": "plain",
+   "ts": 1796984555.0,
+   "url": "voice/202612111022344AD86C698628E7007493.mp3"
   }
  ]
 }
