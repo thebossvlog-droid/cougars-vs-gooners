@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:29:55.641667+00:00",
- "count": 27,
+ "generated_at": "2026-12-11T08:30:42.581719+00:00",
+ "count": 29,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -218,6 +218,22 @@
    "name": "🖤carisa🖤",
    "text": "It’s not just u",
    "ts": 1796977769.207,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211163006DB4082D45F66D069E3C4",
+   "handle": "mama_geeee",
+   "name": "@mama_geeee",
+   "text": "hi Jacob",
+   "ts": 1796977807.435,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121116301484078651436A9F4A3885",
+   "handle": "mama_geeee",
+   "name": "@mama_geeee",
+   "text": "how are u today?",
+   "ts": 1796977815.196,
    "rank": "plain"
   }
  ]
