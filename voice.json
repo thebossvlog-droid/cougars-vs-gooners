@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:37:53Z",
+ "generated_at": "2026-12-11T10:38:42Z",
  "clips": [
-  {
-   "id": "2026121118080695FE1746DE50FF02B0A4",
-   "name": "CHUKWUNONSO🇳🇬",
-   "handle": "chukwunonsonativespoon",
-   "text": "good morning everyone",
-   "rank": "plain",
-   "ts": 1796983687.355,
-   "url": "voice/2026121118080695FE1746DE50FF02B0A4.mp3"
-  },
-  {
-   "id": "20261211100807FB7EDF3BC7677C00500F",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@Vix 🇳🇿 🥚 🐴 yup lol",
-   "rank": "plain",
-   "ts": 1796983688.534,
-   "url": "voice/20261211100807FB7EDF3BC7677C00500F.mp3"
-  },
-  {
-   "id": "20261211100814149693E85A60B10055AA",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Not mine! 🤣🤣",
-   "rank": "team",
-   "ts": 1796983695.26,
-   "url": "voice/20261211100814149693E85A60B10055AA.mp3"
-  },
   {
    "id": "2026121110084423810736E9D642005769",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1324,33 @@
    "rank": "team",
    "ts": 1796985448.368,
    "url": "voice/2026121110372728C43B8DB2815D00B16F.mp3"
+  },
+  {
+   "id": "202612111838005A165045F099FC019D43",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "Where in Canada are you? Just about",
+   "rank": "plain",
+   "ts": 1796985481.382,
+   "url": "voice/202612111838005A165045F099FC019D43.mp3"
+  },
+  {
+   "id": "20261211183822B360E5B83244C8022E13",
+   "name": "life is a journey be humble 🙏",
+   "handle": "moraasljy3v",
+   "text": "hello 👋👋",
+   "rank": "plain",
+   "ts": 1796985503.508,
+   "url": "voice/20261211183822B360E5B83244C8022E13.mp3"
+  },
+  {
+   "id": "202612111038252ED3F5430312A400B162",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "Hold please, I need to change my batteries lol",
+   "rank": "plain",
+   "ts": 1796985506.388,
+   "url": "voice/202612111038252ED3F5430312A400B162.mp3"
   }
  ]
 }
