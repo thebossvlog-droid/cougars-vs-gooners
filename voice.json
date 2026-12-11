@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:26:06Z",
+ "generated_at": "2026-12-11T10:27:37Z",
  "clips": [
-  {
-   "id": "20261211175714F5EF67C1A3A4C40458D1",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "I’ll cum",
-   "rank": "team",
-   "ts": 1796983034.604,
-   "url": "voice/20261211175714F5EF67C1A3A4C40458D1.mp3"
-  },
-  {
-   "id": "20261211175722C4F0741D8188DE01A4C6",
-   "name": "Pat",
-   "handle": "patonfire",
-   "text": "How are you Sir!?",
-   "rank": "plain",
-   "ts": 1796983042.867,
-   "url": "voice/20261211175722C4F0741D8188DE01A4C6.mp3"
-  },
-  {
-   "id": "2026121109573095969497B62847003AC1",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 omg I just did too lmao",
-   "rank": "plain",
-   "ts": 1796983050.712,
-   "url": "voice/2026121109573095969497B62847003AC1.mp3"
-  },
   {
    "id": "202612110957393B7AF89AC522AD003531",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796984742.284,
    "url": "voice/20261211102541465FD57924132F008B6D.mp3"
+  },
+  {
+   "id": "20261211102712608558C77E211C00960A",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yeah he is sweet",
+   "rank": "team",
+   "ts": 1796984832.828,
+   "url": "voice/20261211102712608558C77E211C00960A.mp3"
+  },
+  {
+   "id": "2026121118271680FA39E7797E6A009F0E",
+   "name": "Nowyaak",
+   "handle": "nowyaak5",
+   "text": "Good morning",
+   "rank": "plain",
+   "ts": 1796984837.225,
+   "url": "voice/2026121118271680FA39E7797E6A009F0E.mp3"
+  },
+  {
+   "id": "202612111027214E415A28251823008EDF",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I have one that Clay gave me",
+   "rank": "team",
+   "ts": 1796984842.211,
+   "url": "voice/202612111027214E415A28251823008EDF.mp3"
   }
  ]
 }
