@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:46:42Z",
+ "generated_at": "2026-12-11T10:47:34Z",
  "clips": [
-  {
-   "id": "202612111813415A39411B46F34C00205F",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Isn’t the dumpster the trash?",
-   "rank": "team",
-   "ts": 1796984022.161,
-   "url": "voice/202612111813415A39411B46F34C00205F.mp3"
-  },
-  {
-   "id": "20261211101357F3F6F89A55D85D006275",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Vix 🇳🇿 🥚 🐴 yep it is!! Lol",
-   "rank": "team",
-   "ts": 1796984038.241,
-   "url": "voice/20261211101357F3F6F89A55D85D006275.mp3"
-  },
-  {
-   "id": "20261211101359EB81818AE8E369006301",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "@🖤carisa🖤 oh ok, cool",
-   "rank": "plain",
-   "ts": 1796984040.394,
-   "url": "voice/20261211101359EB81818AE8E369006301.mp3"
-  },
-  {
-   "id": "20261211181408A658C455AC76A200AB5A",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "I think pat is a lady yo",
-   "rank": "team",
-   "ts": 1796984049.545,
-   "url": "voice/20261211181408A658C455AC76A200AB5A.mp3"
-  },
   {
    "id": "20261211181424DAC63D39C6FCC5001D9A",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1315,42 @@
    "rank": "plain",
    "ts": 1796985985.99,
    "url": "voice/202612111046251E8E631B8B012A00CE2F.mp3"
+  },
+  {
+   "id": "20261211184636066BBA477F0FB2019100",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "What is coming? 🤪",
+   "rank": "plain",
+   "ts": 1796985996.645,
+   "url": "voice/20261211184636066BBA477F0FB2019100.mp3"
+  },
+  {
+   "id": "202612111846406BE42873AE9DB4021D32",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Ho ho ho ho ho ho over here",
+   "rank": "team",
+   "ts": 1796986001.229,
+   "url": "voice/202612111846406BE42873AE9DB4021D32.mp3"
+  },
+  {
+   "id": "2026121110464987C2C9D6CFA5D700B7B5",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "Mmmwah",
+   "rank": "plain",
+   "ts": 1796986009.638,
+   "url": "voice/2026121110464987C2C9D6CFA5D700B7B5.mp3"
+  },
+  {
+   "id": "202612111847152A9E958F2D82C2017D37",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "New Zealand people are great! I have been there",
+   "rank": "plain",
+   "ts": 1796986036.358,
+   "url": "voice/202612111847152A9E958F2D82C2017D37.mp3"
   }
  ]
 }
