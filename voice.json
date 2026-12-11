@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:34:02Z",
+ "generated_at": "2026-12-11T08:34:56Z",
  "clips": [
-  {
-   "id": "20261210152226B37CE718AB7FCD401DC8",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "ocker accent",
-   "rank": "team",
-   "ts": 1796887347.139,
-   "url": "voice/20261210152226B37CE718AB7FCD401DC8.mp3"
-  },
-  {
-   "id": "20261210072230CBD317A2BBDE20338DDE",
-   "name": "HotNana0385",
-   "handle": "hotnana0385",
-   "text": "what is going on",
-   "rank": "plain",
-   "ts": 1796887350.7,
-   "url": "voice/20261210072230CBD317A2BBDE20338DDE.mp3"
-  },
-  {
-   "id": "202612100722461A6739B1627119341713",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "9 is a powerful number in many beliefs. I love that.",
-   "rank": "plain",
-   "ts": 1796887366.996,
-   "url": "voice/202612100722461A6739B1627119341713.mp3"
-  },
-  {
-   "id": "20261210072315FC31472EEF467633A2C1",
-   "name": "HotNana0385",
-   "handle": "hotnana0385",
-   "text": "julie.com I did it for the email",
-   "rank": "plain",
-   "ts": 1796887396.524,
-   "url": "voice/20261210072315FC31472EEF467633A2C1.mp3"
-  },
-  {
-   "id": "20261210152330EFEB4E4F38C2E06AA34F",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "mine needs to be more feminine",
-   "rank": "team",
-   "ts": 1796887410.656,
-   "url": "voice/20261210152330EFEB4E4F38C2E06AA34F.mp3"
-  },
-  {
-   "id": "2026121007233511E84D472D5B203412A4",
-   "name": "HotNana0385",
-   "handle": "hotnana0385",
-   "text": "I signed up for e mail",
-   "rank": "plain",
-   "ts": 1796887416.434,
-   "url": "voice/2026121007233511E84D472D5B203412A4.mp3"
-  },
   {
    "id": "202612101523392F53FD7C6067266A0B4C",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1297,60 @@
    "rank": "team",
    "ts": 1796978031.244,
    "url": "voice/202612111633502A6C6C97FFDE943E2AB6.mp3"
+  },
+  {
+   "id": "20261211083404CB1762DFC4923A2C73B9",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I sent the groups a screenshot of my account",
+   "rank": "plain",
+   "ts": 1796978044.822,
+   "url": "voice/20261211083404CB1762DFC4923A2C73B9.mp3"
+  },
+  {
+   "id": "20261211083408B036FD1E9BF12433B6BB",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "@Vix 🇳🇿 🥚 🐴 ",
+   "rank": "team",
+   "ts": 1796978049.496,
+   "url": "voice/20261211083408B036FD1E9BF12433B6BB.mp3"
+  },
+  {
+   "id": "20261211163420C01F002F132E70632108",
+   "name": "Rhea Dannesa Felicita",
+   "handle": "dannesa.felicita",
+   "text": "hey",
+   "rank": "plain",
+   "ts": 1796978060.471,
+   "url": "voice/20261211163420C01F002F132E70632108.mp3"
+  },
+  {
+   "id": "20261211163426B899F1F25043436285C5",
+   "name": "Rhea Dannesa Felicita",
+   "handle": "dannesa.felicita",
+   "text": "how are you ??",
+   "rank": "plain",
+   "ts": 1796978066.95,
+   "url": "voice/20261211163426B899F1F25043436285C5.mp3"
+  },
+  {
+   "id": "202612111634273E64DDAB1B9F0168BC16",
+   "name": "💫🇨🇦GuidoGirl🇮🇹💫",
+   "handle": "guidogirl",
+   "text": "Oh hi Jacob 👋🏼",
+   "rank": "plain",
+   "ts": 1796978067.822,
+   "url": "voice/202612111634273E64DDAB1B9F0168BC16.mp3"
+  },
+  {
+   "id": "20261211083434B036FD1E9BF12433B91A",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "@🖤carisa🖤 ",
+   "rank": "team",
+   "ts": 1796978074.459,
+   "url": "voice/20261211083434B036FD1E9BF12433B91A.mp3"
   }
  ]
 }
