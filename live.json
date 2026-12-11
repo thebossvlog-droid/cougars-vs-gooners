@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T09:06:20.603453+00:00",
- "count": 116,
+ "generated_at": "2026-12-11T09:07:54.222400+00:00",
+ "count": 120,
  "comments": [
-  {
-   "id": "2026121108461924BEF059C2F6040020EF",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🖤carisa🖤 I love you tooooo❤️❤️❤️❤️",
-   "ts": 1796978780.086,
-   "rank": "team"
-  },
-  {
-   "id": "20261211084628C724D24956E1790022F6",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Hi Amy!!!",
-   "ts": 1796978789.226,
-   "rank": "team"
-  },
-  {
-   "id": "20261211084651FB831CE180715B002DA8",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
-   "ts": 1796978811.658,
-   "rank": "team"
-  },
-  {
-   "id": "20261211084651C724D24956E17900244F",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "So he’s saying there’s no restrictions?",
-   "ts": 1796978811.875,
-   "rank": "team"
-  },
   {
    "id": "20261211164658CB0D38968BE19B002FA6",
    "handle": "nzvicki",
@@ -322,6 +290,38 @@
    "name": "🖤carisa🖤",
    "text": "lol",
    "ts": 1796979943.475,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121109072725120383CEBA44007659",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Exactly",
+   "ts": 1796980048.19,
+   "rank": "team"
+  },
+  {
+   "id": "202612110907376253039F0DE14C005FE0",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "The bomb went off in his cave",
+   "ts": 1796980058.037,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211090742C701D13553A5A5006BB6",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "🤣🤣🤣",
+   "ts": 1796980063.186,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211170744F2FA5B56D2DB5500C4FD",
+   "handle": "rosesblobel_123",
+   "name": "Roses🌹blobel",
+   "text": "hi",
+   "ts": 1796980065.144,
    "rank": "plain"
   }
  ]
