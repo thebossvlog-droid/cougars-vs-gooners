@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T09:07:54.222400+00:00",
- "count": 120,
+ "generated_at": "2026-12-11T09:08:42.361187+00:00",
+ "count": 122,
  "comments": [
-  {
-   "id": "20261211164658CB0D38968BE19B002FA6",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "@🖤carisa🖤 hang in there",
-   "ts": 1796978818.718,
-   "rank": "team"
-  },
-  {
-   "id": "202612110847040B3AD65ECC06D4002E85",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Broccoli time",
-   "ts": 1796978825.53,
-   "rank": "plain"
-  },
   {
    "id": "202612110847126F5C1BDB81530D00306C",
    "handle": "caffeinequeen9",
@@ -322,6 +306,22 @@
    "name": "Roses🌹blobel",
    "text": "hi",
    "ts": 1796980065.144,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211090811C701D13553A5A5006D7F",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Yeah like he’s no one in India",
+   "ts": 1796980091.722,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211090833F333ADFE18F27D006A00",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "The cave blew lol",
+   "ts": 1796980113.637,
    "rank": "plain"
   }
  ]
