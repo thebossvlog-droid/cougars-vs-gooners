@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:06:54.019739+00:00",
- "count": 422,
+ "generated_at": "2026-12-11T11:07:40.890780+00:00",
+ "count": 424,
  "comments": [
-  {
-   "id": "202612111842120A29244D4D8AEC0139A4",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "I just keep coming back! What did you do to me",
-   "ts": 1796985732.948,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211104212EC9D5C9F61FD5900B018",
-   "handle": "luvtopfuel",
-   "name": "RogueOverMaybe ❌",
-   "text": "Give me a few … just rolled out of bed first day off in a hot minute",
-   "ts": 1796985733.221,
-   "rank": "plain"
-  },
   {
    "id": "20261211104233B1CC9DA436C1C100B00C",
    "handle": "scorpioqueen_1301",
@@ -322,6 +306,22 @@
    "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
    "text": "are you ready",
    "ts": 1796987202.297,
+   "rank": "team"
+  },
+  {
+   "id": "202612111106533D826A1E065DF300E9DA",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "looks so delicious",
+   "ts": 1796987214.087,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121119072014DA74556C281C02559D",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯  wooooooo",
+   "ts": 1796987240.794,
    "rank": "team"
   }
  ]
