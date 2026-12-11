@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:29:56Z",
+ "generated_at": "2026-12-11T10:30:54Z",
  "clips": [
-  {
-   "id": "202612110959234BF23A556C023C003A75",
-   "name": "🩵 Sandi  💜",
-   "handle": "sandi090780",
-   "text": "@🖤carisa🖤 message me anytime. It’s late on our side of the bridge",
-   "rank": "plain",
-   "ts": 1796983164.459,
-   "url": "voice/202612110959234BF23A556C023C003A75.mp3"
-  },
-  {
-   "id": "202612110959320AE1855645FC540035E0",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Looks like Putrie opened us up!!",
-   "rank": "team",
-   "ts": 1796983172.636,
-   "url": "voice/202612110959320AE1855645FC540035E0.mp3"
-  },
-  {
-   "id": "2026121109593402E37D1CBADBD2004360",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "the smile gets me every damn time",
-   "rank": "plain",
-   "ts": 1796983175.133,
-   "url": "voice/2026121109593402E37D1CBADBD2004360.mp3"
-  },
-  {
-   "id": "20261211095940CC78F34EB74919003AF5",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@🩵 Sandi  💜 yep they it is! Thanks same",
-   "rank": "plain",
-   "ts": 1796983180.501,
-   "url": "voice/20261211095940CC78F34EB74919003AF5.mp3"
-  },
-  {
-   "id": "2026121110002357BC2EC2A4E0D1003C51",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Jacob ur gonna love these pics",
-   "rank": "plain",
-   "ts": 1796983223.835,
-   "url": "voice/2026121110002357BC2EC2A4E0D1003C51.mp3"
-  },
   {
    "id": "20261211100029417103DEF10F190031F6",
    "name": "Mariposa",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796984988.541,
    "url": "voice/202612111829470F16848987FFD10152A4.mp3"
+  },
+  {
+   "id": "202612111030012D72328AEA9CAF008CB7",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Being dominated",
+   "rank": "team",
+   "ts": 1796985001.667,
+   "url": "voice/202612111030012D72328AEA9CAF008CB7.mp3"
+  },
+  {
+   "id": "2026121118300148F648C007C062011F42",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "Hahahah",
+   "rank": "plain",
+   "ts": 1796985002.302,
+   "url": "voice/2026121118300148F648C007C062011F42.mp3"
+  },
+  {
+   "id": "202612111830039405DE65E9A6B00132BA",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "You babes",
+   "rank": "team",
+   "ts": 1796985004.17,
+   "url": "voice/202612111830039405DE65E9A6B00132BA.mp3"
+  },
+  {
+   "id": "202612111030174ADC45B76B93F9007C77",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 yes!!!! same",
+   "rank": "plain",
+   "ts": 1796985018.201,
+   "url": "voice/202612111030174ADC45B76B93F9007C77.mp3"
+  },
+  {
+   "id": "20261211103022A335E7D07BDA830094FE",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Nicholas.. Jacob",
+   "rank": "team",
+   "ts": 1796985022.907,
+   "url": "voice/20261211103022A335E7D07BDA830094FE.mp3"
   }
  ]
 }
