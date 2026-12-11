@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:43:29Z",
+ "generated_at": "2026-12-11T08:44:12Z",
  "clips": [
-  {
-   "id": "20261210072744D80BB8B38A0D9534742C",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "So you wantin to nap for 30 minutes JB ?",
-   "rank": "team",
-   "ts": 1796887665.379,
-   "url": "voice/20261210072744D80BB8B38A0D9534742C.mp3"
-  },
   {
    "id": "2026121015280050C6311DE8C9546A45D4",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1342,15 @@
    "rank": "team",
    "ts": 1796978592.275,
    "url": "voice/20261211084311F286E8153D6407001646.mp3"
+  },
+  {
+   "id": "202612110843473F77939A19101B001850",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 thank you love",
+   "rank": "plain",
+   "ts": 1796978627.954,
+   "url": "voice/202612110843473F77939A19101B001850.mp3"
   }
  ]
 }
