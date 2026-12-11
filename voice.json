@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:07:08Z",
+ "generated_at": "2026-12-11T10:07:51Z",
  "clips": [
-  {
-   "id": "2026121108311063F7C2553232ED2D8DDD",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "I don’t want to upset you anymore",
-   "rank": "plain",
-   "ts": 1796977870.848,
-   "url": "voice/2026121108311063F7C2553232ED2D8DDD.mp3"
-  },
-  {
-   "id": "202612110831563190DEED3176F2321680",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "WTH",
-   "rank": "team",
-   "ts": 1796977917.174,
-   "url": "voice/202612110831563190DEED3176F2321680.mp3"
-  },
-  {
-   "id": "20261211163159F0175CC9F0BD7E3F7D0C",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "So unfair.  TikTok do better",
-   "rank": "team",
-   "ts": 1796977920.341,
-   "url": "voice/20261211163159F0175CC9F0BD7E3F7D0C.mp3"
-  },
-  {
-   "id": "20261211083220FFED62B633211F051688",
-   "name": "𝐉𝐄𝐒𝐒𝐘",
-   "handle": "jessy211x",
-   "text": "I hate restrictions",
-   "rank": "plain",
-   "ts": 1796977940.938,
-   "url": "voice/20261211083220FFED62B633211F051688.mp3"
-  },
-  {
-   "id": "20261211083327DBD1056847BE5B33087E",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Vix 🇳🇿 🥚 🐴 🫶🏼🫶🏼🫶🏼",
-   "rank": "team",
-   "ts": 1796978007.694,
-   "url": "voice/20261211083327DBD1056847BE5B33087E.mp3"
-  },
-  {
-   "id": "202612111633418BE2F1DB97A23B69875E",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 love you",
-   "rank": "team",
-   "ts": 1796978022.383,
-   "url": "voice/202612111633418BE2F1DB97A23B69875E.mp3"
-  },
   {
    "id": "202612111633502A6C6C97FFDE943E2AB6",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1297,60 @@
    "rank": "plain",
    "ts": 1796983594.411,
    "url": "voice/202612111006331749F86CC3A321004775.mp3"
+  },
+  {
+   "id": "202612111807051F43E9BD332F0E052DAC",
+   "name": "janiceolivares5",
+   "handle": "janiceolivares5",
+   "text": "hi",
+   "rank": "plain",
+   "ts": 1796983626.178,
+   "url": "voice/202612111807051F43E9BD332F0E052DAC.mp3"
+  },
+  {
+   "id": "20261211100711387F0FA17C3A2E00493B",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "we are chatty in here",
+   "rank": "plain",
+   "ts": 1796983631.8,
+   "url": "voice/20261211100711387F0FA17C3A2E00493B.mp3"
+  },
+  {
+   "id": "20261211100723856E9A2C1BA1280049AC",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I’m",
+   "rank": "plain",
+   "ts": 1796983644.422,
+   "url": "voice/20261211100723856E9A2C1BA1280049AC.mp3"
+  },
+  {
+   "id": "202612111807264F9DC56B11548D04F69A",
+   "name": "janiceolivares5",
+   "handle": "janiceolivares5",
+   "text": "wer u from",
+   "rank": "plain",
+   "ts": 1796983647.502,
+   "url": "voice/202612111807264F9DC56B11548D04F69A.mp3"
+  },
+  {
+   "id": "20261211100731DE7652A5AC11AF004683",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Building my Jacob album.",
+   "rank": "plain",
+   "ts": 1796983652.238,
+   "url": "voice/20261211100731DE7652A5AC11AF004683.mp3"
+  },
+  {
+   "id": "20261211100737FA6886E28464290049FD",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I want it slowwww",
+   "rank": "team",
+   "ts": 1796983658.387,
+   "url": "voice/20261211100737FA6886E28464290049FD.mp3"
   }
  ]
 }
