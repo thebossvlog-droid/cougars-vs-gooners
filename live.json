@@ -1,137 +1,9 @@
 {
- "live": true,
+ "live": false,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T10:00:32.280513+00:00",
- "count": 159,
+ "generated_at": "2026-12-11T10:04:59.792523+00:00",
+ "count": 175,
  "comments": [
-  {
-   "id": "20261211170744F2FA5B56D2DB5500C4FD",
-   "handle": "rosesblobel_123",
-   "name": "Roses🌹blobel",
-   "text": "hi",
-   "ts": 1796980065.144,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211090811C701D13553A5A5006D7F",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Yeah like he’s no one in India",
-   "ts": 1796980091.722,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211090833F333ADFE18F27D006A00",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "The cave blew lol",
-   "ts": 1796980113.637,
-   "rank": "plain"
-  },
-  {
-   "id": "202612110955143607264D1CD2F900275E",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "South side of America!! 🇺🇸",
-   "ts": 1796982915.068,
-   "rank": "team"
-  },
-  {
-   "id": "202612110955186BF4485044CF84002569",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "😁😁😁😁",
-   "ts": 1796982918.636,
-   "rank": "team"
-  },
-  {
-   "id": "20261211175519884EC8CD5163BB043D06",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "❤️baby girl",
-   "ts": 1796982919.534,
-   "rank": "team"
-  },
-  {
-   "id": "20261211095530B7F2CF560ECB9A002BBD",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 yeah, watching over him.",
-   "ts": 1796982930.614,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211175537FF7599E86331DC0187DB",
-   "handle": "jelly.calipay",
-   "name": "Jelly Calipay",
-   "text": "ok  nice to meet you here",
-   "ts": 1796982938.61,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121109553899CA5540AE4916002461",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "USA! USA! 🇺🇸🤣",
-   "ts": 1796982938.955,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121117555414AC1AF1C02B435221DE",
-   "handle": "iyay.don",
-   "name": "Iyay Don",
-   "text": "[heart][heart][heart]",
-   "ts": 1796982955.15,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211095557A29FCFCAB1119D002861",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Mariposa Im happy for that!  💪🏼❤️💋🫂",
-   "ts": 1796982958.003,
-   "rank": "team"
-  },
-  {
-   "id": "2026121109560236D7B8FDB5FA7C0029B9",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "this is my sane space 😂",
-   "ts": 1796982962.483,
-   "rank": "plain"
-  },
-  {
-   "id": "202612110956202DFBC276DD5CF0002343",
-   "handle": "megz28525",
-   "name": "Megz🌏",
-   "text": "Good morning",
-   "ts": 1796982980.761,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211175701DC2D248D4EC82F016179",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "Hi!",
-   "ts": 1796983022.186,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211095701B562B43D3F1366002B10",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "U r good at everything love",
-   "ts": 1796983022.429,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211095704B7C1105DFE105A00338D",
-   "handle": "sandi090780",
-   "name": "🩵 Sandi  💜",
-   "text": "@Mariposa ok good. That’s wonderful. I’m a nurse but specialize in pediatrics.",
-   "ts": 1796983024.602,
-   "rank": "plain"
-  },
   {
    "id": "20261211095706A8304EB34A69A20036CF",
    "handle": "justmejulesxo",
@@ -322,6 +194,134 @@
    "name": "Mariposa",
    "text": "this is like 90s glamour shots style",
    "ts": 1796983230.4,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211100053F449E139A980060037EF",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "I live it",
+   "ts": 1796983253.639,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121110005452F40B10167CA300366F",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@Mariposa 🤣🤣🤣🤣",
+   "ts": 1796983254.632,
+   "rank": "team"
+  },
+  {
+   "id": "20261211100107F789A88EADEB0C003CA5",
+   "handle": "sandi090780",
+   "name": "🩵 Sandi  💜",
+   "text": "@🖤carisa🖤  ❤️❤️❤️❤️❤️❤️❤️",
+   "ts": 1796983267.757,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111801114BCD2C876DCB600121BB",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Can’t wait to stroke that head",
+   "ts": 1796983271.802,
+   "rank": "team"
+  },
+  {
+   "id": "202612111001124C6B4B09698596003882",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "👨🏼‍🦲👨🏼‍🦲👨🏼‍🦲👨🏼‍🦲👨🏼‍🦲👨🏼‍🦲👨🏼‍🦲👨🏼‍🦲",
+   "ts": 1796983272.772,
+   "rank": "team"
+  },
+  {
+   "id": "202612111001175E39548AA60D25003239",
+   "handle": "georgiaoleander",
+   "name": "georgiaoleander",
+   "text": "How tall are you",
+   "ts": 1796983278.23,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111001284C6B4B0969859600394E",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@Vix 🇳🇿 🥚 🐴 yessss girlll",
+   "ts": 1796983288.56,
+   "rank": "team"
+  },
+  {
+   "id": "20261211100132417103DEF10F190035E1",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I thought he was angry when he asked who said it 😂",
+   "ts": 1796983292.866,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211100203417103DEF10F190037BE",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "let's do and say we did",
+   "ts": 1796983323.481,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211100236C8767F526A5F15004034",
+   "handle": "sandi090780",
+   "name": "🩵 Sandi  💜",
+   "text": "@missioncartroll",
+   "ts": 1796983357.324,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111002470445B6AA5E8037003C33",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "🌬️🌬️🌬️",
+   "ts": 1796983368.486,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211180255BF390B70EFFE0804A715",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "#hotbos",
+   "ts": 1796983376.417,
+   "rank": "team"
+  },
+  {
+   "id": "202612111803219DAD67F72D494D05478E",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "#hothothot",
+   "ts": 1796983402.025,
+   "rank": "team"
+  },
+  {
+   "id": "20261211100333223389AF5FCBE0003653",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@Mariposa haha nope",
+   "ts": 1796983413.631,
+   "rank": "team"
+  },
+  {
+   "id": "20261211100350533A608D2FEB560043F5",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "💃🕺🕺💃🕺💃🕺💃💃🕺",
+   "ts": 1796983430.561,
+   "rank": "team"
+  },
+  {
+   "id": "20261211100353148479F85C08A70046BA",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "it froze and time jumped",
+   "ts": 1796983434.959,
    "rank": "plain"
   }
  ]
