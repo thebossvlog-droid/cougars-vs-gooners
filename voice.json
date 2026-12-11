@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:01:28Z",
+ "generated_at": "2026-12-11T10:02:13Z",
  "clips": [
-  {
-   "id": "20261211082305A9BB900E174D1D2DD5F7",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "lol he’s the best",
-   "rank": "plain",
-   "ts": 1796977385.628,
-   "url": "voice/20261211082305A9BB900E174D1D2DD5F7.mp3"
-  },
-  {
-   "id": "20261211082313D71980D5F2324D32E198",
-   "name": "Certified_Chaos7",
-   "handle": "certified_chaos7",
-   "text": "@cindyforsgren🍯 welcome back 🧡",
-   "rank": "team",
-   "ts": 1796977394.04,
-   "url": "voice/20261211082313D71980D5F2324D32E198.mp3"
-  },
-  {
-   "id": "2026121116232046C48F8B4281D4683E40",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "@Vix 🇳🇿 🥚 🐴 Hey Sis ❤️",
-   "rank": "team",
-   "ts": 1796977400.471,
-   "url": "voice/2026121116232046C48F8B4281D4683E40.mp3"
-  },
   {
    "id": "2026121116233256B913B1F9B1136C6754",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796983278.23,
    "url": "voice/202612111001175E39548AA60D25003239.mp3"
+  },
+  {
+   "id": "202612111001284C6B4B0969859600394E",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Vix 🇳🇿 🥚 🐴 yessss girlll",
+   "rank": "team",
+   "ts": 1796983288.56,
+   "url": "voice/202612111001284C6B4B0969859600394E.mp3"
+  },
+  {
+   "id": "20261211100132417103DEF10F190035E1",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 I thought he was angry when he asked who said it 😂",
+   "rank": "plain",
+   "ts": 1796983292.866,
+   "url": "voice/20261211100132417103DEF10F190035E1.mp3"
+  },
+  {
+   "id": "20261211100203417103DEF10F190037BE",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "let's do and say we did",
+   "rank": "plain",
+   "ts": 1796983323.481,
+   "url": "voice/20261211100203417103DEF10F190037BE.mp3"
   }
  ]
 }
