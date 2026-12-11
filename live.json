@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:04:25.088518+00:00",
- "count": 419,
+ "generated_at": "2026-12-11T11:05:13.791453+00:00",
+ "count": 420,
  "comments": [
-  {
-   "id": "20261211104058EAA90A73C0B20100B4F9",
-   "handle": "scorpioqueen_1301",
-   "name": "Rhondie",
-   "text": "Within the last week, darling",
-   "ts": 1796985658.809,
-   "rank": "plain"
-  },
   {
    "id": "202612111841167A884670F8B542015429",
    "handle": "nzvicki",
@@ -322,6 +314,14 @@
    "name": "Vix 🇳🇿 🥚 🐴",
    "text": "Show our man some love",
    "ts": 1796987030.46,
+   "rank": "team"
+  },
+  {
+   "id": "2026121119043843A4E9373E42AF02598F",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "I sent a shield earlier  🦌 🛡️",
+   "ts": 1796987078.749,
    "rank": "team"
   }
  ]
