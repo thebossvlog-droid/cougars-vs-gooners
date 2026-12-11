@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T12:00:07.478323+00:00",
- "count": 500,
+ "generated_at": "2026-12-11T12:00:56.619641+00:00",
+ "count": 506,
  "comments": [
-  {
-   "id": "20261211115119DDD0067783A28C019EC5",
-   "handle": "paintressali",
-   "name": "Paintress",
-   "text": "Clam sandwich",
-   "ts": 1796989879.753,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121111513433ECAF85A9948D01DDF6",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "🤣😂😅😅😂🤣",
-   "ts": 1796989895.016,
-   "rank": "team"
-  },
-  {
-   "id": "20261211115145192678BE5A634101A1E8",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "@Paintress 🤣",
-   "ts": 1796989905.753,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211115146B27FC3D20F6FA001CA88",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "@Paintress ily 😂😂😂",
-   "ts": 1796989906.53,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211115223CC32D70307ABAA01E4DC",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "I love it",
-   "ts": 1796989944.013,
-   "rank": "team"
-  },
-  {
-   "id": "20261211115230E9AD61E87E95F901C501",
-   "handle": "paintressali",
-   "name": "Paintress",
-   "text": "🤷‍♀️🤣",
-   "ts": 1796989950.538,
-   "rank": "plain"
-  },
   {
    "id": "20261211115307E9AD61E87E95F901C79C",
    "handle": "paintressali",
@@ -322,6 +274,54 @@
    "name": "Vixxen_Sixx",
    "text": "Goooooner",
    "ts": 1796990372.159,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121112001794950B4E4A50CE0218CC",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "I like it I’m mad that I like it",
+   "ts": 1796990418.085,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211120028F2C6FC24AE534101E6B5",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "claude is the best",
+   "ts": 1796990428.587,
+   "rank": "team"
+  },
+  {
+   "id": "202612111200349D105F0E86119501AC7D",
+   "handle": "tacocatmommy",
+   "name": "TACOCAT",
+   "text": "Hi",
+   "ts": 1796990435.406,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111200380760D1C9687B0701A816",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "it's good and I am laughing, thanks",
+   "ts": 1796990438.482,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211120042B059271700AEC401DF46",
+   "handle": "tacocatmommy",
+   "name": "TACOCAT",
+   "text": "I wanna hear it",
+   "ts": 1796990443.011,
+   "rank": "plain"
+  },
+  {
+   "id": "202612112000487B037685EEDCA24098B6",
+   "handle": "juliet.barimbad",
+   "name": "Juliet Barimbad",
+   "text": "hello good evening",
+   "ts": 1796990449.081,
    "rank": "plain"
   }
  ]
