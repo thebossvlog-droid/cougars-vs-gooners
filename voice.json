@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:30:08Z",
+ "generated_at": "2026-12-11T08:31:37Z",
  "clips": [
-  {
-   "id": "2026121015200458ED6A30BE7C8F3DDF1C",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "Welcome in everyone. Follow the host and join the team.",
-   "rank": "team",
-   "ts": 1796887205.077,
-   "url": "voice/2026121015200458ED6A30BE7C8F3DDF1C.mp3"
-  },
-  {
-   "id": "202612101520117F9F44D5606743665B7D",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "I read some and take a break too",
-   "rank": "team",
-   "ts": 1796887211.784,
-   "url": "voice/202612101520117F9F44D5606743665B7D.mp3"
-  },
-  {
-   "id": "20261210072012945BBD629FF48E34A574",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "My numerology number is 9",
-   "rank": "plain",
-   "ts": 1796887212.847,
-   "url": "voice/20261210072012945BBD629FF48E34A574.mp3"
-  },
   {
    "id": "20261210152047EC1AFDCC094C6B6A72BE",
    "name": "Durrani",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796977769.207,
    "url": "voice/202612110829289EE45E6D049B962DA2D8.mp3"
+  },
+  {
+   "id": "20261211163006DB4082D45F66D069E3C4",
+   "name": "@mama_geeee",
+   "handle": "mama_geeee",
+   "text": "hi Jacob",
+   "rank": "plain",
+   "ts": 1796977807.435,
+   "url": "voice/20261211163006DB4082D45F66D069E3C4.mp3"
+  },
+  {
+   "id": "2026121116301484078651436A9F4A3885",
+   "name": "@mama_geeee",
+   "handle": "mama_geeee",
+   "text": "how are u today?",
+   "rank": "plain",
+   "ts": 1796977815.196,
+   "url": "voice/2026121116301484078651436A9F4A3885.mp3"
+  },
+  {
+   "id": "2026121108311063F7C2553232ED2D8DDD",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I don’t want to upset you anymore",
+   "rank": "plain",
+   "ts": 1796977870.848,
+   "url": "voice/2026121108311063F7C2553232ED2D8DDD.mp3"
   }
  ]
 }
