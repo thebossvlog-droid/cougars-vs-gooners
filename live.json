@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:33:07.517758+00:00",
- "count": 33,
+ "generated_at": "2026-12-11T08:33:54.122246+00:00",
+ "count": 36,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -267,6 +267,30 @@
    "text": "I hate restrictions",
    "ts": 1796977940.938,
    "rank": "plain"
+  },
+  {
+   "id": "20261211083327DBD1056847BE5B33087E",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@Vix 🇳🇿 🥚 🐴 🫶🏼🫶🏼🫶🏼",
+   "ts": 1796978007.694,
+   "rank": "team"
+  },
+  {
+   "id": "202612111633418BE2F1DB97A23B69875E",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 love you",
+   "ts": 1796978022.383,
+   "rank": "team"
+  },
+  {
+   "id": "202612111633502A6C6C97FFDE943E2AB6",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Amy Amy Amy",
+   "ts": 1796978031.244,
+   "rank": "team"
   }
  ]
 }
