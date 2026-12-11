@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:31:30.866397+00:00",
- "count": 30,
+ "generated_at": "2026-12-11T08:32:19.194938+00:00",
+ "count": 32,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -243,6 +243,22 @@
    "text": "I don’t want to upset you anymore",
    "ts": 1796977870.848,
    "rank": "plain"
+  },
+  {
+   "id": "202612110831563190DEED3176F2321680",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "WTH",
+   "ts": 1796977917.174,
+   "rank": "team"
+  },
+  {
+   "id": "20261211163159F0175CC9F0BD7E3F7D0C",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "So unfair.  TikTok do better",
+   "ts": 1796977920.341,
+   "rank": "team"
   }
  ]
 }
