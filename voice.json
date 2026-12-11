@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T09:57:31Z",
+ "generated_at": "2026-12-11T09:58:20Z",
  "clips": [
-  {
-   "id": "202612101545028906A539871DA469F74D",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "@Vix 🇳🇿 🥚 🐴 see you soon Sis. I hope you feel better soon. love you",
-   "rank": "team",
-   "ts": 1796888703.041,
-   "url": "voice/202612101545028906A539871DA469F74D.mp3"
-  },
-  {
-   "id": "202612101545053F4DD1909735AD6FB2F2",
-   "name": "linds✨👎🏽",
-   "handle": "prosserlinds",
-   "text": "@totalmess7 🥚🐥 I will 💗",
-   "rank": "plain",
-   "ts": 1796888706.352,
-   "url": "voice/202612101545053F4DD1909735AD6FB2F2.mp3"
-  },
-  {
-   "id": "20261210154528AC03B57BE7F8184273FD",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "@❤️Shereen❤️ 🥚🇦🇺👠 ❤️❤️❤️😘 ❤️‍🩹",
-   "rank": "team",
-   "ts": 1796888729.704,
-   "url": "voice/20261210154528AC03B57BE7F8184273FD.mp3"
-  },
-  {
-   "id": "20261210074529EE0105CAC61F942A7A12",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@linds✨👎🏽 💜💛🧡",
-   "rank": "team",
-   "ts": 1796888730.319,
-   "url": "voice/20261210074529EE0105CAC61F942A7A12.mp3"
-  },
-  {
-   "id": "20261210154530D4573410255C813B6686",
-   "name": "linds✨👎🏽",
-   "handle": "prosserlinds",
-   "text": "Make me",
-   "rank": "plain",
-   "ts": 1796888731.305,
-   "url": "voice/20261210154530D4573410255C813B6686.mp3"
-  },
   {
    "id": "202612101545467FC963B3CB532D6F45FF",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1306,51 @@
    "rank": "team",
    "ts": 1796983034.604,
    "url": "voice/20261211175714F5EF67C1A3A4C40458D1.mp3"
+  },
+  {
+   "id": "20261211175722C4F0741D8188DE01A4C6",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "How are you Sir!?",
+   "rank": "plain",
+   "ts": 1796983042.867,
+   "url": "voice/20261211175722C4F0741D8188DE01A4C6.mp3"
+  },
+  {
+   "id": "2026121109573095969497B62847003AC1",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 omg I just did too lmao",
+   "rank": "plain",
+   "ts": 1796983050.712,
+   "url": "voice/2026121109573095969497B62847003AC1.mp3"
+  },
+  {
+   "id": "202612110957393B7AF89AC522AD003531",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Ummmm South Jacob",
+   "rank": "team",
+   "ts": 1796983059.734,
+   "url": "voice/202612110957393B7AF89AC522AD003531.mp3"
+  },
+  {
+   "id": "202612110957505B1EA48E72B4CD002EB3",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 hahaha 📸📸📸📸📸📸",
+   "rank": "team",
+   "ts": 1796983071.184,
+   "url": "voice/202612110957505B1EA48E72B4CD002EB3.mp3"
+  },
+  {
+   "id": "202612110958056EA38BE66C602A002E4C",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 these r great lmao",
+   "rank": "plain",
+   "ts": 1796983085.786,
+   "url": "voice/202612110958056EA38BE66C602A002E4C.mp3"
   }
  ]
 }
