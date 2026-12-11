@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:32:19.194938+00:00",
- "count": 32,
+ "generated_at": "2026-12-11T08:33:07.517758+00:00",
+ "count": 33,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -259,6 +259,14 @@
    "text": "So unfair.  TikTok do better",
    "ts": 1796977920.341,
    "rank": "team"
+  },
+  {
+   "id": "20261211083220FFED62B633211F051688",
+   "handle": "jessy211x",
+   "name": "𝐉𝐄𝐒𝐒𝐘",
+   "text": "I hate restrictions",
+   "ts": 1796977940.938,
+   "rank": "plain"
   }
  ]
 }
