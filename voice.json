@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:07:51Z",
+ "generated_at": "2026-12-11T10:08:37Z",
  "clips": [
-  {
-   "id": "202612111633502A6C6C97FFDE943E2AB6",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Amy Amy Amy",
-   "rank": "team",
-   "ts": 1796978031.244,
-   "url": "voice/202612111633502A6C6C97FFDE943E2AB6.mp3"
-  },
-  {
-   "id": "20261211083404CB1762DFC4923A2C73B9",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "I sent the groups a screenshot of my account",
-   "rank": "plain",
-   "ts": 1796978044.822,
-   "url": "voice/20261211083404CB1762DFC4923A2C73B9.mp3"
-  },
-  {
-   "id": "20261211083408B036FD1E9BF12433B6BB",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "handle": "amygram111",
-   "text": "@Vix 🇳🇿 🥚 🐴 ",
-   "rank": "team",
-   "ts": 1796978049.496,
-   "url": "voice/20261211083408B036FD1E9BF12433B6BB.mp3"
-  },
-  {
-   "id": "20261211163420C01F002F132E70632108",
-   "name": "Rhea Dannesa Felicita",
-   "handle": "dannesa.felicita",
-   "text": "hey",
-   "rank": "plain",
-   "ts": 1796978060.471,
-   "url": "voice/20261211163420C01F002F132E70632108.mp3"
-  },
   {
    "id": "20261211163426B899F1F25043436285C5",
    "name": "Rhea Dannesa Felicita",
@@ -1351,6 +1315,42 @@
    "rank": "team",
    "ts": 1796983658.387,
    "url": "voice/20261211100737FA6886E28464290049FD.mp3"
+  },
+  {
+   "id": "202612111807522E8CA249E941CF003570",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "It’s tight….",
+   "rank": "team",
+   "ts": 1796983672.792,
+   "url": "voice/202612111807522E8CA249E941CF003570.mp3"
+  },
+  {
+   "id": "2026121118080695FE1746DE50FF02B0A4",
+   "name": "CHUKWUNONSO🇳🇬",
+   "handle": "chukwunonsonativespoon",
+   "text": "good morning everyone",
+   "rank": "plain",
+   "ts": 1796983687.355,
+   "url": "voice/2026121118080695FE1746DE50FF02B0A4.mp3"
+  },
+  {
+   "id": "20261211100807FB7EDF3BC7677C00500F",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@Vix 🇳🇿 🥚 🐴 yup lol",
+   "rank": "plain",
+   "ts": 1796983688.534,
+   "url": "voice/20261211100807FB7EDF3BC7677C00500F.mp3"
+  },
+  {
+   "id": "20261211100814149693E85A60B10055AA",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Not mine! 🤣🤣",
+   "rank": "team",
+   "ts": 1796983695.26,
+   "url": "voice/20261211100814149693E85A60B10055AA.mp3"
   }
  ]
 }
