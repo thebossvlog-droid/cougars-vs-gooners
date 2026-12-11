@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:41:49.398570+00:00",
- "count": 61,
+ "generated_at": "2026-12-11T08:42:34.068123+00:00",
+ "count": 65,
  "comments": [
-  {
-   "id": "20261211082816D384674B168BB833C90E",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🖤carisa🖤 it’s okay you don’t have to",
-   "ts": 1796977696.824,
-   "rank": "team"
-  },
-  {
-   "id": "20261211162831112ABFC106B2AB66771F",
-   "handle": "vixinnewzealand",
-   "name": "ShyKiwi",
-   "text": "❤️❤️❤️❤️❤️",
-   "ts": 1796977711.747,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211082844972D02324392B32F05DC",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 no I feel horrible esp when he gets upset 😢",
-   "ts": 1796977724.458,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121108292208CF68CAF6EFA22DDEB9",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Idk what to do anymore e",
-   "ts": 1796977762.819,
-   "rank": "plain"
-  },
   {
    "id": "202612110829278DA0C9C778FE7839490D",
    "handle": "justmejulesxo",
@@ -322,6 +290,38 @@
    "name": "🖤carisa🖤",
    "text": "Yes it did lol",
    "ts": 1796978496.967,
+   "rank": "plain"
+  },
+  {
+   "id": "202612110841463040E51296F22A000E30",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "all to u babe",
+   "ts": 1796978507.175,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211084201FB1694AA604A2B00192A",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🖤carisa🖤 you deserve a shout out!! XO",
+   "ts": 1796978522.266,
+   "rank": "team"
+  },
+  {
+   "id": "20261211084206CD2D3DB663EED7001BD8",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Thank you ❤️🙏🏻",
+   "ts": 1796978527.079,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121108422189795BE5F63D14001602",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 stop I’m gonna cry lol",
+   "ts": 1796978542.203,
    "rank": "plain"
   }
  ]
