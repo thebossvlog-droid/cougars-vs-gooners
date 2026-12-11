@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:30:42.581719+00:00",
- "count": 29,
+ "generated_at": "2026-12-11T08:31:30.866397+00:00",
+ "count": 30,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -234,6 +234,14 @@
    "name": "@mama_geeee",
    "text": "how are u today?",
    "ts": 1796977815.196,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121108311063F7C2553232ED2D8DDD",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "I don’t want to upset you anymore",
+   "ts": 1796977870.848,
    "rank": "plain"
   }
  ]
