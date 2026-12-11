@@ -1,89 +1,9 @@
 {
- "live": false,
+ "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T10:24:58.827091+00:00",
- "count": 292,
+ "generated_at": "2026-12-11T10:25:50.396750+00:00",
+ "count": 302,
  "comments": [
-  {
-   "id": "202612111815411DEE11AFEB4F6900B78E",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "I will be a good boy so I don’t get mute 😂😂🤪🤪",
-   "ts": 1796984141.989,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111015433CC1B33DE6D28B0069EA",
-   "handle": "teddy_toktv",
-   "name": "Maryland w/ Teddy Tok",
-   "text": "Cougar hunter  eh? lol",
-   "ts": 1796984144.48,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121110155536E02B71BE6695006E34",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "hello Pat!",
-   "ts": 1796984156.187,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121110161300E87C6003517A007470",
-   "handle": "teddy_toktv",
-   "name": "Maryland w/ Teddy Tok",
-   "text": "Teddy is a puppy",
-   "ts": 1796984173.382,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211101614D76399940FF3E8005D40",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "no yawning Jacob",
-   "ts": 1796984174.901,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111016243CC1B33DE6D28B006B86",
-   "handle": "teddy_toktv",
-   "name": "Maryland w/ Teddy Tok",
-   "text": "lol how old is old",
-   "ts": 1796984184.703,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111816456DC3CF2EF9A0D6004ACB",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "I am 47",
-   "ts": 1796984205.774,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211101645AF7DCFA79A002300733C",
-   "handle": "teddy_toktv",
-   "name": "Maryland w/ Teddy Tok",
-   "text": "I’m 54",
-   "ts": 1796984205.948,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211181652BB1CF896404E9037F1EC",
-   "handle": "ronasabac2",
-   "name": "Anaro19",
-   "text": "Hi",
-   "ts": 1796984212.652,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211181653F26FB97FB0EA1600B389",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "You’re yawning and we yearning",
-   "ts": 1796984213.557,
-   "rank": "team"
-  },
   {
    "id": "2026121110170278F26F37C1ACA5007060",
    "handle": "teddy_toktv",
@@ -322,6 +242,86 @@
    "name": "Mariposa",
    "text": "got some kiwis too.",
    "ts": 1796984640.181,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211102416CC0B8BBF5082F6006B1C",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "squeeze it baby",
+   "ts": 1796984658.104,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111824182C1D0FB6A2E913006683",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "I had kiwis 🥝 too",
+   "ts": 1796984659.423,
+   "rank": "team"
+  },
+  {
+   "id": "2026121110243799711D37A9D7F100882E",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I’ll give you somethin to squeeze",
+   "ts": 1796984677.631,
+   "rank": "team"
+  },
+  {
+   "id": "202612111824386025B8D51176F400F4CE",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Juicy kiwi",
+   "ts": 1796984679.006,
+   "rank": "team"
+  },
+  {
+   "id": "20261211102525386052063B2A5A00930F",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Omg!!!!!!",
+   "ts": 1796984726.169,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211182525EF925799004D5A00BB30",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Squeeze me",
+   "ts": 1796984726.678,
+   "rank": "team"
+  },
+  {
+   "id": "202612111025321EF3D642B00EA800941B",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Aghhhhhhhh",
+   "ts": 1796984733.359,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121110253938FCB8A4C9BB6100943A",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "🤣🤣🤣🤣🤣🤣🤣",
+   "ts": 1796984740.588,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111025413875591F2AF7CF008A7A",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Oh my word!! I sound worse",
+   "ts": 1796984742.011,
+   "rank": "team"
+  },
+  {
+   "id": "20261211102541465FD57924132F008B6D",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "hold on brb my dad",
+   "ts": 1796984742.284,
    "rank": "plain"
   }
  ]
