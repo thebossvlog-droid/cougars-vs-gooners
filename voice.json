@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:42:43Z",
+ "generated_at": "2026-12-11T10:43:31Z",
  "clips": [
-  {
-   "id": "20261211101205EB81818AE8E369005D72",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "taking trips?",
-   "rank": "plain",
-   "ts": 1796983926.019,
-   "url": "voice/20261211101205EB81818AE8E369005D72.mp3"
-  },
-  {
-   "id": "20261211181217078BCE646842C70003EF",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Bongo babes",
-   "rank": "team",
-   "ts": 1796983938.084,
-   "url": "voice/20261211181217078BCE646842C70003EF.mp3"
-  },
-  {
-   "id": "202612111012195F0C4B2129199F0065A9",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Vix 🇳🇿 🥚 🐴 ❤️❤️❤️❤️",
-   "rank": "team",
-   "ts": 1796983940.302,
-   "url": "voice/202612111012195F0C4B2129199F0065A9.mp3"
-  },
   {
    "id": "20261211101238A7E72895742223006255",
    "name": "🖤carisa🖤",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796985753.954,
    "url": "voice/20261211104233B1CC9DA436C1C100B00C.mp3"
+  },
+  {
+   "id": "20261211104302F57B877E507F8E00ABF5",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "I don’t get how these girls can do boobies. Because I’ve gotten flagged for having too many titties.",
+   "rank": "plain",
+   "ts": 1796985782.787,
+   "url": "voice/20261211104302F57B877E507F8E00ABF5.mp3"
+  },
+  {
+   "id": "2026121110430560EA3C5159B36E00B9C9",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Yowza",
+   "rank": "team",
+   "ts": 1796985785.67,
+   "url": "voice/2026121110430560EA3C5159B36E00B9C9.mp3"
+  },
+  {
+   "id": "20261211184305037AD565E6A3CDBC2247",
+   "name": "🇵🇰🇸🇦Khan🇸🇬",
+   "handle": "khan_khan7891",
+   "text": "You’re just sweet-talking women to win their favor so you can get gifters🤣🤣🤣",
+   "rank": "plain",
+   "ts": 1796985785.745,
+   "url": "voice/20261211184305037AD565E6A3CDBC2247.mp3"
   }
  ]
 }
