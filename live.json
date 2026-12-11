@@ -1,8 +1,8 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:26:45.554191+00:00",
- "count": 14,
+ "generated_at": "2026-12-11T08:27:36.683592+00:00",
+ "count": 18,
  "comments": [
   {
    "id": "20261211082251A9C4096245D865357B7D",
@@ -115,6 +115,38 @@
    "text": "This “Person”",
    "ts": 1796977600.516,
    "rank": "team"
+  },
+  {
+   "id": "202612110826473D69A3B153D8C6320935",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "🤣😂🤣😂",
+   "ts": 1796977607.743,
+   "rank": "team"
+  },
+  {
+   "id": "202612111626490065E1D85E41B63F1331",
+   "handle": "littlekiwi82",
+   "name": "littlekiwi82",
+   "text": "Loooord",
+   "ts": 1796977610.124,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211082658E26D4B1A8C7D81337921",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Freakazoid",
+   "ts": 1796977619.319,
+   "rank": "team"
+  },
+  {
+   "id": "20261211162715D95753C906175835E11E",
+   "handle": "mekdesm28",
+   "name": "Ethiopia  universty life",
+   "text": "hi",
+   "ts": 1796977635.65,
+   "rank": "plain"
   }
  ]
 }
