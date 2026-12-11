@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:56:27Z",
+ "generated_at": "2026-12-11T08:58:43Z",
  "clips": [
-  {
-   "id": "2026121015373126972224F4F0256BE450",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "all good gorgeous",
-   "rank": "team",
-   "ts": 1796888252.188,
-   "url": "voice/2026121015373126972224F4F0256BE450.mp3"
-  },
-  {
-   "id": "20261210153803851EDE3AD8743E6A7306",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "wow",
-   "rank": "team",
-   "ts": 1796888283.962,
-   "url": "voice/20261210153803851EDE3AD8743E6A7306.mp3"
-  },
-  {
-   "id": "2026121015380377DC31A617A9B46A0142",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "With the heels and the lipsticks",
-   "rank": "team",
-   "ts": 1796888284.201,
-   "url": "voice/2026121015380377DC31A617A9B46A0142.mp3"
-  },
-  {
-   "id": "20261210073816B58CAF1B27B18B359713",
-   "name": "Charlotte Ladigo",
-   "handle": "charlotteladigole",
-   "text": "how do I do this I just got on here I have no freaking clue",
-   "rank": "plain",
-   "ts": 1796888297.14,
-   "url": "voice/20261210073816B58CAF1B27B18B359713.mp3"
-  },
-  {
-   "id": "20261210073845CDE0A7CDB5C42C341C97",
-   "name": "Charlotte Ladigo",
-   "handle": "charlotteladigole",
-   "text": "I'm new to tiktok I really don't know how to do it I'll talk to you",
-   "rank": "plain",
-   "ts": 1796888326.278,
-   "url": "voice/20261210073845CDE0A7CDB5C42C341C97.mp3"
-  },
-  {
-   "id": "20261210073857CDE0A7CDB5C42C341D8E",
-   "name": "Charlotte Ladigo",
-   "handle": "charlotteladigole",
-   "text": "Cave City Arkansas where I live currently",
-   "rank": "plain",
-   "ts": 1796888337.453,
-   "url": "voice/20261210073857CDE0A7CDB5C42C341D8E.mp3"
-  },
   {
    "id": "20261210154011B7B1F99AE7979741F841",
    "name": "linds✨👎🏽",
@@ -1351,6 +1297,60 @@
    "rank": "plain",
    "ts": 1796979342.117,
    "url": "voice/20261211165541D7CFB6669FF3446179A1.mp3"
+  },
+  {
+   "id": "2026121116575463261A5418A325010A3C",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "We love you too",
+   "rank": "team",
+   "ts": 1796979474.461,
+   "url": "voice/2026121116575463261A5418A325010A3C.mp3"
+  },
+  {
+   "id": "20261211085800DAFCC1A3C44B3E004B3A",
+   "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
+   "handle": "magickschoolbus",
+   "text": "I feel for you 💔",
+   "rank": "plain",
+   "ts": 1796979481.437,
+   "url": "voice/20261211085800DAFCC1A3C44B3E004B3A.mp3"
+  },
+  {
+   "id": "20261211165801B0DAE9BAF22A7500D99B",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Never ditching you",
+   "rank": "team",
+   "ts": 1796979482.517,
+   "url": "voice/20261211165801B0DAE9BAF22A7500D99B.mp3"
+  },
+  {
+   "id": "20261211085810BE4905A7A27877004B43",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Never ditch u babe",
+   "rank": "plain",
+   "ts": 1796979490.814,
+   "url": "voice/20261211085810BE4905A7A27877004B43.mp3"
+  },
+  {
+   "id": "20261211165817975447DFB8A445007EAD",
+   "name": "StacksPromo💵",
+   "handle": "stackspromo",
+   "text": "That shirt mad tired man",
+   "rank": "plain",
+   "ts": 1796979498.365,
+   "url": "voice/20261211165817975447DFB8A445007EAD.mp3"
+  },
+  {
+   "id": "20261211085823B8BC5FBDE0CF19004F83",
+   "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
+   "handle": "magickschoolbus",
+   "text": "I can imagine",
+   "rank": "plain",
+   "ts": 1796979503.588,
+   "url": "voice/20261211085823B8BC5FBDE0CF19004F83.mp3"
   }
  ]
 }
