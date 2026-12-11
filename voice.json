@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:12:38Z",
+ "generated_at": "2026-12-11T10:13:22Z",
  "clips": [
-  {
-   "id": "20261211084206CD2D3DB663EED7001BD8",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Thank you ❤️🙏🏻",
-   "rank": "plain",
-   "ts": 1796978527.079,
-   "url": "voice/20261211084206CD2D3DB663EED7001BD8.mp3"
-  },
-  {
-   "id": "2026121108422189795BE5F63D14001602",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 stop I’m gonna cry lol",
-   "rank": "plain",
-   "ts": 1796978542.203,
-   "url": "voice/2026121108422189795BE5F63D14001602.mp3"
-  },
-  {
-   "id": "20261211084259CD2D3DB663EED7001E24",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Hi handsome 🫶🏻",
-   "rank": "plain",
-   "ts": 1796978580.096,
-   "url": "voice/20261211084259CD2D3DB663EED7001E24.mp3"
-  },
-  {
-   "id": "20261211084311F286E8153D6407001646",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🖤carisa🖤 awww no need to cry babe. We’re all struggling but we will persevere .. together 😘💪🏼",
-   "rank": "team",
-   "ts": 1796978592.275,
-   "url": "voice/20261211084311F286E8153D6407001646.mp3"
-  },
-  {
-   "id": "202612110843473F77939A19101B001850",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 thank you love",
-   "rank": "plain",
-   "ts": 1796978627.954,
-   "url": "voice/202612110843473F77939A19101B001850.mp3"
-  },
   {
    "id": "20261211084414CEA1A629BBF482002DB9",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1306,51 @@
    "rank": "team",
    "ts": 1796983940.302,
    "url": "voice/202612111012195F0C4B2129199F0065A9.mp3"
+  },
+  {
+   "id": "20261211101238A7E72895742223006255",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Right",
+   "rank": "plain",
+   "ts": 1796983959.572,
+   "url": "voice/20261211101238A7E72895742223006255.mp3"
+  },
+  {
+   "id": "20261211101248EB4E5936922BC9005B0E",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "You will just got buy another one",
+   "rank": "plain",
+   "ts": 1796983969.29,
+   "url": "voice/20261211101248EB4E5936922BC9005B0E.mp3"
+  },
+  {
+   "id": "20261211181257988FB943B99FCB0014E4",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "I know you revived it form the dumpster",
+   "rank": "team",
+   "ts": 1796983977.512,
+   "url": "voice/20261211181257988FB943B99FCB0014E4.mp3"
+  },
+  {
+   "id": "2026121118125918342D2BBA7AD200081B",
+   "name": "Ms.Lord❤️",
+   "handle": "cocoalria",
+   "text": "Hi",
+   "rank": "plain",
+   "ts": 1796983980.035,
+   "url": "voice/2026121118125918342D2BBA7AD200081B.mp3"
+  },
+  {
+   "id": "202612111013012B2923A1F7A122005985",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "I just took a rip, should I put it away? 😂",
+   "rank": "plain",
+   "ts": 1796983981.724,
+   "url": "voice/202612111013012B2923A1F7A122005985.mp3"
   }
  ]
 }
