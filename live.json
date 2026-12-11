@@ -1,41 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:54:26.394635+00:00",
- "count": 98,
+ "generated_at": "2026-12-11T08:55:15.177157+00:00",
+ "count": 102,
  "comments": [
-  {
-   "id": "202612110841131C0A4F341E36080014FC",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "No need to shout me out, I’m not doing anything",
-   "ts": 1796978473.714,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211084119172BC58136BE97001355",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "We love clam sandwiches 🤣🤣🤣",
-   "ts": 1796978479.505,
-   "rank": "team"
-  },
-  {
-   "id": "20261211084136CD2D3DB663EED7001A58",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Yes it did lol",
-   "ts": 1796978496.967,
-   "rank": "plain"
-  },
-  {
-   "id": "202612110841463040E51296F22A000E30",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "all to u babe",
-   "ts": 1796978507.175,
-   "rank": "plain"
-  },
   {
    "id": "20261211084201FB1694AA604A2B00192A",
    "handle": "justmejulesxo",
@@ -323,6 +291,38 @@
    "text": "@✨🩵Princess🩵✨ Hiiii sugar 😁😘🫶🏼",
    "ts": 1796979250.092,
    "rank": "team"
+  },
+  {
+   "id": "20261211165435BAFD7DC9F8525A009D64",
+   "handle": "herbaalpriincess",
+   "name": "✨🩵Princess🩵✨",
+   "text": "Oops I’m on my back up lol",
+   "ts": 1796979275.91,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211165443A82D5AA234C170004BB6",
+   "handle": "herbaalpriincess",
+   "name": "✨🩵Princess🩵✨",
+   "text": "Brb",
+   "ts": 1796979283.829,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211085458D2E9045521E3610041A3",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@✨🩵Princess🩵✨ lol",
+   "ts": 1796979298.463,
+   "rank": "team"
+  },
+  {
+   "id": "20261211165502F5D05A8A3953055288AC",
+   "handle": "carolkwp855",
+   "name": "carol",
+   "text": "hello guapo",
+   "ts": 1796979302.884,
+   "rank": "plain"
   }
  ]
 }
