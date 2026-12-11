@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:14:14Z",
+ "generated_at": "2026-12-11T10:14:55Z",
  "clips": [
-  {
-   "id": "20261211084603F9BB6D9679B1F5001FFD",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "handle": "amygram111",
-   "text": "lies",
-   "rank": "team",
-   "ts": 1796978764.296,
-   "url": "voice/20261211084603F9BB6D9679B1F5001FFD.mp3"
-  },
-  {
-   "id": "2026121108461924BEF059C2F6040020EF",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🖤carisa🖤 I love you tooooo❤️❤️❤️❤️",
-   "rank": "team",
-   "ts": 1796978780.086,
-   "url": "voice/2026121108461924BEF059C2F6040020EF.mp3"
-  },
-  {
-   "id": "20261211084628C724D24956E1790022F6",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Hi Amy!!!",
-   "rank": "team",
-   "ts": 1796978789.226,
-   "url": "voice/20261211084628C724D24956E1790022F6.mp3"
-  },
-  {
-   "id": "20261211084651FB831CE180715B002DA8",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "handle": "amygram111",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
-   "rank": "team",
-   "ts": 1796978811.658,
-   "url": "voice/20261211084651FB831CE180715B002DA8.mp3"
-  },
-  {
-   "id": "20261211084651C724D24956E17900244F",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "So he’s saying there’s no restrictions?",
-   "rank": "team",
-   "ts": 1796978811.875,
-   "url": "voice/20261211084651C724D24956E17900244F.mp3"
-  },
   {
    "id": "20261211164658CB0D38968BE19B002FA6",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1306,51 @@
    "rank": "team",
    "ts": 1796984022.161,
    "url": "voice/202612111813415A39411B46F34C00205F.mp3"
+  },
+  {
+   "id": "20261211101357F3F6F89A55D85D006275",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Vix 🇳🇿 🥚 🐴 yep it is!! Lol",
+   "rank": "team",
+   "ts": 1796984038.241,
+   "url": "voice/20261211101357F3F6F89A55D85D006275.mp3"
+  },
+  {
+   "id": "20261211101359EB81818AE8E369006301",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "@🖤carisa🖤 oh ok, cool",
+   "rank": "plain",
+   "ts": 1796984040.394,
+   "url": "voice/20261211101359EB81818AE8E369006301.mp3"
+  },
+  {
+   "id": "20261211181408A658C455AC76A200AB5A",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "I think pat is a lady yo",
+   "rank": "team",
+   "ts": 1796984049.545,
+   "url": "voice/20261211181408A658C455AC76A200AB5A.mp3"
+  },
+  {
+   "id": "20261211181424DAC63D39C6FCC5001D9A",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Like pat patricia",
+   "rank": "team",
+   "ts": 1796984065.417,
+   "url": "voice/20261211181424DAC63D39C6FCC5001D9A.mp3"
+  },
+  {
+   "id": "202612111814278EB584150CB492002778",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "Terrebonne monsieur 🤪 north shore of Montreal",
+   "rank": "plain",
+   "ts": 1796984067.978,
+   "url": "voice/202612111814278EB584150CB492002778.mp3"
   }
  ]
 }
