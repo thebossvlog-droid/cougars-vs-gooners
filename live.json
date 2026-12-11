@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:05:13.791453+00:00",
- "count": 420,
+ "generated_at": "2026-12-11T11:06:07.345476+00:00",
+ "count": 421,
  "comments": [
-  {
-   "id": "202612111841167A884670F8B542015429",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "It’s so good and improving all the time",
-   "ts": 1796985677.822,
-   "rank": "team"
-  },
   {
    "id": "202612111041415C59631B6E8EAD00B028",
    "handle": "scorpioqueen_1301",
@@ -323,6 +315,14 @@
    "text": "I sent a shield earlier  🦌 🛡️",
    "ts": 1796987078.749,
    "rank": "team"
+  },
+  {
+   "id": "20261211110517F6B89B6F7A42C201074C",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "cold night",
+   "ts": 1796987117.838,
+   "rank": "plain"
   }
  ]
 }
