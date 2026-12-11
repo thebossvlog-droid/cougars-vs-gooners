@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T11:03:50Z",
+ "generated_at": "2026-12-11T11:04:31Z",
  "clips": [
-  {
-   "id": "2026121110161300E87C6003517A007470",
-   "name": "Maryland w/ Teddy Tok",
-   "handle": "teddy_toktv",
-   "text": "Teddy is a puppy",
-   "rank": "plain",
-   "ts": 1796984173.382,
-   "url": "voice/2026121110161300E87C6003517A007470.mp3"
-  },
-  {
-   "id": "20261211101614D76399940FF3E8005D40",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "no yawning Jacob",
-   "rank": "plain",
-   "ts": 1796984174.901,
-   "url": "voice/20261211101614D76399940FF3E8005D40.mp3"
-  },
   {
    "id": "202612111016243CC1B33DE6D28B006B86",
    "name": "Maryland w/ Teddy Tok",
@@ -1351,6 +1333,24 @@
    "rank": "plain",
    "ts": 1796986989.196,
    "url": "voice/2026121111030803430D95700FD200FD20.mp3"
+  },
+  {
+   "id": "20261211190339720434F9D567DA041576",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Play ladies",
+   "rank": "team",
+   "ts": 1796987020.133,
+   "url": "voice/20261211190339720434F9D567DA041576.mp3"
+  },
+  {
+   "id": "20261211190349EA252B82F19A820213E8",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Show our man some love",
+   "rank": "team",
+   "ts": 1796987030.46,
+   "url": "voice/20261211190349EA252B82F19A820213E8.mp3"
   }
  ]
 }
