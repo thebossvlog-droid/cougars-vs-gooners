@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T11:04:31Z",
+ "generated_at": "2026-12-11T11:05:17Z",
  "clips": [
-  {
-   "id": "202612111016243CC1B33DE6D28B006B86",
-   "name": "Maryland w/ Teddy Tok",
-   "handle": "teddy_toktv",
-   "text": "lol how old is old",
-   "rank": "plain",
-   "ts": 1796984184.703,
-   "url": "voice/202612111016243CC1B33DE6D28B006B86.mp3"
-  },
   {
    "id": "20261211101645AF7DCFA79A002300733C",
    "name": "Maryland w/ Teddy Tok",
@@ -1351,6 +1342,15 @@
    "rank": "team",
    "ts": 1796987030.46,
    "url": "voice/20261211190349EA252B82F19A820213E8.mp3"
+  },
+  {
+   "id": "2026121119043843A4E9373E42AF02598F",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "I sent a shield earlier  🦌 🛡️",
+   "rank": "team",
+   "ts": 1796987078.749,
+   "url": "voice/2026121119043843A4E9373E42AF02598F.mp3"
   }
  ]
 }
