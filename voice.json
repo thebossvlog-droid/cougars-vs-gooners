@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T09:59:05Z",
+ "generated_at": "2026-12-11T09:59:58Z",
  "clips": [
-  {
-   "id": "202612101546498DC926CC0B45076B9404",
-   "name": "JennyBabyGirl 🥚🐥",
-   "handle": "jenniferaveryreid",
-   "text": "way to much background noise",
-   "rank": "plain",
-   "ts": 1796888809.842,
-   "url": "voice/202612101546498DC926CC0B45076B9404.mp3"
-  },
-  {
-   "id": "2026121007465591CC5736D6639E2E76AE",
-   "name": "totalmess7 🥚🐥",
-   "handle": "totalmess7",
-   "text": "@linds✨👎🏽 🌟🌟🌟",
-   "rank": "team",
-   "ts": 1796888816.52,
-   "url": "voice/2026121007465591CC5736D6639E2E76AE.mp3"
-  },
-  {
-   "id": "2026121015465646F3F34DD966AC40C333",
-   "name": "linds✨👎🏽",
-   "handle": "prosserlinds",
-   "text": "@totalmess7 🥚🐥 msg me love",
-   "rank": "plain",
-   "ts": 1796888816.741,
-   "url": "voice/2026121015465646F3F34DD966AC40C333.mp3"
-  },
-  {
-   "id": "2026121007470078A4B242A9874C32FF74",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Jacob’s hot",
-   "rank": "team",
-   "ts": 1796888821.207,
-   "url": "voice/2026121007470078A4B242A9874C32FF74.mp3"
-  },
-  {
-   "id": "2026121015472652ED8904A5FFC5694F71",
-   "name": "linds✨👎🏽",
-   "handle": "prosserlinds",
-   "text": "Tikfinity sucks",
-   "rank": "plain",
-   "ts": 1796888846.465,
-   "url": "voice/2026121015472652ED8904A5FFC5694F71.mp3"
-  },
-  {
-   "id": "202612101547362AC1BFA5B41CB241D05E",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "It will!  You’ll get it right",
-   "rank": "team",
-   "ts": 1796888857.808,
-   "url": "voice/202612101547362AC1BFA5B41CB241D05E.mp3"
-  },
   {
    "id": "20261210154737EBC42199D11A2A6B7464",
    "name": "linds✨👎🏽",
@@ -1351,6 +1297,60 @@
    "rank": "plain",
    "ts": 1796983123.625,
    "url": "voice/20261211095843220487060B894E003A19.mp3"
+  },
+  {
+   "id": "202612110959033B7AF89AC522AD003ABB",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I love when you pose 😁😁😁",
+   "rank": "team",
+   "ts": 1796983143.879,
+   "url": "voice/202612110959033B7AF89AC522AD003ABB.mp3"
+  },
+  {
+   "id": "20261211095904220487060B894E003B92",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Lolll",
+   "rank": "plain",
+   "ts": 1796983145.145,
+   "url": "voice/20261211095904220487060B894E003B92.mp3"
+  },
+  {
+   "id": "202612110959234BF23A556C023C003A75",
+   "name": "🩵 Sandi  💜",
+   "handle": "sandi090780",
+   "text": "@🖤carisa🖤 message me anytime. It’s late on our side of the bridge",
+   "rank": "plain",
+   "ts": 1796983164.459,
+   "url": "voice/202612110959234BF23A556C023C003A75.mp3"
+  },
+  {
+   "id": "202612110959320AE1855645FC540035E0",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Looks like Putrie opened us up!!",
+   "rank": "team",
+   "ts": 1796983172.636,
+   "url": "voice/202612110959320AE1855645FC540035E0.mp3"
+  },
+  {
+   "id": "2026121109593402E37D1CBADBD2004360",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "the smile gets me every damn time",
+   "rank": "plain",
+   "ts": 1796983175.133,
+   "url": "voice/2026121109593402E37D1CBADBD2004360.mp3"
+  },
+  {
+   "id": "20261211095940CC78F34EB74919003AF5",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🩵 Sandi  💜 yep they it is! Thanks same",
+   "rank": "plain",
+   "ts": 1796983180.501,
+   "url": "voice/20261211095940CC78F34EB74919003AF5.mp3"
   }
  ]
 }
