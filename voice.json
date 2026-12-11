@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:17:21Z",
+ "generated_at": "2026-12-11T10:18:07Z",
  "clips": [
-  {
-   "id": "20261211165443A82D5AA234C170004BB6",
-   "name": "✨🩵Princess🩵✨",
-   "handle": "herbaalpriincess",
-   "text": "Brb",
-   "rank": "plain",
-   "ts": 1796979283.829,
-   "url": "voice/20261211165443A82D5AA234C170004BB6.mp3"
-  },
-  {
-   "id": "20261211085458D2E9045521E3610041A3",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@✨🩵Princess🩵✨ lol",
-   "rank": "team",
-   "ts": 1796979298.463,
-   "url": "voice/20261211085458D2E9045521E3610041A3.mp3"
-  },
-  {
-   "id": "20261211165502F5D05A8A3953055288AC",
-   "name": "carol",
-   "handle": "carolkwp855",
-   "text": "hello guapo",
-   "rank": "plain",
-   "ts": 1796979302.884,
-   "url": "voice/20261211165502F5D05A8A3953055288AC.mp3"
-  },
-  {
-   "id": "20261211165520F6628F013DD818008EAC",
-   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
-   "handle": "herbalpriincess",
-   "text": "Much better",
-   "rank": "plain",
-   "ts": 1796979320.596,
-   "url": "voice/20261211165520F6628F013DD818008EAC.mp3"
-  },
-  {
-   "id": "202612111655291EFF4812FC282A0034E5",
-   "name": "I'm chepkor.",
-   "handle": "naomykirui31",
-   "text": "Hello",
-   "rank": "plain",
-   "ts": 1796979329.947,
-   "url": "voice/202612111655291EFF4812FC282A0034E5.mp3"
-  },
   {
    "id": "20261211165541D7CFB6669FF3446179A1",
    "name": "chingmelon",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796984222.589,
    "url": "voice/2026121110170278F26F37C1ACA5007060.mp3"
+  },
+  {
+   "id": "2026121110170644ECA29C089D4702C490",
+   "name": "🦁 Mama Loulou",
+   "handle": "louloufell2",
+   "text": "44 I’m 56 on Sunday",
+   "rank": "plain",
+   "ts": 1796984226.813,
+   "url": "voice/2026121110170644ECA29C089D4702C490.mp3"
+  },
+  {
+   "id": "20261211101715E4AE27CCE8B436007136",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "and I'm a bouncy baby girl 🤣",
+   "rank": "plain",
+   "ts": 1796984235.404,
+   "url": "voice/20261211101715E4AE27CCE8B436007136.mp3"
+  },
+  {
+   "id": "202612111817144104C746391D04001F54",
+   "name": "ikran",
+   "handle": "ikran2621",
+   "text": "hi",
+   "rank": "plain",
+   "ts": 1796984234.974,
+   "url": "voice/202612111817144104C746391D04001F54.mp3"
+  },
+  {
+   "id": "2026121118171510C88437708B47002D61",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Yearning for sure",
+   "rank": "team",
+   "ts": 1796984235.696,
+   "url": "voice/2026121118171510C88437708B47002D61.mp3"
+  },
+  {
+   "id": "202612111817320177FF7436283F00829E",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "More",
+   "rank": "team",
+   "ts": 1796984252.848,
+   "url": "voice/202612111817320177FF7436283F00829E.mp3"
   }
  ]
 }
