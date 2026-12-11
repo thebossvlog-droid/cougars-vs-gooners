@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:55:15.177157+00:00",
- "count": 102,
+ "generated_at": "2026-12-11T08:56:05.557831+00:00",
+ "count": 105,
  "comments": [
-  {
-   "id": "20261211084201FB1694AA604A2B00192A",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🖤carisa🖤 you deserve a shout out!! XO",
-   "ts": 1796978522.266,
-   "rank": "team"
-  },
-  {
-   "id": "20261211084206CD2D3DB663EED7001BD8",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Thank you ❤️🙏🏻",
-   "ts": 1796978527.079,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121108422189795BE5F63D14001602",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 stop I’m gonna cry lol",
-   "ts": 1796978542.203,
-   "rank": "plain"
-  },
   {
    "id": "20261211084259CD2D3DB663EED7001E24",
    "handle": "caffeinequeen9",
@@ -322,6 +298,30 @@
    "name": "carol",
    "text": "hello guapo",
    "ts": 1796979302.884,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211165520F6628F013DD818008EAC",
+   "handle": "herbalpriincess",
+   "name": "🥚🩵ᴘʀɪɴᴄᴇꜱꜱ🩵🥚",
+   "text": "Much better",
+   "ts": 1796979320.596,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111655291EFF4812FC282A0034E5",
+   "handle": "naomykirui31",
+   "name": "I'm chepkor.",
+   "text": "Hello",
+   "ts": 1796979329.947,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211165541D7CFB6669FF3446179A1",
+   "handle": "chingmelon",
+   "name": "chingmelon",
+   "text": "hi I'm from Philippines I'm still watching",
+   "ts": 1796979342.117,
    "rank": "plain"
   }
  ]
