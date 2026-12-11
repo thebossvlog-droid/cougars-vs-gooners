@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:40:13.012804+00:00",
- "count": 58,
+ "generated_at": "2026-12-11T08:41:49.398570+00:00",
+ "count": 61,
  "comments": [
-  {
-   "id": "20261211082747A06CB2B8D68C2A2D665C",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "I’ll send u a screen shot of my recharge that shows how much negative I am",
-   "ts": 1796977667.65,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211082756F1355E13031C15037F04",
-   "handle": "kaheyi_",
-   "name": "Kaheyi_",
-   "text": "Hi , how is your day so far? love from Denmark",
-   "ts": 1796977676.931,
-   "rank": "plain"
-  },
-  {
-   "id": "202612110828064EF0DF04A2CA932CCD7F",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Yes big time",
-   "ts": 1796977686.843,
-   "rank": "plain"
-  },
   {
    "id": "20261211082816D384674B168BB833C90E",
    "handle": "justmejulesxo",
@@ -323,6 +299,30 @@
    "text": "That’s right!!!",
    "ts": 1796978388.919,
    "rank": "team"
+  },
+  {
+   "id": "202612110841131C0A4F341E36080014FC",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "No need to shout me out, I’m not doing anything",
+   "ts": 1796978473.714,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211084119172BC58136BE97001355",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "We love clam sandwiches 🤣🤣🤣",
+   "ts": 1796978479.505,
+   "rank": "team"
+  },
+  {
+   "id": "20261211084136CD2D3DB663EED7001A58",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Yes it did lol",
+   "ts": 1796978496.967,
+   "rank": "plain"
   }
  ]
 }
