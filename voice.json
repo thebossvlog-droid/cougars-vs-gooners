@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:25:10Z",
+ "generated_at": "2026-12-11T08:25:36Z",
  "clips": [
-  {
-   "id": "20261210071547F1AF2F0DD3500A2EA3F7",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "I have 2 Yorkies as well",
-   "rank": "plain",
-   "ts": 1796886947.654,
-   "url": "voice/20261210071547F1AF2F0DD3500A2EA3F7.mp3"
-  },
   {
    "id": "202612101516013E4A72908F43CB40EAB3",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1342,15 @@
    "rank": "team",
    "ts": 1796977455.24,
    "url": "voice/20261211082414EFB5E60F7A4E00334FE1.mp3"
+  },
+  {
+   "id": "20261211082431EB00C951B753AB2CB987",
+   "name": "totalmess7 🥚🐥",
+   "handle": "totalmess7",
+   "text": "@Tammy@(Blacksheep) hi Tammy!  send hour heart me right away 🧡",
+   "rank": "team",
+   "ts": 1796977471.618,
+   "url": "voice/20261211082431EB00C951B753AB2CB987.mp3"
   }
  ]
 }
