@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T09:08:02Z",
+ "generated_at": "2026-12-11T09:08:50Z",
  "clips": [
-  {
-   "id": "20261210154112E4FC9B205D029969C46B",
-   "name": "🇨🇦Rachel🇨🇦",
-   "handle": "candadiangirlrachel",
-   "text": "Hey boss! How's your night.",
-   "rank": "plain",
-   "ts": 1796888473.678,
-   "url": "voice/20261210154112E4FC9B205D029969C46B.mp3"
-  },
-  {
-   "id": "202612101541521306913C0C600439F249",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "I love the boxes",
-   "rank": "team",
-   "ts": 1796888513.18,
-   "url": "voice/202612101541521306913C0C600439F249.mp3"
-  },
   {
    "id": "202612101541596BA7CCA53BFDEC41A2AB",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1333,24 @@
    "rank": "plain",
    "ts": 1796980065.144,
    "url": "voice/20261211170744F2FA5B56D2DB5500C4FD.mp3"
+  },
+  {
+   "id": "20261211090811C701D13553A5A5006D7F",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Yeah like he’s no one in India",
+   "rank": "plain",
+   "ts": 1796980091.722,
+   "url": "voice/20261211090811C701D13553A5A5006D7F.mp3"
+  },
+  {
+   "id": "20261211090833F333ADFE18F27D006A00",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "The cave blew lol",
+   "rank": "plain",
+   "ts": 1796980113.637,
+   "url": "voice/20261211090833F333ADFE18F27D006A00.mp3"
   }
  ]
 }
