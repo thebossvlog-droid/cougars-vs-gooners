@@ -1,33 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T12:00:56.619641+00:00",
- "count": 506,
+ "generated_at": "2026-12-11T12:01:45.051062+00:00",
+ "count": 509,
  "comments": [
-  {
-   "id": "20261211115307E9AD61E87E95F901C79C",
-   "handle": "paintressali",
-   "name": "Paintress",
-   "text": "cougarcrusade.com",
-   "ts": 1796989988.167,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121111531430CA4AAA9C10FC01B333",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "so now everyone is going to need two devices so we can hear the voices",
-   "ts": 1796989995.153,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211115315F1D02FC920413401B5C7",
-   "handle": "luvtopfuel",
-   "name": "RogueOverMaybe ❌",
-   "text": "Jumping off see ya tomorrow!!!",
-   "ts": 1796989995.623,
-   "rank": "plain"
-  },
   {
    "id": "20261211115317E154E3F7E6C95401CE34",
    "handle": "amygram111",
@@ -322,6 +298,30 @@
    "name": "Juliet Barimbad",
    "text": "hello good evening",
    "ts": 1796990449.081,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211120106678B3847EA48880225A9",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "my mouth wants to be on those pulled pork balls",
+   "ts": 1796990466.438,
+   "rank": "team"
+  },
+  {
+   "id": "2026121112011344ED7BE2AA311001C022",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "😂😂😂",
+   "ts": 1796990473.857,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211120118546810100EAEA801CD19",
+   "handle": "tacocatmommy",
+   "name": "TACOCAT",
+   "text": "I wanna be in with the cool kids",
+   "ts": 1796990478.646,
    "rank": "plain"
   }
  ]
