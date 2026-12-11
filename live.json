@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:08:29.265368+00:00",
- "count": 425,
+ "generated_at": "2026-12-11T11:09:18.329567+00:00",
+ "count": 427,
  "comments": [
-  {
-   "id": "20261211104302F57B877E507F8E00ABF5",
-   "handle": "scorpioqueen_1301",
-   "name": "Rhondie",
-   "text": "I don’t get how these girls can do boobies. Because I’ve gotten flagged for having too many titties.",
-   "ts": 1796985782.787,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121110430560EA3C5159B36E00B9C9",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Yowza",
-   "ts": 1796985785.67,
-   "rank": "team"
-  },
   {
    "id": "20261211184305037AD565E6A3CDBC2247",
    "handle": "khan_khan7891",
@@ -322,6 +306,22 @@
    "name": "RogueOverMaybe ❌",
    "text": "In my kitchen!!!",
    "ts": 1796987285.543,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111108375B4C6AFBACBAB4011275",
+   "handle": "luvtopfuel",
+   "name": "RogueOverMaybe ❌",
+   "text": "Damn it man!!",
+   "ts": 1796987317.671,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111108391853AE086CB95F011EBF",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "That one’s cool",
+   "ts": 1796987320.119,
    "rank": "plain"
   }
  ]
