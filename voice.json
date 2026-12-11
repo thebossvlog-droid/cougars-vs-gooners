@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:32:23Z",
+ "generated_at": "2026-12-11T08:33:07Z",
  "clips": [
-  {
-   "id": "2026121015212964DCBD5635F3DB4194E0",
-   "name": "Durrani",
-   "handle": "shahab.khan.durrani7",
-   "text": "I need gf anyone here",
-   "rank": "plain",
-   "ts": 1796887290.254,
-   "url": "voice/2026121015212964DCBD5635F3DB4194E0.mp3"
-  },
   {
    "id": "2026121007214240F4C90D568B75349AFD",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1342,15 @@
    "rank": "team",
    "ts": 1796977920.341,
    "url": "voice/20261211163159F0175CC9F0BD7E3F7D0C.mp3"
+  },
+  {
+   "id": "20261211083220FFED62B633211F051688",
+   "name": "𝐉𝐄𝐒𝐒𝐘",
+   "handle": "jessy211x",
+   "text": "I hate restrictions",
+   "rank": "plain",
+   "ts": 1796977940.938,
+   "url": "voice/20261211083220FFED62B633211F051688.mp3"
   }
  ]
 }
