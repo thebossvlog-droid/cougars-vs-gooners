@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:41:57Z",
+ "generated_at": "2026-12-11T08:42:47Z",
  "clips": [
-  {
-   "id": "202612100726527F9F441E330C7733C33E",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Vix 🇳🇿 🥚 🐴 🫶🏼🫶🏼🫶🏼",
-   "rank": "team",
-   "ts": 1796887613.195,
-   "url": "voice/202612100726527F9F441E330C7733C33E.mp3"
-  },
-  {
-   "id": "20261210072710A6A6787CEE9C13336268",
-   "name": "HotNana0385",
-   "handle": "hotnana0385",
-   "text": "bye have a amazing day",
-   "rank": "plain",
-   "ts": 1796887631.059,
-   "url": "voice/20261210072710A6A6787CEE9C13336268.mp3"
-  },
-  {
-   "id": "20261210152717915B89EE38F84E408C65",
-   "name": "❤️Shereen❤️ 🥚🇦🇺👠",
-   "handle": "shereen_the_queen",
-   "text": "daily 42",
-   "rank": "team",
-   "ts": 1796887637.686,
-   "url": "voice/20261210152717915B89EE38F84E408C65.mp3"
-  },
-  {
-   "id": "202612100727236775EB46F54D9136A3F4",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Iwaki too smart for Los",
-   "rank": "plain",
-   "ts": 1796887643.389,
-   "url": "voice/202612100727236775EB46F54D9136A3F4.mp3"
-  },
   {
    "id": "20261210152738CA349AB5E70D1769FFF8",
    "name": "❤️Shereen❤️ 🥚🇦🇺👠",
@@ -1351,6 +1315,42 @@
    "rank": "plain",
    "ts": 1796978496.967,
    "url": "voice/20261211084136CD2D3DB663EED7001A58.mp3"
+  },
+  {
+   "id": "202612110841463040E51296F22A000E30",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "all to u babe",
+   "rank": "plain",
+   "ts": 1796978507.175,
+   "url": "voice/202612110841463040E51296F22A000E30.mp3"
+  },
+  {
+   "id": "20261211084201FB1694AA604A2B00192A",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 you deserve a shout out!! XO",
+   "rank": "team",
+   "ts": 1796978522.266,
+   "url": "voice/20261211084201FB1694AA604A2B00192A.mp3"
+  },
+  {
+   "id": "20261211084206CD2D3DB663EED7001BD8",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Thank you ❤️🙏🏻",
+   "rank": "plain",
+   "ts": 1796978527.079,
+   "url": "voice/20261211084206CD2D3DB663EED7001BD8.mp3"
+  },
+  {
+   "id": "2026121108422189795BE5F63D14001602",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 stop I’m gonna cry lol",
+   "rank": "plain",
+   "ts": 1796978542.203,
+   "url": "voice/2026121108422189795BE5F63D14001602.mp3"
   }
  ]
 }
