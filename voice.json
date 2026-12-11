@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:15:48Z",
+ "generated_at": "2026-12-11T10:16:34Z",
  "clips": [
-  {
-   "id": "202612110851310A2DAB98953E810042FA",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "It’s okayyy JB, not your fault",
-   "rank": "team",
-   "ts": 1796979092.066,
-   "url": "voice/202612110851310A2DAB98953E810042FA.mp3"
-  },
-  {
-   "id": "202612111652218FBA7D4AE02BC4006098",
-   "name": "mary",
-   "handle": "mary_tess17",
-   "text": "hi how u doing sir",
-   "rank": "plain",
-   "ts": 1796979142.058,
-   "url": "voice/202612111652218FBA7D4AE02BC4006098.mp3"
-  },
-  {
-   "id": "2026121116524122D2C21D615AB4005A7B",
-   "name": "✨🩵Princess🩵✨",
-   "handle": "herbaalpriincess",
-   "text": "Hey Jacobo🩵🩵🩵🩵",
-   "rank": "plain",
-   "ts": 1796979161.813,
-   "url": "voice/2026121116524122D2C21D615AB4005A7B.mp3"
-  },
-  {
-   "id": "20261211165256FF06109C36E37F0080B9",
-   "name": "✨🩵Princess🩵✨",
-   "handle": "herbaalpriincess",
-   "text": "My mand",
-   "rank": "plain",
-   "ts": 1796979176.705,
-   "url": "voice/20261211165256FF06109C36E37F0080B9.mp3"
-  },
-  {
-   "id": "2026121116530172351486D3795200514A",
-   "name": "✨🩵Princess🩵✨",
-   "handle": "herbaalpriincess",
-   "text": "My mans",
-   "rank": "plain",
-   "ts": 1796979181.446,
-   "url": "voice/2026121116530172351486D3795200514A.mp3"
-  },
-  {
-   "id": "202612110853042216914689C820003F6C",
-   "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
-   "handle": "magickschoolbus",
-   "text": "hi Jacob 🌙",
-   "rank": "plain",
-   "ts": 1796979185.301,
-   "url": "voice/202612110853042216914689C820003F6C.mp3"
-  },
   {
    "id": "20261211165322343AE257248E1F006D4D",
    "name": "✨🩵Princess🩵✨",
@@ -1351,6 +1297,60 @@
    "rank": "team",
    "ts": 1796984127.098,
    "url": "voice/202612111015267692AA701FCFB90070D8.mp3"
+  },
+  {
+   "id": "20261211181539A83B36D62D531800415C",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Powerful pat",
+   "rank": "team",
+   "ts": 1796984140.61,
+   "url": "voice/20261211181539A83B36D62D531800415C.mp3"
+  },
+  {
+   "id": "202612111815411DEE11AFEB4F6900B78E",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "I will be a good boy so I don’t get mute 😂😂🤪🤪",
+   "rank": "plain",
+   "ts": 1796984141.989,
+   "url": "voice/202612111815411DEE11AFEB4F6900B78E.mp3"
+  },
+  {
+   "id": "202612111015433CC1B33DE6D28B0069EA",
+   "name": "Maryland w/ Teddy Tok",
+   "handle": "teddy_toktv",
+   "text": "Cougar hunter  eh? lol",
+   "rank": "plain",
+   "ts": 1796984144.48,
+   "url": "voice/202612111015433CC1B33DE6D28B0069EA.mp3"
+  },
+  {
+   "id": "2026121110155536E02B71BE6695006E34",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "hello Pat!",
+   "rank": "plain",
+   "ts": 1796984156.187,
+   "url": "voice/2026121110155536E02B71BE6695006E34.mp3"
+  },
+  {
+   "id": "2026121110161300E87C6003517A007470",
+   "name": "Maryland w/ Teddy Tok",
+   "handle": "teddy_toktv",
+   "text": "Teddy is a puppy",
+   "rank": "plain",
+   "ts": 1796984173.382,
+   "url": "voice/2026121110161300E87C6003517A007470.mp3"
+  },
+  {
+   "id": "20261211101614D76399940FF3E8005D40",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "no yawning Jacob",
+   "rank": "plain",
+   "ts": 1796984174.901,
+   "url": "voice/20261211101614D76399940FF3E8005D40.mp3"
   }
  ]
 }
