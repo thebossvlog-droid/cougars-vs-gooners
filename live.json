@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:37:50.033268+00:00",
- "count": 55,
+ "generated_at": "2026-12-11T08:38:38.567680+00:00",
+ "count": 57,
  "comments": [
-  {
-   "id": "202612111626490065E1D85E41B63F1331",
-   "handle": "littlekiwi82",
-   "name": "littlekiwi82",
-   "text": "Loooord",
-   "ts": 1796977610.124,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211082658E26D4B1A8C7D81337921",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "Freakazoid",
-   "ts": 1796977619.319,
-   "rank": "team"
-  },
   {
    "id": "20261211162715D95753C906175835E11E",
    "handle": "mekdesm28",
@@ -322,6 +306,22 @@
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
    "text": "Putri are you actually serious?? 🧐",
    "ts": 1796978249.765,
+   "rank": "team"
+  },
+  {
+   "id": "2026121108380250762E5D190FD8000703",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "I was fucking scammed out of $20k",
+   "ts": 1796978283.287,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211083835A7E18238618835000713",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "Putri we’ve had no warnings that this was happening to Jacob’s Live",
+   "ts": 1796978315.956,
    "rank": "team"
   }
  ]
