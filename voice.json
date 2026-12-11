@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:18:07Z",
+ "generated_at": "2026-12-11T10:18:56Z",
  "clips": [
-  {
-   "id": "20261211165541D7CFB6669FF3446179A1",
-   "name": "chingmelon",
-   "handle": "chingmelon",
-   "text": "hi I'm from Philippines I'm still watching",
-   "rank": "plain",
-   "ts": 1796979342.117,
-   "url": "voice/20261211165541D7CFB6669FF3446179A1.mp3"
-  },
-  {
-   "id": "2026121116575463261A5418A325010A3C",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "We love you too",
-   "rank": "team",
-   "ts": 1796979474.461,
-   "url": "voice/2026121116575463261A5418A325010A3C.mp3"
-  },
-  {
-   "id": "20261211085800DAFCC1A3C44B3E004B3A",
-   "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
-   "handle": "magickschoolbus",
-   "text": "I feel for you 💔",
-   "rank": "plain",
-   "ts": 1796979481.437,
-   "url": "voice/20261211085800DAFCC1A3C44B3E004B3A.mp3"
-  },
-  {
-   "id": "20261211165801B0DAE9BAF22A7500D99B",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Never ditching you",
-   "rank": "team",
-   "ts": 1796979482.517,
-   "url": "voice/20261211165801B0DAE9BAF22A7500D99B.mp3"
-  },
-  {
-   "id": "20261211085810BE4905A7A27877004B43",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Never ditch u babe",
-   "rank": "plain",
-   "ts": 1796979490.814,
-   "url": "voice/20261211085810BE4905A7A27877004B43.mp3"
-  },
   {
    "id": "20261211165817975447DFB8A445007EAD",
    "name": "StacksPromo💵",
@@ -1351,6 +1306,51 @@
    "rank": "team",
    "ts": 1796984252.848,
    "url": "voice/202612111817320177FF7436283F00829E.mp3"
+  },
+  {
+   "id": "202612111018010E63DCD521FDF9006A26",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "I got room for u all the time",
+   "rank": "plain",
+   "ts": 1796984281.685,
+   "url": "voice/202612111018010E63DCD521FDF9006A26.mp3"
+  },
+  {
+   "id": "20261211181802F9BD59193CF8780063D6",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "I’ll lube you up",
+   "rank": "team",
+   "ts": 1796984283.382,
+   "url": "voice/20261211181802F9BD59193CF8780063D6.mp3"
+  },
+  {
+   "id": "2026121110180612761BD04ED03B00736A",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "oh no! rub down with some coconut oil",
+   "rank": "plain",
+   "ts": 1796984286.62,
+   "url": "voice/2026121110180612761BD04ED03B00736A.mp3"
+  },
+  {
+   "id": "20261211101818FCB4BAB43E97FE006F1E",
+   "name": "Maryland w/ Teddy Tok",
+   "handle": "teddy_toktv",
+   "text": "Canadian weather 🥶",
+   "rank": "plain",
+   "ts": 1796984299.347,
+   "url": "voice/20261211101818FCB4BAB43E97FE006F1E.mp3"
+  },
+  {
+   "id": "20261211101820FCEEFD9549BCBA006389",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "frozen",
+   "rank": "plain",
+   "ts": 1796984301.14,
+   "url": "voice/20261211101820FCEEFD9549BCBA006389.mp3"
   }
  ]
 }
