@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:45:50Z",
+ "generated_at": "2026-12-11T08:46:45Z",
  "clips": [
-  {
-   "id": "202612100728592F26D22423FB60338A7C",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Im jumpin in shower",
-   "rank": "team",
-   "ts": 1796887740.275,
-   "url": "voice/202612100728592F26D22423FB60338A7C.mp3"
-  },
-  {
-   "id": "2026121007292211563758291EAE360EA5",
-   "name": "Charlotte Ladigo",
-   "handle": "charlotteladigole",
-   "text": "he'll",
-   "rank": "plain",
-   "ts": 1796887762.682,
-   "url": "voice/2026121007292211563758291EAE360EA5.mp3"
-  },
-  {
-   "id": "2026121007292346319B461D1845322D0A",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "No",
-   "rank": "plain",
-   "ts": 1796887763.473,
-   "url": "voice/2026121007292346319B461D1845322D0A.mp3"
-  },
-  {
-   "id": "2026121007293217AC91F4505132334694",
-   "name": "Charlotte Ladigo",
-   "handle": "charlotteladigole",
-   "text": "hello",
-   "rank": "plain",
-   "ts": 1796887772.843,
-   "url": "voice/2026121007293217AC91F4505132334694.mp3"
-  },
   {
    "id": "2026121007293258173FF3A05F9633FBCE",
    "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
@@ -1351,6 +1315,42 @@
    "rank": "team",
    "ts": 1796978728.079,
    "url": "voice/2026121108452799C9B3DC1F50580023C1.mp3"
+  },
+  {
+   "id": "202612110845581E036782DC8B0700163B",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 love u babe",
+   "rank": "plain",
+   "ts": 1796978758.756,
+   "url": "voice/202612110845581E036782DC8B0700163B.mp3"
+  },
+  {
+   "id": "20261211084603F9BB6D9679B1F5001FFD",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "lies",
+   "rank": "team",
+   "ts": 1796978764.296,
+   "url": "voice/20261211084603F9BB6D9679B1F5001FFD.mp3"
+  },
+  {
+   "id": "2026121108461924BEF059C2F6040020EF",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 I love you tooooo❤️❤️❤️❤️",
+   "rank": "team",
+   "ts": 1796978780.086,
+   "url": "voice/2026121108461924BEF059C2F6040020EF.mp3"
+  },
+  {
+   "id": "20261211084628C724D24956E1790022F6",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯 Hi Amy!!!",
+   "rank": "team",
+   "ts": 1796978789.226,
+   "url": "voice/20261211084628C724D24956E1790022F6.mp3"
   }
  ]
 }
