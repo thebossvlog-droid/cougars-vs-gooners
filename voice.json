@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:38:46Z",
+ "generated_at": "2026-12-11T08:40:15Z",
  "clips": [
-  {
-   "id": "20261210072619CED786B1A1E98333ABE9",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Will do",
-   "rank": "plain",
-   "ts": 1796887579.771,
-   "url": "voice/20261210072619CED786B1A1E98333ABE9.mp3"
-  },
   {
    "id": "20261210072626A41071CC0B7CB232466A",
    "name": "HotNana0385",
@@ -1351,6 +1342,15 @@
    "rank": "team",
    "ts": 1796978315.956,
    "url": "voice/20261211083835A7E18238618835000713.mp3"
+  },
+  {
+   "id": "2026121108394869071EC7AA4682000D61",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "That’s right!!!",
+   "rank": "team",
+   "ts": 1796978388.919,
+   "url": "voice/2026121108394869071EC7AA4682000D61.mp3"
   }
  ]
 }
