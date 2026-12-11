@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:42:34.068123+00:00",
- "count": 65,
+ "generated_at": "2026-12-11T08:43:22.856254+00:00",
+ "count": 67,
  "comments": [
-  {
-   "id": "202612110829278DA0C9C778FE7839490D",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🖤carisa🖤 I understand….. 😘he only gets upset if people don’t put the ❤️",
-   "ts": 1796977768.699,
-   "rank": "team"
-  },
-  {
-   "id": "202612110829289EE45E6D049B962DA2D8",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "It’s not just u",
-   "ts": 1796977769.207,
-   "rank": "plain"
-  },
   {
    "id": "20261211163006DB4082D45F66D069E3C4",
    "handle": "mama_geeee",
@@ -323,6 +307,22 @@
    "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 stop I’m gonna cry lol",
    "ts": 1796978542.203,
    "rank": "plain"
+  },
+  {
+   "id": "20261211084259CD2D3DB663EED7001E24",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Hi handsome 🫶🏻",
+   "ts": 1796978580.096,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211084311F286E8153D6407001646",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🖤carisa🖤 awww no need to cry babe. We’re all struggling but we will persevere .. together 😘💪🏼",
+   "ts": 1796978592.275,
+   "rank": "team"
   }
  ]
 }
