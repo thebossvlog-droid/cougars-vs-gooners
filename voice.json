@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:22:57Z",
+ "generated_at": "2026-12-11T10:23:44Z",
  "clips": [
-  {
-   "id": "20261211090833F333ADFE18F27D006A00",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "The cave blew lol",
-   "rank": "plain",
-   "ts": 1796980113.637,
-   "url": "voice/20261211090833F333ADFE18F27D006A00.mp3"
-  },
-  {
-   "id": "202612110955143607264D1CD2F900275E",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "South side of America!! 🇺🇸",
-   "rank": "team",
-   "ts": 1796982915.068,
-   "url": "voice/202612110955143607264D1CD2F900275E.mp3"
-  },
-  {
-   "id": "20261211175519884EC8CD5163BB043D06",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "❤️baby girl",
-   "rank": "team",
-   "ts": 1796982919.534,
-   "url": "voice/20261211175519884EC8CD5163BB043D06.mp3"
-  },
-  {
-   "id": "20261211095530B7F2CF560ECB9A002BBD",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 yeah, watching over him.",
-   "rank": "plain",
-   "ts": 1796982930.614,
-   "url": "voice/20261211095530B7F2CF560ECB9A002BBD.mp3"
-  },
-  {
-   "id": "2026121109553899CA5540AE4916002461",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "USA! USA! 🇺🇸🤣",
-   "rank": "plain",
-   "ts": 1796982938.955,
-   "url": "voice/2026121109553899CA5540AE4916002461.mp3"
-  },
   {
    "id": "20261211175537FF7599E86331DC0187DB",
    "name": "Jelly Calipay",
@@ -1351,6 +1306,51 @@
    "rank": "plain",
    "ts": 1796984555.0,
    "url": "voice/202612111022344AD86C698628E7007493.mp3"
+  },
+  {
+   "id": "20261211102241F8FAE2EC6C0DE1007656",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "I had a pomegranate",
+   "rank": "plain",
+   "ts": 1796984562.321,
+   "url": "voice/20261211102241F8FAE2EC6C0DE1007656.mp3"
+  },
+  {
+   "id": "20261211182244791E95F04AB84800B10C",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Yes orange jelly",
+   "rank": "team",
+   "ts": 1796984565.547,
+   "url": "voice/20261211182244791E95F04AB84800B10C.mp3"
+  },
+  {
+   "id": "2026121118225464D55FFB7B80A900C405",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Squeeze",
+   "rank": "team",
+   "ts": 1796984574.886,
+   "url": "voice/2026121118225464D55FFB7B80A900C405.mp3"
+  },
+  {
+   "id": "20261211102316205F3A90B5C3BC007C82",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "it's my favorite",
+   "rank": "plain",
+   "ts": 1796984597.514,
+   "url": "voice/20261211102316205F3A90B5C3BC007C82.mp3"
+  },
+  {
+   "id": "2026121110232477060A5D81A14B00869B",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "F A C K 🤣🤣",
+   "rank": "team",
+   "ts": 1796984605.054,
+   "url": "voice/2026121110232477060A5D81A14B00869B.mp3"
   }
  ]
 }
