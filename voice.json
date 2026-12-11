@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:31:37Z",
+ "generated_at": "2026-12-11T08:32:23Z",
  "clips": [
-  {
-   "id": "20261210152047EC1AFDCC094C6B6A72BE",
-   "name": "Durrani",
-   "handle": "shahab.khan.durrani7",
-   "text": "I need gf",
-   "rank": "plain",
-   "ts": 1796887247.437,
-   "url": "voice/20261210152047EC1AFDCC094C6B6A72BE.mp3"
-  },
-  {
-   "id": "2026121007212019196A2D9C30C0338230",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "And Julie’s voice needs to be more sassy",
-   "rank": "team",
-   "ts": 1796887280.934,
-   "url": "voice/2026121007212019196A2D9C30C0338230.mp3"
-  },
   {
    "id": "2026121015212964DCBD5635F3DB4194E0",
    "name": "Durrani",
@@ -1351,6 +1333,24 @@
    "rank": "plain",
    "ts": 1796977870.848,
    "url": "voice/2026121108311063F7C2553232ED2D8DDD.mp3"
+  },
+  {
+   "id": "202612110831563190DEED3176F2321680",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "WTH",
+   "rank": "team",
+   "ts": 1796977917.174,
+   "url": "voice/202612110831563190DEED3176F2321680.mp3"
+  },
+  {
+   "id": "20261211163159F0175CC9F0BD7E3F7D0C",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "So unfair.  TikTok do better",
+   "rank": "team",
+   "ts": 1796977920.341,
+   "url": "voice/20261211163159F0175CC9F0BD7E3F7D0C.mp3"
   }
  ]
 }
