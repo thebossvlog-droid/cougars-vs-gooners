@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:46:45Z",
+ "generated_at": "2026-12-11T08:47:31Z",
  "clips": [
-  {
-   "id": "2026121007293258173FF3A05F9633FBCE",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "I don’t",
-   "rank": "plain",
-   "ts": 1796887773.376,
-   "url": "voice/2026121007293258173FF3A05F9633FBCE.mp3"
-  },
-  {
-   "id": "20261210072945D96459F27CA54C349A04",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Hahah",
-   "rank": "plain",
-   "ts": 1796887786.054,
-   "url": "voice/20261210072945D96459F27CA54C349A04.mp3"
-  },
-  {
-   "id": "20261210073002C083004EA22B4B358022",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Weird stuff",
-   "rank": "plain",
-   "ts": 1796887803.148,
-   "url": "voice/20261210073002C083004EA22B4B358022.mp3"
-  },
-  {
-   "id": "20261210153054371DC8CE26F08C6E333D",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "I got the nose tube in talkings not comfy :(",
-   "rank": "team",
-   "ts": 1796887854.787,
-   "url": "voice/20261210153054371DC8CE26F08C6E333D.mp3"
-  },
-  {
-   "id": "2026121015312626E98282686C8A6BEC98",
-   "name": "Karen",
-   "handle": "user1021306494917",
-   "text": "yw",
-   "rank": "plain",
-   "ts": 1796887887.502,
-   "url": "voice/2026121015312626E98282686C8A6BEC98.mp3"
-  },
   {
    "id": "202612100731364B3D055F28276733F683",
    "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
@@ -1351,6 +1306,51 @@
    "rank": "team",
    "ts": 1796978789.226,
    "url": "voice/20261211084628C724D24956E1790022F6.mp3"
+  },
+  {
+   "id": "20261211084651FB831CE180715B002DA8",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 ",
+   "rank": "team",
+   "ts": 1796978811.658,
+   "url": "voice/20261211084651FB831CE180715B002DA8.mp3"
+  },
+  {
+   "id": "20261211084651C724D24956E17900244F",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "So he’s saying there’s no restrictions?",
+   "rank": "team",
+   "ts": 1796978811.875,
+   "url": "voice/20261211084651C724D24956E17900244F.mp3"
+  },
+  {
+   "id": "20261211164658CB0D38968BE19B002FA6",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "@🖤carisa🖤 hang in there",
+   "rank": "team",
+   "ts": 1796978818.718,
+   "url": "voice/20261211164658CB0D38968BE19B002FA6.mp3"
+  },
+  {
+   "id": "202612110847040B3AD65ECC06D4002E85",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Broccoli time",
+   "rank": "plain",
+   "ts": 1796978825.53,
+   "url": "voice/202612110847040B3AD65ECC06D4002E85.mp3"
+  },
+  {
+   "id": "202612110847126F5C1BDB81530D00306C",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@Vix 🇳🇿 🥚 🐴 thanks love I’m trying",
+   "rank": "plain",
+   "ts": 1796978833.064,
+   "url": "voice/202612110847126F5C1BDB81530D00306C.mp3"
   }
  ]
 }
