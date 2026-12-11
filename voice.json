@@ -1,16 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T11:06:10Z",
+ "generated_at": "2026-12-11T11:06:56Z",
  "clips": [
-  {
-   "id": "202612111816456DC3CF2EF9A0D6004ACB",
-   "name": "Pat",
-   "handle": "patonfire",
-   "text": "I am 47",
-   "rank": "plain",
-   "ts": 1796984205.774,
-   "url": "voice/202612111816456DC3CF2EF9A0D6004ACB.mp3"
-  },
   {
    "id": "20261211181652BB1CF896404E9037F1EC",
    "name": "Anaro19",
@@ -1351,6 +1342,15 @@
    "rank": "plain",
    "ts": 1796987117.838,
    "url": "voice/20261211110517F6B89B6F7A42C201074C.mp3"
+  },
+  {
+   "id": "20261211110641578FDCA3EC3672011780",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "handle": "amygram111",
+   "text": "are you ready",
+   "rank": "team",
+   "ts": 1796987202.297,
+   "url": "voice/20261211110641578FDCA3EC3672011780.mp3"
   }
  ]
 }
