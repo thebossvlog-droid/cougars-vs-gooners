@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:54:58.974613+00:00",
- "count": 475,
+ "generated_at": "2026-12-11T11:55:21.937712+00:00",
+ "count": 481,
  "comments": [
-  {
-   "id": "20261211114322976FBB5747F6D701AAEA",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "Ok he’s not bad",
-   "ts": 1796989402.818,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211114356F8D459045D338501B385",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "Oooo he’s way faster",
-   "ts": 1796989436.434,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211114453C6DBA303350A710187C4",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "That’s wicked you’re amazing Jacob",
-   "ts": 1796989494.161,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211114524C0BCB88007529501BD2D",
-   "handle": "ms_vixxen_sixx6",
-   "name": "Vixxen_Sixx",
-   "text": "You built that out in like 3 days!!!",
-   "ts": 1796989524.672,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111145501F0AFB1DC08A9F0189B0",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "will I be able to be a moderator or would you rather I not?",
-   "ts": 1796989550.448,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111146199D6E8927C3B65301C687",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "what is the name of my butt muscle",
-   "ts": 1796989580.038,
-   "rank": "team"
-  },
   {
    "id": "202612111146442C3171FF73CBE101A2B7",
    "handle": "ms_vixxen_sixx6",
@@ -322,6 +274,54 @@
    "name": "Paintress",
    "text": "🤣🤣🤣",
    "ts": 1796990060.956,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211115441789F3FD7B6E7A801B543",
+   "handle": "mr..colorado",
+   "name": "LIEBS",
+   "text": "Mike hunt",
+   "ts": 1796990081.378,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111154483B04128D00501101CF55",
+   "handle": "andrea.powell841",
+   "name": "Andrea",
+   "text": "yes",
+   "ts": 1796990088.782,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111154554D8470DE0805C201CE2F",
+   "handle": "tiffythebadest",
+   "name": "💋Temprince💋🫦",
+   "text": "I’m looking at it right now. I’m on the website right now.",
+   "ts": 1796990096.192,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111154574D58A78171DDDA01E4F8",
+   "handle": "ms_vixxen_sixx6",
+   "name": "Vixxen_Sixx",
+   "text": "Cougarcrusade.com",
+   "ts": 1796990097.761,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111955137BEA7A0F618FA68BEA83",
+   "handle": "therealseska",
+   "name": "SESKA",
+   "text": "Does anyone else not hear on the site The Locket for the voices?",
+   "ts": 1796990114.639,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211115519D8E24FE10251ED01DFDD",
+   "handle": "tiffythebadest",
+   "name": "💋Temprince💋🫦",
+   "text": "I am right now as we speak",
+   "ts": 1796990119.976,
    "rank": "plain"
   }
  ]
