@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T08:45:05Z",
+ "generated_at": "2026-12-11T08:45:50Z",
  "clips": [
-  {
-   "id": "20261210072829B690CC2F98840A349090",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Vix 🇳🇿 🥚 🐴 haha right? I just got home.. wide awake",
-   "rank": "team",
-   "ts": 1796887710.346,
-   "url": "voice/20261210072829B690CC2F98840A349090.mp3"
-  },
-  {
-   "id": "20261210072858C855DED131B6D0359580",
-   "name": "🌖🌑🌒Stevie 🕯️🗝️🪞🖤🐾",
-   "handle": "stevieisme2",
-   "text": "Someone told me Los is married. Is that true?",
-   "rank": "plain",
-   "ts": 1796887739.343,
-   "url": "voice/20261210072858C855DED131B6D0359580.mp3"
-  },
   {
    "id": "202612100728592F26D22423FB60338A7C",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1333,24 @@
    "rank": "plain",
    "ts": 1796978694.643,
    "url": "voice/20261211084454F908A37ACC5FDF002482.mp3"
+  },
+  {
+   "id": "202612110845245A42C7B415A3430022F7",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Anything I make from the lives, I exchange for coins to make up from what I’m negative",
+   "rank": "plain",
+   "ts": 1796978725.447,
+   "url": "voice/202612110845245A42C7B415A3430022F7.mp3"
+  },
+  {
+   "id": "2026121108452799C9B3DC1F50580023C1",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@🖤carisa🖤 😢😢😢😢😢Im sending you huge hugs 🫂",
+   "rank": "team",
+   "ts": 1796978728.079,
+   "url": "voice/2026121108452799C9B3DC1F50580023C1.mp3"
   }
  ]
 }
