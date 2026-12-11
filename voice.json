@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:30:54Z",
+ "generated_at": "2026-12-11T10:31:36Z",
  "clips": [
-  {
-   "id": "20261211100029417103DEF10F190031F6",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "this is like 90s glamour shots style",
-   "rank": "plain",
-   "ts": 1796983230.4,
-   "url": "voice/20261211100029417103DEF10F190031F6.mp3"
-  },
-  {
-   "id": "20261211100053F449E139A980060037EF",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "I live it",
-   "rank": "plain",
-   "ts": 1796983253.639,
-   "url": "voice/20261211100053F449E139A980060037EF.mp3"
-  },
-  {
-   "id": "2026121110005452F40B10167CA300366F",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@Mariposa 🤣🤣🤣🤣",
-   "rank": "team",
-   "ts": 1796983254.632,
-   "url": "voice/2026121110005452F40B10167CA300366F.mp3"
-  },
   {
    "id": "20261211100107F789A88EADEB0C003CA5",
    "name": "🩵 Sandi  💜",
@@ -1351,6 +1324,33 @@
    "rank": "team",
    "ts": 1796985022.907,
    "url": "voice/20261211103022A335E7D07BDA830094FE.mp3"
+  },
+  {
+   "id": "202612111830452EEA28B923AF70017B99",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "You are so handsome but I see sadness a little in your eyes",
+   "rank": "plain",
+   "ts": 1796985046.026,
+   "url": "voice/202612111830452EEA28B923AF70017B99.mp3"
+  },
+  {
+   "id": "202612111030549D1C717C778867009E6A",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Noooo not except for Nick and you",
+   "rank": "team",
+   "ts": 1796985054.986,
+   "url": "voice/202612111030549D1C717C778867009E6A.mp3"
+  },
+  {
+   "id": "20261211183113E0A4F7FE56B95100CA52",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "Did you say the brocoli!!!",
+   "rank": "plain",
+   "ts": 1796985073.756,
+   "url": "voice/20261211183113E0A4F7FE56B95100CA52.mp3"
   }
  ]
 }
