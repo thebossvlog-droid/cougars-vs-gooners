@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:29:12Z",
+ "generated_at": "2026-12-11T10:29:56Z",
  "clips": [
-  {
-   "id": "202612110959033B7AF89AC522AD003ABB",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "I love when you pose 😁😁😁",
-   "rank": "team",
-   "ts": 1796983143.879,
-   "url": "voice/202612110959033B7AF89AC522AD003ABB.mp3"
-  },
-  {
-   "id": "20261211095904220487060B894E003B92",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Lolll",
-   "rank": "plain",
-   "ts": 1796983145.145,
-   "url": "voice/20261211095904220487060B894E003B92.mp3"
-  },
   {
    "id": "202612110959234BF23A556C023C003A75",
    "name": "🩵 Sandi  💜",
@@ -1351,6 +1333,24 @@
    "rank": "team",
    "ts": 1796984935.084,
    "url": "voice/20261211102854C04CC0D06A86E2008EEF.mp3"
+  },
+  {
+   "id": "202612111029073C7F37D155B8B3009805",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "@Vixxen_Sixx hey beauty!!!",
+   "rank": "team",
+   "ts": 1796984948.352,
+   "url": "voice/202612111029073C7F37D155B8B3009805.mp3"
+  },
+  {
+   "id": "202612111829470F16848987FFD10152A4",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "You!",
+   "rank": "plain",
+   "ts": 1796984988.541,
+   "url": "voice/202612111829470F16848987FFD10152A4.mp3"
   }
  ]
 }
