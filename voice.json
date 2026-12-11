@@ -1,34 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:05:27Z",
+ "generated_at": "2026-12-11T10:06:10Z",
  "clips": [
-  {
-   "id": "20261211082756F1355E13031C15037F04",
-   "name": "Kaheyi_",
-   "handle": "kaheyi_",
-   "text": "Hi , how is your day so far? love from Denmark",
-   "rank": "plain",
-   "ts": 1796977676.931,
-   "url": "voice/20261211082756F1355E13031C15037F04.mp3"
-  },
-  {
-   "id": "202612110828064EF0DF04A2CA932CCD7F",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Yes big time",
-   "rank": "plain",
-   "ts": 1796977686.843,
-   "url": "voice/202612110828064EF0DF04A2CA932CCD7F.mp3"
-  },
-  {
-   "id": "20261211082816D384674B168BB833C90E",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "@🖤carisa🖤 it’s okay you don’t have to",
-   "rank": "team",
-   "ts": 1796977696.824,
-   "url": "voice/20261211082816D384674B168BB833C90E.mp3"
-  },
   {
    "id": "20261211082844972D02324392B32F05DC",
    "name": "🖤carisa🖤",
@@ -1351,6 +1324,33 @@
    "rank": "plain",
    "ts": 1796983502.802,
    "url": "voice/20261211100502F9E833309AA0E4004FC4.mp3"
+  },
+  {
+   "id": "202612111805366B26E9616D0887030D00",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "@🖤carisa🖤 I want the other kinds of shots 🔥🔥🤣",
+   "rank": "team",
+   "ts": 1796983536.842,
+   "url": "voice/202612111805366B26E9616D0887030D00.mp3"
+  },
+  {
+   "id": "202612111005394BE412E791001B004A89",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "I have a whole Jacob file on my phone",
+   "rank": "team",
+   "ts": 1796983539.572,
+   "url": "voice/202612111005394BE412E791001B004A89.mp3"
+  },
+  {
+   "id": "20261211100554149F609EF9270E00438C",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "@Vix 🇳🇿 🥚 🐴 oh I know lol",
+   "rank": "plain",
+   "ts": 1796983554.739,
+   "url": "voice/20261211100554149F609EF9270E00438C.mp3"
   }
  ]
 }
