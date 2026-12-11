@@ -1,43 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:49:55Z",
+ "generated_at": "2026-12-11T11:03:50Z",
  "clips": [
-  {
-   "id": "20261211181539A83B36D62D531800415C",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Powerful pat",
-   "rank": "team",
-   "ts": 1796984140.61,
-   "url": "voice/20261211181539A83B36D62D531800415C.mp3"
-  },
-  {
-   "id": "202612111815411DEE11AFEB4F6900B78E",
-   "name": "Pat",
-   "handle": "patonfire",
-   "text": "I will be a good boy so I don’t get mute 😂😂🤪🤪",
-   "rank": "plain",
-   "ts": 1796984141.989,
-   "url": "voice/202612111815411DEE11AFEB4F6900B78E.mp3"
-  },
-  {
-   "id": "202612111015433CC1B33DE6D28B0069EA",
-   "name": "Maryland w/ Teddy Tok",
-   "handle": "teddy_toktv",
-   "text": "Cougar hunter  eh? lol",
-   "rank": "plain",
-   "ts": 1796984144.48,
-   "url": "voice/202612111015433CC1B33DE6D28B0069EA.mp3"
-  },
-  {
-   "id": "2026121110155536E02B71BE6695006E34",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "hello Pat!",
-   "rank": "plain",
-   "ts": 1796984156.187,
-   "url": "voice/2026121110155536E02B71BE6695006E34.mp3"
-  },
   {
    "id": "2026121110161300E87C6003517A007470",
    "name": "Maryland w/ Teddy Tok",
@@ -1351,6 +1315,42 @@
    "rank": "team",
    "ts": 1796986181.236,
    "url": "voice/2026121118494019D8AE7E9082AF02649D.mp3"
+  },
+  {
+   "id": "2026121111015643EBF1BBCED3E800F79B",
+   "name": "Brenda",
+   "handle": "brendacagle6",
+   "text": "good mornin good lookin",
+   "rank": "plain",
+   "ts": 1796986917.188,
+   "url": "voice/2026121111015643EBF1BBCED3E800F79B.mp3"
+  },
+  {
+   "id": "20261211110236ECB5C1DE2D697D00F661",
+   "name": "Brenda",
+   "handle": "brendacagle6",
+   "text": "damn it",
+   "rank": "plain",
+   "ts": 1796986957.388,
+   "url": "voice/20261211110236ECB5C1DE2D697D00F661.mp3"
+  },
+  {
+   "id": "20261211110252A96AEDBACF8FB2010FDD",
+   "name": "Vixxen_Sixx",
+   "handle": "ms_vixxen_sixx6",
+   "text": "Don’t waste a drop 😇",
+   "rank": "plain",
+   "ts": 1796986972.577,
+   "url": "voice/20261211110252A96AEDBACF8FB2010FDD.mp3"
+  },
+  {
+   "id": "2026121111030803430D95700FD200FD20",
+   "name": "Brenda",
+   "handle": "brendacagle6",
+   "text": "lick it",
+   "rank": "plain",
+   "ts": 1796986989.196,
+   "url": "voice/2026121111030803430D95700FD200FD20.mp3"
   }
  ]
 }
