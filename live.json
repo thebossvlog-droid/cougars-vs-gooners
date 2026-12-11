@@ -1,17 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T11:06:07.345476+00:00",
- "count": 421,
+ "generated_at": "2026-12-11T11:06:54.019739+00:00",
+ "count": 422,
  "comments": [
-  {
-   "id": "202612111041415C59631B6E8EAD00B028",
-   "handle": "scorpioqueen_1301",
-   "name": "Rhondie",
-   "text": "Rhondiew@gmail.com",
-   "ts": 1796985702.145,
-   "rank": "plain"
-  },
   {
    "id": "202612111842120A29244D4D8AEC0139A4",
    "handle": "patonfire",
@@ -323,6 +315,14 @@
    "text": "cold night",
    "ts": 1796987117.838,
    "rank": "plain"
+  },
+  {
+   "id": "20261211110641578FDCA3EC3672011780",
+   "handle": "amygram111",
+   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
+   "text": "are you ready",
+   "ts": 1796987202.297,
+   "rank": "team"
   }
  ]
 }
