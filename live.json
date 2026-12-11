@@ -1,57 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:56:05.557831+00:00",
- "count": 105,
+ "generated_at": "2026-12-11T08:58:24.428056+00:00",
+ "count": 111,
  "comments": [
-  {
-   "id": "20261211084259CD2D3DB663EED7001E24",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Hi handsome 🫶🏻",
-   "ts": 1796978580.096,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211084311F286E8153D6407001646",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🖤carisa🖤 awww no need to cry babe. We’re all struggling but we will persevere .. together 😘💪🏼",
-   "ts": 1796978592.275,
-   "rank": "team"
-  },
-  {
-   "id": "20261211084325CEA1A629BBF4820029D4",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "🥦🥦🥦🥦🥦🥦🥦🥦",
-   "ts": 1796978606.463,
-   "rank": "team"
-  },
-  {
-   "id": "202612110843473F77939A19101B001850",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 thank you love",
-   "ts": 1796978627.954,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211084414CEA1A629BBF482002DB9",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@🖤carisa🖤 🫶🏼💕🫶🏼💕🫶🏼💕",
-   "ts": 1796978654.68,
-   "rank": "team"
-  },
-  {
-   "id": "20261211164435416D003346F2B22BB858",
-   "handle": "carolineanyango361",
-   "name": "Caroline",
-   "text": "hi",
-   "ts": 1796978675.869,
-   "rank": "plain"
-  },
   {
    "id": "20261211084454F908A37ACC5FDF002482",
    "handle": "caffeinequeen9",
@@ -322,6 +274,54 @@
    "name": "chingmelon",
    "text": "hi I'm from Philippines I'm still watching",
    "ts": 1796979342.117,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121116575463261A5418A325010A3C",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "We love you too",
+   "ts": 1796979474.461,
+   "rank": "team"
+  },
+  {
+   "id": "20261211085800DAFCC1A3C44B3E004B3A",
+   "handle": "magickschoolbus",
+   "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
+   "text": "I feel for you 💔",
+   "ts": 1796979481.437,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211165801B0DAE9BAF22A7500D99B",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Never ditching you",
+   "ts": 1796979482.517,
+   "rank": "team"
+  },
+  {
+   "id": "20261211085810BE4905A7A27877004B43",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Never ditch u babe",
+   "ts": 1796979490.814,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211165817975447DFB8A445007EAD",
+   "handle": "stackspromo",
+   "name": "StacksPromo💵",
+   "text": "That shirt mad tired man",
+   "ts": 1796979498.365,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211085823B8BC5FBDE0CF19004F83",
+   "handle": "magickschoolbus",
+   "name": "🪄🔮🎶MagickSchoolBus🕳😈🪄",
+   "text": "I can imagine",
+   "ts": 1796979503.588,
    "rank": "plain"
   }
  ]
