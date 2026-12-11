@@ -1,52 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:25:13Z",
+ "generated_at": "2026-12-11T10:26:06Z",
  "clips": [
-  {
-   "id": "20261211095701B562B43D3F1366002B10",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "U r good at everything love",
-   "rank": "plain",
-   "ts": 1796983022.429,
-   "url": "voice/20261211095701B562B43D3F1366002B10.mp3"
-  },
-  {
-   "id": "20261211175701DC2D248D4EC82F016179",
-   "name": "Pat",
-   "handle": "patonfire",
-   "text": "Hi!",
-   "rank": "plain",
-   "ts": 1796983022.186,
-   "url": "voice/20261211175701DC2D248D4EC82F016179.mp3"
-  },
-  {
-   "id": "20261211095704B7C1105DFE105A00338D",
-   "name": "🩵 Sandi  💜",
-   "handle": "sandi090780",
-   "text": "@Mariposa ok good. That’s wonderful. I’m a nurse but specialize in pediatrics.",
-   "rank": "plain",
-   "ts": 1796983024.602,
-   "url": "voice/20261211095704B7C1105DFE105A00338D.mp3"
-  },
-  {
-   "id": "20261211095706A8304EB34A69A20036CF",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Screenshot! Just took one of youuu",
-   "rank": "team",
-   "ts": 1796983026.388,
-   "url": "voice/20261211095706A8304EB34A69A20036CF.mp3"
-  },
-  {
-   "id": "202612110957119338A9B8DC38CE00272B",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "please, look at my new pic!!!",
-   "rank": "plain",
-   "ts": 1796983032.032,
-   "url": "voice/202612110957119338A9B8DC38CE00272B.mp3"
-  },
   {
    "id": "20261211175714F5EF67C1A3A4C40458D1",
    "name": "Vix 🇳🇿 🥚 🐴",
@@ -1351,6 +1306,51 @@
    "rank": "team",
    "ts": 1796984679.006,
    "url": "voice/202612111824386025B8D51176F400F4CE.mp3"
+  },
+  {
+   "id": "20261211102525386052063B2A5A00930F",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Omg!!!!!!",
+   "rank": "plain",
+   "ts": 1796984726.169,
+   "url": "voice/20261211102525386052063B2A5A00930F.mp3"
+  },
+  {
+   "id": "20261211182525EF925799004D5A00BB30",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Squeeze me",
+   "rank": "team",
+   "ts": 1796984726.678,
+   "url": "voice/20261211182525EF925799004D5A00BB30.mp3"
+  },
+  {
+   "id": "202612111025321EF3D642B00EA800941B",
+   "name": "🖤carisa🖤",
+   "handle": "caffeinequeen9",
+   "text": "Aghhhhhhhh",
+   "rank": "plain",
+   "ts": 1796984733.359,
+   "url": "voice/202612111025321EF3D642B00EA800941B.mp3"
+  },
+  {
+   "id": "202612111025413875591F2AF7CF008A7A",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Oh my word!! I sound worse",
+   "rank": "team",
+   "ts": 1796984742.011,
+   "url": "voice/202612111025413875591F2AF7CF008A7A.mp3"
+  },
+  {
+   "id": "20261211102541465FD57924132F008B6D",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "hold on brb my dad",
+   "rank": "plain",
+   "ts": 1796984742.284,
+   "url": "voice/20261211102541465FD57924132F008B6D.mp3"
   }
  ]
 }
