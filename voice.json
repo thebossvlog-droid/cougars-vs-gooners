@@ -1,61 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:39:32Z",
+ "generated_at": "2026-12-11T10:40:23Z",
  "clips": [
-  {
-   "id": "202612111809440F9A9E02A248800317F7",
-   "name": "Pat",
-   "handle": "patonfire",
-   "text": "Mine are scraped but I will do exception just for you 🤪",
-   "rank": "plain",
-   "ts": 1796983785.078,
-   "url": "voice/202612111809440F9A9E02A248800317F7.mp3"
-  },
-  {
-   "id": "2026121110095474818F954AE94B00543F",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Yesss mats!!",
-   "rank": "team",
-   "ts": 1796983795.536,
-   "url": "voice/2026121110095474818F954AE94B00543F.mp3"
-  },
-  {
-   "id": "202612111009557AC522194C38950050BE",
-   "name": "🖤carisa🖤",
-   "handle": "caffeinequeen9",
-   "text": "Oh it’s okay if it does",
-   "rank": "plain",
-   "ts": 1796983796.584,
-   "url": "voice/202612111009557AC522194C38950050BE.mp3"
-  },
-  {
-   "id": "20261211101014B8C7CB76CBE1F80059FB",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "handle": "justmejulesxo",
-   "text": "Pillows are good too",
-   "rank": "team",
-   "ts": 1796983815.265,
-   "url": "voice/20261211101014B8C7CB76CBE1F80059FB.mp3"
-  },
-  {
-   "id": "2026121118101857AD9F06D54FCF055C48",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "handle": "nzvicki",
-   "text": "Need to hang your head off the edge and be fed instead to save your knees",
-   "rank": "team",
-   "ts": 1796983819.159,
-   "url": "voice/2026121118101857AD9F06D54FCF055C48.mp3"
-  },
-  {
-   "id": "20261211101031A265FDF95AAD16005850",
-   "name": "Mariposa",
-   "handle": "beautifulthingsin",
-   "text": "ooh wall sitting",
-   "rank": "plain",
-   "ts": 1796983831.62,
-   "url": "voice/20261211101031A265FDF95AAD16005850.mp3"
-  },
   {
    "id": "202612111010407F43170BD8273A005C2B",
    "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
@@ -1351,6 +1297,60 @@
    "rank": "plain",
    "ts": 1796985550.641,
    "url": "voice/2026121110391072A7B5DC8110D100A917.mp3"
+  },
+  {
+   "id": "20261211103947E42C92077640FD00964B",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "Say help me, Rhonda help help me, Rhonda",
+   "rank": "plain",
+   "ts": 1796985587.992,
+   "url": "voice/20261211103947E42C92077640FD00964B.mp3"
+  },
+  {
+   "id": "20261211103953A9D627294807A600B60B",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "It’s a work in progress",
+   "rank": "team",
+   "ts": 1796985593.64,
+   "url": "voice/20261211103953A9D627294807A600B60B.mp3"
+  },
+  {
+   "id": "202612111040008CA983EF5247BC00B937",
+   "name": "RogueOverMaybe ❌",
+   "handle": "luvtopfuel",
+   "text": "Yes got a job",
+   "rank": "plain",
+   "ts": 1796985600.661,
+   "url": "voice/202612111040008CA983EF5247BC00B937.mp3"
+  },
+  {
+   "id": "202612111840008D4DD33D9EBDB7023A34",
+   "name": "Pat",
+   "handle": "patonfire",
+   "text": "I just kicked out my boyfriend after 13 years just for you! Can you start love me now?!😂😂",
+   "rank": "plain",
+   "ts": 1796985600.832,
+   "url": "voice/202612111840008D4DD33D9EBDB7023A34.mp3"
+  },
+  {
+   "id": "20261211104003EAA90A73C0B20100B15B",
+   "name": "Rhondie",
+   "handle": "scorpioqueen_1301",
+   "text": "By The Beach Boys",
+   "rank": "plain",
+   "ts": 1796985603.7,
+   "url": "voice/20261211104003EAA90A73C0B20100B15B.mp3"
+  },
+  {
+   "id": "20261211104005F8713F665C770300A263",
+   "name": "Mariposa",
+   "handle": "beautifulthingsin",
+   "text": "yes, it seemed like it.",
+   "rank": "plain",
+   "ts": 1796985605.44,
+   "url": "voice/20261211104005F8713F665C770300A263.mp3"
   }
  ]
 }
