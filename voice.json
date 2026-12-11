@@ -1,25 +1,7 @@
 {
  "live": true,
- "generated_at": "2026-12-11T10:08:37Z",
+ "generated_at": "2026-12-11T10:09:21Z",
  "clips": [
-  {
-   "id": "20261211163426B899F1F25043436285C5",
-   "name": "Rhea Dannesa Felicita",
-   "handle": "dannesa.felicita",
-   "text": "how are you ??",
-   "rank": "plain",
-   "ts": 1796978066.95,
-   "url": "voice/20261211163426B899F1F25043436285C5.mp3"
-  },
-  {
-   "id": "202612111634273E64DDAB1B9F0168BC16",
-   "name": "💫🇨🇦GuidoGirl🇮🇹💫",
-   "handle": "guidogirl",
-   "text": "Oh hi Jacob 👋🏼",
-   "rank": "plain",
-   "ts": 1796978067.822,
-   "url": "voice/202612111634273E64DDAB1B9F0168BC16.mp3"
-  },
   {
    "id": "20261211083434B036FD1E9BF12433B91A",
    "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
@@ -1351,6 +1333,24 @@
    "rank": "team",
    "ts": 1796983695.26,
    "url": "voice/20261211100814149693E85A60B10055AA.mp3"
+  },
+  {
+   "id": "2026121110084423810736E9D642005769",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "handle": "justmejulesxo",
+   "text": "Perfect knees",
+   "rank": "team",
+   "ts": 1796983724.546,
+   "url": "voice/2026121110084423810736E9D642005769.mp3"
+  },
+  {
+   "id": "20261211180858192A6DE41F15C304D7F6",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "handle": "nzvicki",
+   "text": "Resus needed for sure",
+   "rank": "team",
+   "ts": 1796983738.609,
+   "url": "voice/20261211180858192A6DE41F15C304D7F6.mp3"
   }
  ]
 }
