@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:44:57.773714+00:00",
- "count": 72,
+ "generated_at": "2026-12-11T08:45:44.699924+00:00",
+ "count": 74,
  "comments": [
-  {
-   "id": "20261211083220FFED62B633211F051688",
-   "handle": "jessy211x",
-   "name": "𝐉𝐄𝐒𝐒𝐘",
-   "text": "I hate restrictions",
-   "ts": 1796977940.938,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211083327DBD1056847BE5B33087E",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Vix 🇳🇿 🥚 🐴 🫶🏼🫶🏼🫶🏼",
-   "ts": 1796978007.694,
-   "rank": "team"
-  },
   {
    "id": "202612111633418BE2F1DB97A23B69875E",
    "handle": "nzvicki",
@@ -323,6 +307,22 @@
    "text": "@🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋 plus I still can’t find a job. Just a horrible time",
    "ts": 1796978694.643,
    "rank": "plain"
+  },
+  {
+   "id": "202612110845245A42C7B415A3430022F7",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "Anything I make from the lives, I exchange for coins to make up from what I’m negative",
+   "ts": 1796978725.447,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121108452799C9B3DC1F50580023C1",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "@🖤carisa🖤 😢😢😢😢😢Im sending you huge hugs 🫂",
+   "ts": 1796978728.079,
+   "rank": "team"
   }
  ]
 }
