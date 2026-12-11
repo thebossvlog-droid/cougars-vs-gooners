@@ -1,25 +1,9 @@
 {
  "live": true,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T08:52:02.239532+00:00",
- "count": 87,
+ "generated_at": "2026-12-11T08:52:51.290880+00:00",
+ "count": 89,
  "comments": [
-  {
-   "id": "20261211083557B036FD1E9BF12433C014",
-   "handle": "amygram111",
-   "name": "🦁🥚🦋🌹Amy Lynn 1🍀💋🐈🐯",
-   "text": "*got",
-   "ts": 1796978157.322,
-   "rank": "team"
-  },
-  {
-   "id": "202612111636282BE3C1B64628A46B4D8E",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Putri don’t be putrid",
-   "ts": 1796978189.388,
-   "rank": "team"
-  },
   {
    "id": "20261211163629177C47E6DF41924B9798",
    "handle": "lea.fiscal",
@@ -323,6 +307,22 @@
    "text": "It’s okayyy JB, not your fault",
    "ts": 1796979092.066,
    "rank": "team"
+  },
+  {
+   "id": "202612111652218FBA7D4AE02BC4006098",
+   "handle": "mary_tess17",
+   "name": "mary",
+   "text": "hi how u doing sir",
+   "ts": 1796979142.058,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121116524122D2C21D615AB4005A7B",
+   "handle": "herbaalpriincess",
+   "name": "✨🩵Princess🩵✨",
+   "text": "Hey Jacobo🩵🩵🩵🩵",
+   "ts": 1796979161.813,
+   "rank": "plain"
   }
  ]
 }
