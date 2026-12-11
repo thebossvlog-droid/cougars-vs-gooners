@@ -1,129 +1,9 @@
 {
  "live": false,
  "room": "bossvloggerson",
- "generated_at": "2026-12-11T10:20:00.896505+00:00",
- "count": 277,
+ "generated_at": "2026-12-11T10:24:58.827091+00:00",
+ "count": 292,
  "comments": [
-  {
-   "id": "202612111013380F51386418ED3500666F",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "just don't want to enable 😂",
-   "ts": 1796984019.238,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111813415A39411B46F34C00205F",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Isn’t the dumpster the trash?",
-   "ts": 1796984022.161,
-   "rank": "team"
-  },
-  {
-   "id": "20261211101357F3F6F89A55D85D006275",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Vix 🇳🇿 🥚 🐴 yep it is!! Lol",
-   "ts": 1796984038.241,
-   "rank": "team"
-  },
-  {
-   "id": "20261211181359AD5442C68ECBAB0060DA",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "🤣🤣🤣",
-   "ts": 1796984040.27,
-   "rank": "team"
-  },
-  {
-   "id": "20261211101359EB81818AE8E369006301",
-   "handle": "beautifulthingsin",
-   "name": "Mariposa",
-   "text": "@🖤carisa🖤 oh ok, cool",
-   "ts": 1796984040.394,
-   "rank": "plain"
-  },
-  {
-   "id": "20261211181408A658C455AC76A200AB5A",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "I think pat is a lady yo",
-   "ts": 1796984049.545,
-   "rank": "team"
-  },
-  {
-   "id": "20261211181424DAC63D39C6FCC5001D9A",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Like pat patricia",
-   "ts": 1796984065.417,
-   "rank": "team"
-  },
-  {
-   "id": "202612111814278EB584150CB492002778",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "Terrebonne monsieur 🤪 north shore of Montreal",
-   "ts": 1796984067.978,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111014437692AA701FCFB9006D50",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "I thought Pat was a dude",
-   "ts": 1796984084.332,
-   "rank": "team"
-  },
-  {
-   "id": "20261211181451764085FA0ACF19002381",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Or potentially not",
-   "ts": 1796984091.825,
-   "rank": "team"
-  },
-  {
-   "id": "202612111014536673F093909A88005DFE",
-   "handle": "caffeinequeen9",
-   "name": "🖤carisa🖤",
-   "text": "Def dude lol",
-   "ts": 1796984094.748,
-   "rank": "plain"
-  },
-  {
-   "id": "202612111814581DEE11AFEB4F6900AA65",
-   "handle": "patonfire",
-   "name": "Pat",
-   "text": "I am a dude",
-   "ts": 1796984099.404,
-   "rank": "plain"
-  },
-  {
-   "id": "2026121118145955CC86470C1DEF001F5C",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "I clicked the wrong photo",
-   "ts": 1796984100.022,
-   "rank": "team"
-  },
-  {
-   "id": "202612111015267692AA701FCFB90070D8",
-   "handle": "justmejulesxo",
-   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
-   "text": "@Pat hehe thank you for confirming!! Exactly what I thought 😘😘",
-   "ts": 1796984127.098,
-   "rank": "team"
-  },
-  {
-   "id": "20261211181539A83B36D62D531800415C",
-   "handle": "nzvicki",
-   "name": "Vix 🇳🇿 🥚 🐴",
-   "text": "Powerful pat",
-   "ts": 1796984140.61,
-   "rank": "team"
-  },
   {
    "id": "202612111815411DEE11AFEB4F6900B78E",
    "handle": "patonfire",
@@ -322,6 +202,126 @@
    "name": "🖤carisa🖤",
    "text": "Which one? I froze",
    "ts": 1796984358.439,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121118212322DB65A5A88CE600624F",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Baaaabbbbbbyyy",
+   "ts": 1796984483.98,
+   "rank": "team"
+  },
+  {
+   "id": "202612111021429ADB7409960C070086E4",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "I’m crashing",
+   "ts": 1796984503.489,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211102156A21E0A1950FF98007DC2",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "I am freezing here literally 🥶",
+   "ts": 1796984516.543,
+   "rank": "team"
+  },
+  {
+   "id": "20261211102202F1FFE4416F29F0008551",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "I just ate eggs",
+   "ts": 1796984522.639,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211182213F31C57F9B1EC250098D7",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "I ate jelly",
+   "ts": 1796984533.767,
+   "rank": "team"
+  },
+  {
+   "id": "20261211102214FCD08667534064007CD0",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "I was just gonna ask if you've eaten yet because you keep yawning",
+   "ts": 1796984535.365,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211102217F1FFE4416F29F0008673",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "And it’s 522 here",
+   "ts": 1796984538.386,
+   "rank": "plain"
+  },
+  {
+   "id": "202612111022344AD86C698628E7007493",
+   "handle": "caffeinequeen9",
+   "name": "🖤carisa🖤",
+   "text": "I wish I made love tonight too lol",
+   "ts": 1796984555.0,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211102241F8FAE2EC6C0DE1007656",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "I had a pomegranate",
+   "ts": 1796984562.321,
+   "rank": "plain"
+  },
+  {
+   "id": "20261211182244791E95F04AB84800B10C",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Yes orange jelly",
+   "ts": 1796984565.547,
+   "rank": "team"
+  },
+  {
+   "id": "2026121118225464D55FFB7B80A900C405",
+   "handle": "nzvicki",
+   "name": "Vix 🇳🇿 🥚 🐴",
+   "text": "Squeeze",
+   "ts": 1796984574.886,
+   "rank": "team"
+  },
+  {
+   "id": "20261211102300CCC36EA4B08C13007B01",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "👅👅👅👅👅",
+   "ts": 1796984581.358,
+   "rank": "team"
+  },
+  {
+   "id": "20261211102316205F3A90B5C3BC007C82",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "it's my favorite",
+   "ts": 1796984597.514,
+   "rank": "plain"
+  },
+  {
+   "id": "2026121110232477060A5D81A14B00869B",
+   "handle": "justmejulesxo",
+   "name": "🥚🌸☀️👠💗 JULIE 💗👠☀️🌸💋",
+   "text": "F A C K 🤣🤣",
+   "ts": 1796984605.054,
+   "rank": "team"
+  },
+  {
+   "id": "20261211102359EBE7B14CEBEFBF00726E",
+   "handle": "beautifulthingsin",
+   "name": "Mariposa",
+   "text": "got some kiwis too.",
+   "ts": 1796984640.181,
    "rank": "plain"
   }
  ]
