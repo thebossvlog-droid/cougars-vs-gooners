@@ -106,8 +106,13 @@ QUEEN_Q.forEach(function(item, idx){
   var verdict=document.createElement("div"); verdict.className="verdict";
   var note=document.createElement("p");
   fb.appendChild(verdict); fb.appendChild(note);
-  var shuffled=item.c.map(function(choice, ci){ return {t:choice, best:(ci===item.b)}; });
-  shuffled.sort(function(){ return Math.random()-0.5; });
+  /* True/false questions show two equal buttons only; the story detail
+     appears after she answers, never before (Total Mess, Dec 13). */
+  var tf=/^\s*true\s*(or|\/)\s*false/i.test(item.q) && /^(True|False)\b/.test(item.c[item.b]);
+  var shuffled=tf
+    ? ["True","False"].map(function(v){ return {t:v, best:(v===item.c[item.b].match(/^(True|False)\b/)[1])}; })
+    : item.c.map(function(choice, ci){ return {t:choice, best:(ci===item.b)}; });
+  if(!tf) shuffled.sort(function(){ return Math.random()-0.5; });
   shuffled.forEach(function(choice){
     var btn=document.createElement("button");
     btn.className="choice"; btn.textContent=choice.t;
@@ -1239,8 +1244,13 @@ QUEEN_Q.forEach(function(item, idx){
   var verdict=document.createElement("div"); verdict.className="verdict";
   var note=document.createElement("p");
   fb.appendChild(verdict); fb.appendChild(note);
-  var shuffled=item.c.map(function(choice, ci){ return {t:choice, best:(ci===item.b)}; });
-  shuffled.sort(function(){ return Math.random()-0.5; });
+  /* True/false questions show two equal buttons only; the story detail
+     appears after she answers, never before (Total Mess, Dec 13). */
+  var tf=/^\s*true\s*(or|\/)\s*false/i.test(item.q) && /^(True|False)\b/.test(item.c[item.b]);
+  var shuffled=tf
+    ? ["True","False"].map(function(v){ return {t:v, best:(v===item.c[item.b].match(/^(True|False)\b/)[1])}; })
+    : item.c.map(function(choice, ci){ return {t:choice, best:(ci===item.b)}; });
+  if(!tf) shuffled.sort(function(){ return Math.random()-0.5; });
   shuffled.forEach(function(choice){
     var btn=document.createElement("button");
     btn.className="choice"; btn.textContent=choice.t;
