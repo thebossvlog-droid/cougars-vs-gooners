@@ -208,6 +208,68 @@
     </style>
   </head>
   <body>
+<style>
+.ccgate-overlay{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at 50% 30%,#2a2103 0%,#0a0a0a 65%);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;font-family:Georgia,'Times New Roman',serif}
+.ccgate-card{max-width:520px;width:100%;background:#111;border:2px solid #d4af37;border-radius:18px;padding:36px 30px;text-align:center;box-shadow:0 0 45px rgba(212,175,55,.35);box-sizing:border-box}
+.ccgate-crown{font-size:42px;line-height:1}
+.ccgate-title{color:#d4af37;font-size:32px;margin:12px 0 14px;font-weight:bold;letter-spacing:.5px}
+.ccgate-body{color:#f3e9c8;font-size:17px;line-height:1.65;margin:0 0 22px}
+.ccgate-input{display:block;width:100%;padding:14px 16px;margin:0 0 14px;border-radius:10px;border:1px solid #d4af37;background:#000;color:#fff;font-size:16px;box-sizing:border-box;font-family:inherit}
+.ccgate-input::placeholder{color:#b8a86b}
+.ccgate-btn{display:block;width:100%;padding:15px;border:none;border-radius:10px;background:linear-gradient(180deg,#f0d060,#d4af37);color:#1a1400;font-size:19px;font-weight:bold;cursor:pointer;font-family:inherit}
+.ccgate-btn:active{transform:scale(.99)}
+.ccgate-small{color:#cbbd7f;font-size:14px;line-height:1.6;margin:18px 0 0;font-style:italic}
+.ccgate-error{color:#ff9d8a;font-size:14px;min-height:18px;margin:0 0 10px}
+</style>
+<div class="ccgate-overlay" id="ccgate-overlay" role="dialog" aria-modal="true" aria-label="Welcome">
+  <div class="ccgate-card">
+    <div class="ccgate-crown">&#128081;</div>
+    <div class="ccgate-title">Welcome in, Queen</div>
+    <p class="ccgate-body">You found Jacob's games, and they were made just for you. This is your place to play, to laugh, and to feel adored, because the Cougar Crusade is all about you rising as the alpha you already are. Leave Jacob your email and your TikTok name so he can keep you close, send you your stories, and call you in when he goes live. Then step right in, beautiful, your game is waiting for you.</p>
+    <p class="ccgate-error" id="ccgate-error"></p>
+    <input class="ccgate-input" id="ccgate-email" type="email" placeholder="Your email" autocomplete="email">
+    <input class="ccgate-input" id="ccgate-handle" type="text" placeholder="Your TikTok name" autocomplete="off">
+    <button class="ccgate-btn" id="ccgate-btn" type="button">Let me play, Jacob</button>
+    <p class="ccgate-small">We are here to soothe you, love you, serve you and worship you, Queen. Always.</p>
+  </div>
+</div>
+<script>
+(function(){
+  function ccgateUnlock(){
+    try{localStorage.setItem('cc_unlocked','1');}catch(e){}
+    var o=document.getElementById('ccgate-overlay');
+    if(o){o.parentNode.removeChild(o);}
+  }
+  try{
+    if(localStorage.getItem('cc_unlocked')==='1'){ccgateUnlock();return;}
+  }catch(e){}
+  var btn=document.getElementById('ccgate-btn');
+  if(!btn){return;}
+  btn.addEventListener('click',function(){
+    var email=(document.getElementById('ccgate-email').value||'').trim();
+    var handle=(document.getElementById('ccgate-handle').value||'').trim();
+    var err=document.getElementById('ccgate-error');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      err.textContent='That email looks a little off, Queen, check it once more for me.';
+      return;
+    }
+    if(!handle){
+      err.textContent='Tell Jacob your TikTok name too, Queen, so he knows his girl is here.';
+      return;
+    }
+    err.textContent='';
+    try{
+      fetch('https://formsubmit.co/ajax/thebossvlog@gmail.com',{
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify({email:email,tiktok_handle:handle,_subject:'New Queen through the game wall'})
+      }).catch(function(){});
+    }catch(e){}
+    ccgateUnlock();
+  });
+})();
+</script>
+
     <main class="wrap">
       <header>
         <h1>Candy Gooner Crush</h1>
